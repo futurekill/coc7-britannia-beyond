@@ -10,7 +10,10 @@ Release notes come from this file.
   Pict (Commoner, Noble, Raider) and Hibernian (Commoner, Noble) warriors.
 - Painted portraits and round tokens for every book creature and warrior.
 - Release checks: every referenced asset must exist, and the release notes come from this file.
-- Wiki pages in `docs/wiki/` (Home, Bestiary, Known Issues); the release copies them to the GitHub Wiki.
+- Wiki pages in `docs/wiki/` (Home, Bestiary, Adventures, Known Issues); the release copies them to the GitHub Wiki.
+- Adventures: a paraphrased Keeper's Guide for each scenario (every part, cast, rewards, with book pages), the
+  scenario stat blocks as actors (pp. 124-125 and 140-141), the scenario items with their rules, and placeholder
+  scenes whose note opens the matching guide page.
 
 ### Changed
 - Bestiary rebuilt from the book (pp. 58-111): every value is read from the page and cites it. Skills, Dodge and
@@ -21,11 +24,16 @@ Release notes come from this file.
 - Requires CoC7 9.0+ and Cthulhu Invictus 0.5.1+.
 - The release zip now includes `assets/`.
 - Ignore LevelDB `LOCK` files from local pack compiles.
+- Adventure NPCs that the book gives no statistics (for example Carra, Old Regol, the prefect) are now cast
+  entries in the guide, not actors with invented statistics. Gla'aki and its servants are placeholders.
+- The Long Dark's farm list is a table in the guide, not an empty roll table. The invented "harvest festival
+  garment" and "harps" items are removed.
 
 ### Fixed
+- *The Long Dark* and *A Mortal Harvest* import again: each pack held one empty Adventure per NPC or item, so
+  import created nothing. Each pack now holds one Adventure that imports everything in one step.
 - Missing images: bestiary entries pointed at `assets/icons/bestiary/default-creature.webp` and the adventure
-  entries at `assets/icons/adventures/default-*.webp`, which never existed. Adventure entries now use Foundry's core
-  icons until the adventures are rebuilt.
+  entries at `assets/icons/adventures/default-*.webp`, which never existed.
 
 ## Earlier releases
 

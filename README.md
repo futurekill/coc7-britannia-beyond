@@ -60,13 +60,19 @@ Comprehensive setting reference covering the history, geography, people, religio
 
 ### Adventure Scenarios (2)
 
-Two complete adventures packaged as Foundry Adventure documents with NPCs, creatures, handout props, items, scene-by-scene Keeper notes, and rollable tables.
+Each scenario is one Foundry Adventure: import it from its compendium and everything is created in its own folders.
+Each has a paraphrased Keeper's Guide (every part of the scenario, the cast, rewards, book pages), the scenario's
+stat blocks as actors, its items, and placeholder scenes. People the book gives no statistics are cast entries in the
+guide, not actors.
 
-**The Long Dark** — 13 NPCs, 2 creature types, 8 scenes, 3 props, 1 rollable table. An investigation in rural Britannia involving ancient underground horrors and a Celtic festival gone wrong.
+**The Long Dark** (pp. 115-125) — Samhain in Neidr Aberfa. 6 actors (Captio Lupis, sprites, black viper, Bresal and
+his men), handout *The Long Dark Papers #1*, 2 items, 5 scenes.
 
-**A Mortal Harvest** — 12 NPCs, 2 creature types (including Gla'aki), 9 scenes, 2 artifacts, 1 handout. A journey from Viroconium into the Otherworld to confront a Great Old One threatening the harvest.
+**A Mortal Harvest** (pp. 126-141) — the Cornovii flee south before the harvest. 8 actors (warriors, chieftains,
+Carden the Dark Harper, sídhe guard, Queen Maranwe, and Gla'aki and its servants as placeholders), 5 items (Amulet of
+Ludd, Ring of Maranwe, Carden's gifts), 6 scenes.
 
-*Note: Map scene images require asset rights confirmation from Golden Goblin Press. Placeholder fog-of-war scenes with text descriptions are used until permission is granted.*
+*Maps: the scenes use one placeholder image with a note that opens the right guide page; there are no book maps.*
 
 ## Installation
 
@@ -81,6 +87,7 @@ coc7-britannia-beyond/
 ├── module.json                              # Manifest (depends on coc7-cthulhu-invictus)
 ├── assets/art/bestiary/                     # Creature portraits (512 px webp)
 ├── assets/tokens/bestiary/                  # Round tokens (400 px webp)
+├── assets/scenes/placeholder-map.webp       # Shared placeholder scene background
 ├── tools/check-assets.py                    # CI: every referenced module file exists
 ├── docs/QA-PLAN.md, docs/ART.md, docs/wiki/ # Test plan; art prompts; wiki pages (copied to the GitHub Wiki)
 ├── lang/en.json                             # English localization
@@ -89,8 +96,8 @@ coc7-britannia-beyond/
 │   ├── bestiary/_source/                    # 39 creature and NPC Actors
 │   ├── journal/_source/                     # 10 lore JournalEntries
 │   ├── patrons-and-organizations/_source/   # 3 organization JournalEntries
-│   ├── the-long-dark/_source/               # 21 adventure documents
-│   └── a-mortal-harvest/_source/            # 18 adventure documents
+│   ├── the-long-dark/_source/               # 1 Adventure (The Long Dark)
+│   └── a-mortal-harvest/_source/            # 1 Adventure (A Mortal Harvest)
 └── .gitignore
 ```
 
