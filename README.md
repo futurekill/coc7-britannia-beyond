@@ -33,26 +33,31 @@ Book creatures have painted portraits and round tokens.
 
 The sídhe of Tír na nÓg are in the Cthulhu Invictus bestiary.
 
-### Lore Journals (10 entries)
+### Lore Journals (12 entries, 69 pages)
 
-Comprehensive setting reference covering the history, geography, people, religion, and supernatural landscape of Roman Britannia, organized by chapter from the sourcebook:
+A paraphrased reference to the setting chapters, in book order. Each page starts with its book page; tables and
+rules are kept. See the wiki page *Lore*.
 
-- The Shadow War of Britannia (overview)
-- A History of Britannia
-- Life in Roman Britannia
-- Geography, Economy & Trade
-- The People of Britannia (Roman settlers, Celtic tribes, Northern tribes)
-- A Tour of the Province (major cities, Hadrian's Wall, Valentia, the frontier)
-- Religion & the Druids
-- The Mythos in Britannia
-- Caledonia, the Land of the Picts
-- Hibernia, the Land of Winter
+- Introduction & Glossary (pp. 4-8)
+- A History of Britannia (pp. 9-13, timeline and governors)
+- Life in Roman Britannia (ch. 3: rule, legions, auxiliaries, client kingdoms)
+- Geography, Economy & Trade (ch. 4: features, routes, distances, economy)
+- The People of Britannia (ch. 5: status, character-creation options, the tribes)
+- A Tour of the Province of Britannia (ch. 6: the South, Valentia, the North, the Frontier)
+- Religion & the Druids (ch. 7: gods, druids, *The Eternal Sacrifice*, temples)
+- Folklore & the Mythos (ch. 10)
+- The Mythos in Britannia (ch. 12: creatures, gods, serpent people, the sídhe and their stat block)
+- Caledonia, the Land of the Picts (ch. 13: history, tribes, Pict warriors, Mythos hooks, notable Picts)
+- Hibernia, the Land of Winter (ch. 14: tribes, gods, warriors, chariot rules, Mythos hooks)
+- The Shadow War of Britannia (overview, with links to the related journals)
 
-### Patrons & Organizations (3)
+### Patrons & Organizations (11, chapter 11)
 
-- **Centuria VII Munerum Extraordinariorum** — Military unit tasked with supernatural threats
-- **The Iron Society** — Druidic resistance network opposing Mythos corruption
-- **Praefectura Civilis VII** — Civilian administration dealing with unexplained events
+- **Patronage in Britannia**: the patronage rules (p. 81).
+- **Patrons**: Amulius Drusus Elvorix, Julia Sabellia, Sergius "The Smile" Veldius, Calvinis Netacius, Cammius
+  Fimbria Trenico, each with their patron bonus (p. 86).
+- **Organizations**: Praefectura Civilis VII, Centuria VII Munerum Extraordinariorum, the Cohort of the Red Oak,
+  the Fellowship of the Silver Spear and the Iron Society.
 
 ## Third-Party IP Advisory
 
@@ -94,8 +99,8 @@ coc7-britannia-beyond/
 ├── styles/britannia.css                     # Supplementary styles
 ├── packs/
 │   ├── bestiary/_source/                    # 39 creature and NPC Actors
-│   ├── journal/_source/                     # 10 lore JournalEntries
-│   ├── patrons-and-organizations/_source/   # 3 organization JournalEntries
+│   ├── journal/_source/                     # 12 lore JournalEntries
+│   ├── patrons-and-organizations/_source/   # 11 patron and organization JournalEntries
 │   ├── the-long-dark/_source/               # 1 Adventure (The Long Dark)
 │   └── a-mortal-harvest/_source/            # 1 Adventure (A Mortal Harvest)
 └── .gitignore

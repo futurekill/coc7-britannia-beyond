@@ -1,0 +1,100 @@
+{
+  "_id": "JmldKqpQOG8I0oqb",
+  "_key": "!journal!JmldKqpQOG8I0oqb",
+  "name": "Folklore & the Mythos",
+  "pages": [
+    {
+      "_id": "qCTztvZVejdbOc4q",
+      "name": "Folklore, myth and magic",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 78–79</em></p>\n<p><em>The chapter's story: guarding a young mother's room, the travellers expose the master of the house as a sídhe\nby shaking his hand with a hidden iron nail; the iron burns him. He calls them \"Milesians\" and agrees to leave the village\nin peace.</em></p>\n<p>Celtic and Roman folklore explains, explores, entertains and educates: the \"lore of the folk\" about ancestry, the land,\nthe seasons and the unknown. Myths are the larger cycles and sagas of gods and heroes, origins and the afterlife, and\nmirror a people's morals.</p>\n<p><strong>Magic</strong> sits where the natural meets the supernatural. Romans treat it as a necessary evil and hide it\n(see the <em>7th Edition Guide to Cthulhu Invictus</em>); Celts weave it into religion and daily life, and respect their\nshamans and druids.</p>\n<h3>Folklore in Britannia</h3>\n<p>In Britannia, folklore is truth: tales are taken as fact, not belief, and Romans and Celts alike accept that the\nOtherworld causes events in this one. Mythos encounters are explained the same way, as darker parts of the Otherworld: a\nwarning not to follow fairies into the woods may really keep children from Tír na nÓg or the worms of the earth; tales of\ndoomed loves with mermaids, merrows or selkies warn against human-seeming things by the water; protective house sigils\nmay descend from wards that imprisoned great Mythos entities.</p>\n<p><em>Sidebar, Celtic attitudes towards magic:</em> in Cthulhu Invictus, Celtic and druidic magic is Mythos magic masked\nby myth: folk magic. Elsewhere folk magic is a minor school (<em>The Grand Grimoire of Cthulhu Mythos Magic</em>), but in\nBritannia it is the \"true\" magic and all other kinds are corruptions. Asking a wise woman, an elder or a druid for a spell\nis ordinary: Blight/Bless Crops for a field, Lame/Heal Animal for a hoof, Seek the Lost for a brooch, Dowsing for a well,\nCharm Animal for an unruly stallion. Magic is a tool like a shovel.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!JmldKqpQOG8I0oqb.qCTztvZVejdbOc4q"
+    },
+    {
+      "_id": "U1Ym5eJxMmSWEUmN",
+      "name": "Mythos themes in folklore",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 79–80</em></p>\n<p>Themes the Keeper can tie to the Mythos:</p>\n<ul>\n<li><strong>Sea folk and sea monsters:</strong> merrow and selkie tales (like Roman mermaid stories) end in heartbreak,\ndrowning or captivity under the sea; some tell of humans becoming sea folk. Many point to deep ones and their hybrids.</li>\n<li><strong>Serpents and dragons:</strong> countless tales of wyrms and dragons that are notably intelligent: the ophidians\n(serpent people) and the worms of the earth, active in the islands for aeons. Heroes' battles with them echo ancient wars\nbetween invading humans and the serpent people. The serpent people have waned for two thousand years but\nstill dwell in hidden places.</li>\n<li><strong>The sídhe and Otherworlds:</strong> beautiful, deceitful, dangerous fairies who carry people (often children)\noff to Tír na nÓg, or leave hollow changelings behind. Where the waking world overlaps the Dreamlands (Tír na nÓg), few\ntravellers return alive, fewer to their own time and place, and many die on return, crumbling to dust as time catches up.</li>\n<li><strong>The Sons of Mil:</strong> tales of five waves of conquest; the last and greatest was led by the sons of Míl\nEspáine, warlords from ancient Hispania, who made humans masters of the islands. In Cthulhu Invictus these are memories of\nreal wars between humans, serpent people and the sídhe. Many sídhe, serpent people and clever worms of the earth still\ncall humans \"Milesians\", sons and daughters of Mil.</li>\n<li><strong>Monsters and madness:</strong> humanoid, goat-like or serpentine monsters below ground, at sea or in other\nworlds, hideous or beautiful, cunning or brutish: deep ones, worms of the earth, sídhe, gof'nn hupadgh, dark young of\nShub-Niggurath. Often the hero is lost in mind, not body.</li>\n<li><strong>Otherworldly knowledge:</strong> both gift and danger, won through trials, often held by gods such as Ceridwen\nor Cernunnos (whom the Keeper may make avatars of Great Old Ones or Outer Gods). Gaining it transforms the seeker for ever,\nas it did Taliesin and Fionn mac Cumhaill.</li>\n</ul>\n<p><em>Placeholders (book pages):</em> Valusia <em>(third-party Mythos; placeholder)</em>, pp. 79–80.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!JmldKqpQOG8I0oqb.U1Ym5eJxMmSWEUmN"
+    }
+  ],
+  "folder": null,
+  "sort": 8000,
+  "flags": {
+    "coc7-britannia-beyond": {
+      "chapter": 10,
+      "category": "lore"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "9.2.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  }
+}

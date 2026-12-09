@@ -4,11 +4,11 @@
   "name": "A Tour of the Province of Britannia",
   "pages": [
     {
-      "_id": "p4OhPsUeZs87qYz7",
-      "name": "Londinium - capital and major city",
+      "_id": "0KxKV1i1KK3NUrU5",
+      "name": "About the tour",
       "type": "text",
       "text": {
-        "content": "<p><em>Content for Londinium - capital and major city — refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 39–40</em></p>\n<p>In the Late Antonine era Britannia is one province in two regions, north and south (in the third century it splits\ninto Britannia Superior and Inferior). The tour divides it into four areas: <strong>the South, Valentia, the North and\nthe Frontier</strong>. Details vary with the historical record: the Keeper may change any town.</p>\n<p><em>The chapter's story: the travellers have crossed the whole province, south, Valentia, north and Trimontium beyond\nthe frontier, and worn out their boots; Rufus admits there are lands beyond Britannia.</em></p>",
         "format": 1,
         "markdown": ""
       },
@@ -32,19 +32,19 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
       },
-      "_key": "!journal.pages!Zy2N8kpLoIpPX4Sl.p4OhPsUeZs87qYz7"
+      "_key": "!journal.pages!Zy2N8kpLoIpPX4Sl.0KxKV1i1KK3NUrU5"
     },
     {
-      "_id": "AP5cF674LU1CbW0D",
-      "name": "Southern cities",
+      "_id": "p4OhPsUeZs87qYz7",
+      "name": "The South: cities",
       "type": "text",
       "text": {
-        "content": "<p><em>Content for Southern cities — refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 40–41</em></p>\n<h3>Settlements of South Britannia</h3><table><thead><tr><th>Settlement</th><th>Modern equivalent</th></tr></thead><tbody><tr><th colspan=\"2\">Cities</th></tr><tr><td>Corinium</td><td>Cirencester</td></tr><tr><td>Londinium</td><td>London</td></tr><tr><th colspan=\"2\">Towns</th></tr><tr><td>Aquae Sulis</td><td>Bath</td></tr><tr><td>Calleva</td><td>Silchester</td></tr><tr><td>Camulodunum</td><td>Colchester</td></tr><tr><td>Clausentium</td><td>Southampton</td></tr><tr><td>Durnovaria</td><td>Dorchester</td></tr><tr><td>Durovernum Cantiacorum</td><td>Canterbury</td></tr><tr><td>Isca Dumnoniorum</td><td>Exeter</td></tr><tr><td>Lindinis</td><td>Ilchester</td></tr><tr><td>Noviomagus Reginorum</td><td>Chichester</td></tr><tr><td>Rutupiae</td><td>Richborough</td></tr><tr><td>Venta Silurum</td><td>Caerwent, Wales</td></tr><tr><td>Venta Belgarum</td><td>Winchester</td></tr><tr><td>Veronae</td><td>High Cross</td></tr><tr><td>Verulamium</td><td>St. Albans</td></tr><tr><th colspan=\"2\">Military installation</th></tr><tr><td>Portus Dubris</td><td>Dover</td></tr></tbody></table>\n<p>For nearly four centuries the south is one of the empire's richest regions (Constantius calls Britain the\n<em>opulentissima insula</em>, \"richest island\"). Romanisation succeeded best here, and governors let the south largely\ngovern itself. By 180 A.D. most southern civitates and towns are run by Celtic kings and chieftains with Roman names and\ntitles; anti-Roman feeling survives only in the countryside and among the powerless.</p>\n<h3>Corinium</h3>\n<p>One of Britannia's largest cities (100–180 A.D.), on an Iron Age site settled by Rome around 50 A.D.; a wool-trade\ncentre that grows from 75 A.D. and is a city by 125. Inside the gated walls: a large forum, massive basilica,\nextravagant temples, baths, markets, shops, a theatre and an arena. Outside: a big amphitheatre, rich villas and two\ncemeteries. Merchants stream through the gates all day.</p>\n<h3>Londinium</h3>\n<p>Founded 47 A.D. on the north bank of the Thames at a natural crossing, near Neolithic settlements; a port that never\nstops growing. Rebuilt after Boudicca (61 A.D.) and after the Hadrianic fire (c. 128 A.D.) on a Roman grid. Over 50,000\npeople (Chapter 5 gives over 30,000); the sound of masons' hammers is everywhere. Outside the stone-built centre, almost\neverything is wood, and wealth falls off quickly; even poor buildings rise two or three storeys. The poor, in their\nthousands, rarely visit the centre.</p>\n<ul>\n<li><strong>Amphitheatre:</strong> plays and meetings, but famous for gladiators, beast fights and executions; crowds of\nover 6,000.</li>\n<li><strong>Basilica:</strong> from 70 A.D., since extended; three storeys, over 215,000 sq ft (19,974.15 m²). The\nadministrative and legal heart of city and province: offices, assemblies, archives, law courts, shrines and the\ntreasury; the whole procurator's staff and most of the governor's. Bureaucracy at its most tangled.</li>\n<li><strong>Forum:</strong> a walled two-storey square attached to the basilica, covered halls on three sides; deals,\nmarket stalls, newsreaders calling the empire's news, provincial declarations, gossip and intrigue.</li>\n<li><strong>Governor's palace:</strong> by the Thames, three storeys of fine stonework. Governor Gnaeus Papirius Aelianus\nAemilius Tuscillus (in office in 145 A.D.) added mosaics and a full theatre; pools, baths, gardens, shrines, said to be\nriddled with secret doors and passages. Stables, barracks for his retinue, guesthouses and stores in the outer walls.</li>\n<li><strong>Fort:</strong> in the north-west corner, for the governor's legion or visiting ones; entry needs military\ncredentials, status or a patron's reference.</li>\n<li><strong>City walls:</strong> unfinished (complete mostly on the south and east); over 8 ft (2.4 m) thick, 10–15 ft\n(3–4.5 m) high, nearly 2 mi (3.2 km) built.</li>\n<li><strong>Mithraeum:</strong> on the Walbrook, paid for by wealthy eastern patrons and still serving them (see the\n<em>7th Edition Guide to Cthulhu Invictus</em>, p. 59).</li>\n</ul>",
         "format": 1,
         "markdown": ""
       },
@@ -68,19 +68,19 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
       },
-      "_key": "!journal.pages!Zy2N8kpLoIpPX4Sl.AP5cF674LU1CbW0D"
+      "_key": "!journal.pages!Zy2N8kpLoIpPX4Sl.p4OhPsUeZs87qYz7"
     },
     {
-      "_id": "Nc5DksqxBRYfJVuu",
-      "name": "Hadrian's Wall - great fortification",
+      "_id": "AP5cF674LU1CbW0D",
+      "name": "The South: towns and sites",
       "type": "text",
       "text": {
-        "content": "<p><em>Content for Hadrian's Wall - great fortification — refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 42–44</em></p>\n<ul>\n<li><strong>Aquae Sulis:</strong> baths and temple at the hot springs, begun 60 A.D.; the Great Bath (also the forum) and\ntemple of Minerva, where Celts worship Sulis. Small but rich: small basilica, amphitheatre, arena, lavish houses, many\nstatues and shrines. Walls c. 150 A.D., cemeteries outside them.</li>\n<li><strong>Calleva (Calleva Atrebatum):</strong> Atrebates stronghold, now as large and rich as a city: high wall, grid,\nforum and basilica, baths, temples, arena, amphitheatre, busy mansiones; a trade and travel hub.</li>\n<li><strong>Camulodunum:</strong> Catuvellauni capital, colonia from 49 A.D.; burned by Boudicca in 60 A.D. and rebuilt\nfully Roman: walls, forum, basilica, many baths, and a great Imperial Cult temple to Claudius.</li>\n<li><strong>Clausentum (Clausentium):</strong> founded 70 A.D. on a bend of the Itchen as a military port for Venta\nBelgarum, moving sea cargo onto river barges; earthworks and a ditch (stone walls later); mostly Belgae; a large\nbathhouse built 170 A.D.</li>\n<li><strong>Durnovaria:</strong> grew round a Legio II Augusta garrison fort beside the Durotriges' hill fort (until\n70 A.D.); small but an important market: small forum and basilica, a temple of Epona, wooden walls, and an amphitheatre\nadapted from a Neolithic henge.</li>\n<li><strong>Durovernum Cantiacorum:</strong> Cantiaci seat, inhabited since the Iron Age (1200–600 B.C.); walled grid town\ncontrolling travel and trade through Dubris and Rutupiae; small basilica, larger forum, mansiones, an Imperial Cult\ntemple to Claudius.</li>\n<li><strong>Isca Dumnoniorum:</strong> Dumnonii capital taken by Legio II Augusta in 43 A.D.; fortress outside built\n55 A.D.; both later walled in stone. A cattle and farming centre; forum and basilica built from the old fortress, markets,\nbaths, two mansiones on the Londinium road, a great Imperial Cult temple and a temple of Jupiter.</li>\n<li><strong>Lindinis:</strong> timber fort of 60 A.D. where the Fosse Way crosses the River Ivel; its vicus grew to\n30 acres (.12 km²) and was replaced by a planned town. By 100 A.D. a small industrial centre (iron, glass, pottery,\nmosaicists); earthworks and stone gates by 180 A.D.</li>\n<li><strong>Noviomagus Regensium (Reginorum):</strong> Regnenses capital, grew from a 43 A.D. invasion supply base; trade\nand industry, small forum, basilica and market, baths, a small amphitheatre, a grand temple of Minerva and Neptune, a\nfew grand houses inside and villas outside.</li>\n<li><strong>Rutupiae:</strong> Claudius' 43 A.D. bridgehead on a Neolithic site; now outshone by Portus Dubris and\nLondinium but busy: small forum and basilica, baths, markets, temples including an Imperial Cult one, two large\nmansions.</li>\n<li><strong>Venonae:</strong> minor settlement founded around 70 A.D. where Fosse Way meets Watling Street; its small timber\nfort (2 acres, 8,094 m²) was demolished for Watling Street by 100 A.D. A place to rest horses and trade news.</li>\n<li><strong>Venta Belgarum:</strong> founded 90 A.D. on the Belgae capital; small and well defended (wooden walls, bank\nand dyke), grid plan, large basilica and forum, temples, markets, a small arena, and unusually many rich houses of\nmarble, mosaic and tile.</li>\n<li><strong>Venta Silurum:</strong> Silures capital from around 70 A.D.; small but with defences over six yards high round\na large temple (now Jupiter's), market, shops and insulae; strategically important and often home to legions.\n<em>Sidebar, The mystery of Venta Silurum:</em> in Cthulhu Invictus the town first stood far to the north and east in\nValentia; it was utterly destroyed and rebuilt near the south coast. The original site is lost, rumoured a blasted ruin;\nthose who know are sworn to silence or dead. What happened there is for the Keeper to decide.</li>\n<li><strong>Verulamium (St. Albans):</strong> Catuvellauni settlement, municipium in 50 A.D., razed by Boudicca a decade\nlater, rebuilt Roman-style between 100 and 180 A.D. (forum, basilica, theatre, wooden walls, baths, shops, a tavern), then\nburned again in 155 A.D. and rebuilt once more.</li>\n</ul>\n<h3>Military installation: Portus Dubris</h3>\n<p>On the south-eastern tip; the province's main link to the empire in the early centuries, and home of the <em>Classis\nBritannica</em> (the fleet). Small but crowded with travellers and merchants: docks, a substantial basilica, smaller\nforum, busy market, mansiones with taverns, few houses, one Imperial Cult temple to Claudius. A place to pass through.</p>\n<h3>Sites of interest</h3>\n<p>Chosen for adventures against the Mythos; the Keeper may add more.</p>\n<ul>\n<li><strong>Stonehenge:</strong> from c. 3100 B.C., on a plain two miles from Amesbury (a Roman camp 100–180 A.D.);\nstanding stones over 12 ft (3.7 m) high and 7 ft (2.1 m) wide with lintels. Once one of prehistoric Britain's most\npotent ritual sites, used by Rome as a shrine; its true power is undiscovered and untapped.</li>\n<li><strong>Glastonbury Tor:</strong> an Iron Age hillfort on a great hill above the fens, with seven symmetrical terraces\n(Glastonbury is a village). In Cthulhu Invictus the peak (over 500 ft / 152.4 m) holds great magic: sídhe tunnels inside\nthe hill lead to a shifting gate to Tír na nÓg, physically reachable only with a magical trigger, otherwise only by\nmagic. The convergence makes a spike of power over a thousand feet high; spells and rituals cast on top far exceed their\nnormal limits.</li>\n<li><strong>Wistman's Wood:</strong> an ancient oak wood on the Dumnonii moors; man-high oaks with trunks sprawling\nsideways over mossy roots and stone, hard to cross and impassable at the centre. Rumours: a druid sorcerer-king lies\nentombed at its heart; or a nameless, ageless monster was imprisoned there by elder druids. The Wild Hunt is said to\nvisit, or live there.</li>\n</ul>",
         "format": 1,
         "markdown": ""
       },
@@ -104,19 +104,19 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
       },
-      "_key": "!journal.pages!Zy2N8kpLoIpPX4Sl.Nc5DksqxBRYfJVuu"
+      "_key": "!journal.pages!Zy2N8kpLoIpPX4Sl.AP5cF674LU1CbW0D"
     },
     {
       "_id": "eFiOb6OlGqBZZLRK",
-      "name": "Valentia - central military zone",
+      "name": "Valentia",
       "type": "text",
       "text": {
-        "content": "<p><em>Content for Valentia - central military zone — refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 44–45</em></p>\n<h3>Settlements of Valentia</h3><table><thead><tr><th>Settlement</th><th>Modern equivalent</th></tr></thead><tbody><tr><th colspan=\"2\">Towns</th></tr><tr><td>Deva</td><td>Chester</td></tr><tr><td>Glevum</td><td>Gloucester</td></tr><tr><td>Moridunum</td><td>Carmarthen</td></tr><tr><td>Segontium</td><td>Caernarfon</td></tr><tr><td>Viroconium Cornoviorum</td><td>Wroxeter</td></tr><tr><th colspan=\"2\">Military installation</th></tr><tr><td>Isca Augusta</td><td>Caerleon</td></tr></tbody></table>\n<p>In Cthulhu Invictus, Valentia is Wales. One of the last druid strongholds; the tribes are mostly peaceful but the army\nremains. Rolling hills, deep valleys, many rivers, and some of the empire's most dangerous Mythos threats (see <em>The\nMythos in Britannia</em>). To Shadow War fighters Valentia is a war zone, and the long valley of the Sabrina (Severn) is\nits front line.</p>\n<ul>\n<li><strong>Deva:</strong> like Isca Augusta, a key military base, home to one or more legions 100–180 A.D.; stone walls\nby 100 A.D. round barracks, offices, baths, shrines, stables and cookhouses; a small theatre, library and fine\namphitheatre; mansiones, insulae, shops and stalls outside. A brothel devoted to the \"Blind Venus\" is rumoured to be a\nfront for a Mythos cult (Y'golonac <em>(third-party Mythos; placeholder)</em>; unconfirmed).</li>\n<li><strong>Glevum:</strong> grew from a legionary camp (c. 75–90 A.D.), expanded by Legio II Augusta veterans; a small\ntown a few miles east of the Severn: forum, small basilica, baths, small arena, temples including an Imperial Cult one,\na few large houses.</li>\n<li><strong>Moridunum:</strong> a military staging post known for its mixed earth, timber and new stone defences; a small\ncivilian population of merchants and smiths serving the legion; tents as common as insulae, a transient feel, and an\noddly large amphitheatre.</li>\n<li><strong>Segontium:</strong> founded 77 A.D. by Agricola, the northernmost fort in Wales; over a thousand soldiers,\nmost busy replacing timber walls with stone (100–180 A.D.). Spartan: baths, cookhouse, a few offices; few craftsmen,\nlittle trade, few visitors.</li>\n<li><strong>Viroconium Cornoviorum:</strong> Cornovii capital, by 100–180 A.D. Britannia's fourth largest town, half a\nsquare mile (1.3 km²); walls up to ten yards high on Cornovii foundations; market hall, two fora, baths and latrines,\nheated insulae, a rich merchant's house with a swimming pool; the marketplace (dedicated 130 A.D.) beside the imperial\ntemple.</li>\n</ul>\n<h3>Military installation: Isca Augusta</h3>\n<p>Founded 74/75 A.D. during Governor Sextus Julius Frontinus' last campaigns against the Silures; headquarters of Legio II\nAugusta until 300 A.D. Stone wall 5 ft (1.5 m) thick by 100 A.D.; granaries, workshops, barracks, hospital, bathhouse,\nlegates' and tribunes' houses, and unusually an amphitheatre inside the fort (burned early in the century, rebuilt 138 A.D.,\nburns again 196 A.D.). From 120 A.D. its vexillations travel the province to put down unrest.</p>",
         "format": 1,
         "markdown": ""
       },
@@ -140,7 +140,7 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
@@ -149,10 +149,10 @@
     },
     {
       "_id": "c7hVF1oU3qr0CyJT",
-      "name": "The North - frontier regions",
+      "name": "The North",
       "type": "text",
       "text": {
-        "content": "<p><em>Content for The North - frontier regions — refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 45–47</em></p>\n<h3>Settlements of the North</h3><table><thead><tr><th>Settlement</th><th>Modern equivalent</th></tr></thead><tbody><tr><th colspan=\"2\">City</th></tr><tr><td>Eboracum</td><td>York</td></tr><tr><th colspan=\"2\">Towns</th></tr><tr><td>Durobrivae</td><td>Water Newton</td></tr><tr><td>Durovigitum</td><td>Godmanchester</td></tr><tr><td>Isurium Brigantum (printed \"Isca Brigantum\")</td><td>Aldborough</td></tr><tr><td>Letocetum (printed \"Letocetum Wall\")</td><td>Staffordshire</td></tr><tr><td>Lindum Colonia</td><td>Lincoln</td></tr><tr><td>Ratae Coritanorum</td><td>Leicester</td></tr><tr><td>Venonis</td><td>High Cross</td></tr><tr><td>Venta Icenorum</td><td>Caistor St Edmund</td></tr><tr><th colspan=\"2\">Military installations</th></tr><tr><td>Branodunum</td><td>Brancaster</td></tr><tr><td>Cataractonium</td><td>Catterick</td></tr><tr><td>Mamucium</td><td>Manchester</td></tr></tbody></table>\n<p>Where the south has wealth and peace, the north has hardship and war: legions still fight tribes and Caledonian\nraiders, the army touches every part of life, and Roman culture barely reaches beyond Eboracum's walls. The north stays\nCeltic, sometimes defiantly; old ways and language unite tribes that often fight each other, and that unity threatens\nRome daily. Almost every centre except Eboracum grew from a camp or a conquered hold; peace needs constant renegotiation.\nMythos threats are more frequent and varied here: cultists and servitor races in the misty forests and hill tunnels.</p>\n<h3>Eboracum, the city of the north</h3>\n<p>Founded 71 A.D. by Legio IX Hispana (the later \"lost\" Ninth), moving north from Lindum Colonia, where the Ouse and Foss\nmeet (supplies and trade) amid open meadows (early warning of attack). A mixed Roman, Romano-Celtic and Celtic town grew\nacross the Ouse to the south and west. A grid city, surprisingly cosmopolitan: small stages, gladiator games, lavish\nparties; rougher fun in the mansiones, taverns and brothels at the edges. The last true bastion of civilisation before the\nWall: a safe staging post, resupply point and place to recover, and a hub where travellers from everywhere meet.</p>\n<ul>\n<li><strong>Multiangled tower:</strong> over 10 yards (9.1 m) near the fortress's west corner, being rebuilt from wood in\nstone; spotters see 50 mi (80 km) by day. Military only; civilians think it odd and rumour an arcane purpose.</li>\n<li><strong>Amphitheatre:</strong> nearly 3,000 seats; mostly gladiators, sometimes Greek tragedy, announcements and\nconcerts.</li>\n<li><strong>Basilica:</strong> smaller than Londinium's and inside the fort: civil and military offices, records, law\ncourts, Imperial Cult shrines; base of visiting governors and procurators.</li>\n<li><strong>Forum:</strong> across the Ouse from the fort; the civilian social centre. Fewer soldiers mean more agitators,\ncriminals and charlatans.</li>\n</ul>\n<h3>Towns of the north</h3>\n<ul>\n<li><strong>Durobrivae:</strong> garrison town in Corieltauvi land, founded around 69 A.D. where Ermine Street crosses the\nNene (\"fort of the bridges\"); famous by 100 A.D. for smooth, brilliant white pottery, a major export that has made some\nresidents rich.</li>\n<li><strong>Durovigitum:</strong> civil town left by a demolished fort; burned by Boudicca, rebuilt. In 120 A.D. the\nsecond-largest mansio in Britannia was built, with a lavish bathhouse; both richly decorated. A market town.</li>\n<li><strong>Isurium Brigantum:</strong> Brigantes capital with walls a little over 4 yards (3.7 m) and many towers,\nremodelled on a Roman grid; growing and rich, with fine mosaic-floored houses.</li>\n<li><strong>Letocetum:</strong> fortress of 50 A.D. for Legio XIV Gemina against the Brigantes; poor farmland could not\nfeed it, so in 58 A.D. a smaller fort was built and the XIV moved to Viroconium. A trading post: amphitheatre and temple of\nMinerva c. 70 A.D.; three successive mansiones (the second c. 100, the third c. 130 A.D. with a bathhouse and basilica).</li>\n<li><strong>Lindum Colonia:</strong> founded c. 50 A.D., colonia in 83 A.D. for Legio IX Hispana veterans; walls with four\ngates, small forum, water tower, temples with mosaics, two mansions; a market and transport hub.</li>\n<li><strong>Ratae Coritanorum:</strong> Coritani capital, Roman from 80 A.D., run by its Romano-Celtic elite by 100 A.D.;\nbasilica, forum, great market, baths, gymnasium, mansiones, small aqueduct, shrines and a brothel; a key north–south\ntrade hub.</li>\n<li><strong>Venonis:</strong> the same crossroads settlement described as Venonae under the South (the book lists it in\nboth).</li>\n<li><strong>Venta Icenorum:</strong> Iceni civitas on the River Tas; grid laid c. 70 A.D., thriving by 150 A.D.; stone\nwall and ditch, amphitheatre, basilica, forum, baths with cold rooms and saunas; exports Iceni gold and silverwork.</li>\n</ul>\n<h3>Military fortifications of the north</h3>\n<ul>\n<li><strong>Branodunum</strong> (\"fort of the raven\"): timber fort built after Boudicca's revolt, with a small village.</li>\n<li><strong>Cataractonium:</strong> timber fort of 70 A.D. for Agricola's Caledonian campaigns, soon rebuilt in stone, with\na small town, an amphitheatre and temples to Veterus (a Germanic god), Ceres and Lugh (Brythonic god of war, arts and\ncrafts).</li>\n<li><strong>Mamucium:</strong> turf and timber fort of 79 A.D. for an auxiliary cohort; a vicus by 100 A.D.; abandoned and\ndemolished in 140 A.D., rebuilt larger in timber in 160 A.D. with larger granaries and a new vicus (stone walls 200 A.D.).</li>\n</ul>",
         "format": 1,
         "markdown": ""
       },
@@ -176,7 +176,7 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
@@ -185,10 +185,10 @@
     },
     {
       "_id": "a9CaKAwJfOtRrt9Z",
-      "name": "The Frontier - edge of Roman control",
+      "name": "The North: sites of interest",
       "type": "text",
       "text": {
-        "content": "<p><em>Content for The Frontier - edge of Roman control — refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, p. 47</em></p>\n<ul>\n<li><strong>Alderley Edge</strong> (Cheshire), \"The Edge\": a red sandstone escarpment 120 yards high that has drawn people\nfor tens of thousands of years with a strange exuberance. The land, and its people, are unusually fertile; some say the\ndruids trapped a god behind the cliff. <em>Keeper:</em> only the eldest druids know that an avatar of Shub-Niggurath\nsleeps beneath it, held by powerful wards that still hold, perhaps not for long. Romans dreaming of the Magna Mater\nare drawn here, and in 145 A.D. there is talk of mining the Edge.</li>\n<li><strong>Castlerigg:</strong> stone circle near Keswick, c. 3200 B.C., used by druids (with earlier works) since 5000 B.C.;\nin 145 A.D. its forty stones are a Roman muster and parade ground, with an overnight camp about 220 yards square nearby.\nIt sits where three ley lines cross: lightning often strikes the stones, and unnatural colours hover inside in mist or\nrain. The Keeper may make it a gate to Tír na nÓg, or a nexus where spells cast inside are far more powerful or\nsuccessful.</li>\n<li><strong>Ravenscar:</strong> one of the Yorkshire coast signal stations warning against Picts and Germanic raiders,\neach manned by two soldiers year-round. Here more than forty soldiers have vanished between 100 and 145 A.D.; others went\nmad or killed themselves. Inquiries bring confused tales of demons, sirens and dead men walking from the sea; one mad\nsoldier claimed local tribes are in league with tall \"fish-men\" who eat human flesh.</li>\n</ul>",
         "format": 1,
         "markdown": ""
       },
@@ -212,16 +212,52 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
       },
       "_key": "!journal.pages!Zy2N8kpLoIpPX4Sl.a9CaKAwJfOtRrt9Z"
+    },
+    {
+      "_id": "Nc5DksqxBRYfJVuu",
+      "name": "The Frontier",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 48–49</em></p>\n<p>Beyond the north lies the military zone, cut by two walls, with scattered villages living off the garrisons. Pictish war\nparties, and worse, raid south on dark nights. Investigators come here chasing leads, advising the army, or defending a\nwall against something far worse than painted barbarians.</p>\n<ul>\n<li><strong>The Antonine Wall:</strong> ordered by Antoninus Pius against Caledonian attacks; begun 142 A.D., 100 mi\n(161 km) north of Hadrian's Wall; 39 mi (62.8 km) from the Firth of Forth to the Firth of Clyde. A raised earth bank 10 ft\nhigh and 16 ft wide (3–4.9 m) with a steep ditch in front and a wooden palisade on top; sixteen small forts. Built over\n12 years, used for only eight more, abandoned in 162 A.D. on Marcus Aurelius' order.</li>\n<li><strong>Arbeia</strong> (Shields, Tyne and Wear): founded 160 A.D. at the Tyne mouth to guard the sea route to the\nWall; soon the Wall's main supply port and a cosmopolitan seaport.</li>\n<li><strong>Camelon:</strong> fort a mile north of the Antonine Wall, built 83 A.D., earth ramparts and a double ditch,\nguarding a harbour on the Forth; a fortified annexe holds baths and a large mansio.</li>\n<li><strong>Coria (Corbridge):</strong> large turf and timber fort of 84 A.D. for the <em>Ala Gallorum Petriana</em>\n(auxiliary cavalry); burned 105 A.D. and rebuilt, in stone c. 140 A.D.; after 163 A.D. abandoned as a fort and turned into\na civic centre with temples and granaries.</li>\n<li><strong>Habitancum:</strong> 13 mi (21 km) north of Coria; small turf and timber fort of 4 acres (16,187 m²) with\nditches, held 122–180 A.D. by the <em>Cohors IV Gallorum Equitata</em> (Gallic cavalry); abandoned early in the third\ncentury.</li>\n<li><strong>Hadrian's Wall:</strong> begun 122 A.D.; 80 miles from the Tyne to the Solway Firth, 16–20 ft (4.9–6.1 m) high\nand 8–10 ft (2.4–3 m) thick, a fort every five miles (8 km) with 1,000–1,500 soldiers each; a steep ditch to the north and\na shallower one to the south. Less vital once the Antonine Wall is built, it again becomes the empire's edge when Marcus\nAurelius, facing war in the East and on the German frontier and a spreading plague, withdraws in 162 A.D.</li>\n<li><strong>Luguvalium (Carlisle):</strong> founded 72 A.D., the westernmost fort of Hadrian's Wall; a large town outside\nits high stone walls: shops, stalls, temples, two mansiones, insulae.</li>\n<li><strong>Trimontium (Newstead):</strong> turf and timber fort of 80 A.D., 60 mi (96.6 km) north of Hadrian's Wall.\nLargely disused 105–c. 140 A.D. but an occasional trading post with the Caledonians; rebuilt from 140 with two-metre stone\nwalls as a logistics and manufacturing hub (civilians nearly 3,000). After 160 A.D. more barracks and fewer civilians;\nabandoned in 180 A.D.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!Zy2N8kpLoIpPX4Sl.Nc5DksqxBRYfJVuu"
     }
   ],
   "folder": null,
-  "sort": 5000,
+  "sort": 6000,
   "flags": {
     "coc7-britannia-beyond": {
       "chapter": 6,
@@ -236,7 +272,7 @@
     "duplicateSource": null,
     "coreVersion": "13",
     "systemId": "CoC7",
-    "systemVersion": "0.10.0",
+    "systemVersion": "9.2.0",
     "createdTime": null,
     "modifiedTime": null,
     "lastModifiedBy": null

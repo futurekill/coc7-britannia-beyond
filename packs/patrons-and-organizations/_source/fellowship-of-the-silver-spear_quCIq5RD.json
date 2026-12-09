@@ -1,0 +1,64 @@
+{
+  "_id": "quCIq5RDmXRz3npR",
+  "_key": "!journal!quCIq5RDmXRz3npR",
+  "name": "Fellowship of the Silver Spear",
+  "pages": [
+    {
+      "_id": "zuVkBJY2heNJKkNB",
+      "name": "Fellowship of the Silver Spear",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 85–86</em></p>\n<p>When humans came to rule Britain and the ophidians and sídhe withdrew, a sídhe noblewoman taught magic to tribal priests\nto fight the Mythos and keep the prisons of the gods her people had subdued. The druids' fall ended that partnership and\nbegan another.</p>\n<p><strong>Allura of the Silver Spear</strong>, fascinated by the \"World of Iron\", appears in many forms to help those\nfighting the Shadow War (protecting Britain also protects Tír na nÓg, and costs no sídhe blood). She now organises and\ndirects human teams. Agents receive simple spells (mostly Folk magic; see <em>The Grand Grimoire of Cthulhu Mythos\nMagic</em>), minor protective charms and enchanted weapons, as tools or rewards.</p>\n<p>It was never an equal partnership: the sídhe send humans on near-hopeless missions, manipulate them, and sacrifice or\nbetray them when it suits, especially to save sídhe lives. Some agents stay for the magic; some leave; a few stay to\nundermine it (see <em>The Iron Society</em>).</p>\n<p><em>Keeper, Allura's secret:</em> she counts every human life the Fellowship saves; at one hundred she takes her payment,\nalways a human child (often a newborn) replaced by a changeling. She turns the child into a sídhe and gives or sells it to a\nsídhe couple; nearly all sídhe under 250 years old came from her. She takes only children of parents who impressed her,\nso successful agents' own children are likely targets. She does not consciously know that she was once a stolen human\nchild herself.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!quCIq5RDmXRz3npR.zuVkBJY2heNJKkNB"
+    }
+  ],
+  "folder": null,
+  "sort": 10000,
+  "flags": {
+    "coc7-britannia-beyond": {
+      "chapter": 11,
+      "orgType": "organization"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "9.2.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  }
+}

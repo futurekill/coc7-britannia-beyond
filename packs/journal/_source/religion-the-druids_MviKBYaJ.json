@@ -5,10 +5,10 @@
   "pages": [
     {
       "_id": "Vq0x9hIhRkw2pyhS",
-      "name": "Religion & the Druids",
+      "name": "Religion in Britannia",
       "type": "text",
       "text": {
-        "content": "<p><em>Celtic religious practices, druidic order's history and current status. Druids created stories and cautionary tales about Mythos threats. Suppressed by Romans but still influential.</em></p><p><em>Refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 50–51</em></p>\n<p><em>The chapter's story: in a bathhouse, an old tattooed native woman, a druid, tells Dexia that the wizard Vilbus\nVatlius is far north between the walls, east of the Votadini, and that the sister of the one Dexia saw die \"in the library\nby the sea\" grows strong. She gives silver knotwork charms for Dexia, Zosimos and the hound, but none for the\ncenturion.</em></p>\n<p>Few decisions in Britannia are made without asking the will of the gods or the ancestors; Romans and Celts alike live in\na web of rituals, omens, wards and superstitions. Some who know too much hope ritual will hold back the Mythos; others\nknow better.</p>\n<p>Religion is mostly the empire's (see the <em>7th Edition Guide to Cthulhu Invictus</em>, pp. 58–59), plus Druidism and\nCeltic paganism, both in decline through Roman persecution and Celtic assimilation. Towns have temples of the Imperial\nCult, Mithras, Isis and Osiris and the Olympians; Judaism, Christianity and other \"fringe\" faiths meet in halls and homes.\nOnly beyond Rome's reach, in Caledonia and Hibernia, do Celts openly worship their own gods or follow the druids.</p>\n<p>Most people follow several faiths at once; a Celtic noble may join the Imperial Cult to impress Rome while keeping the old\nrites. People worship the gods of their trade and place: a Gangani fisherman on the Llŷn Peninsula a sea god, an Iceni\nfarmer a sun god and a healing goddess, a Roman spy in Caledonia a goddess of shadow. Roman and Celtic gods are freely\npaired, such as Belenus with Apollo.</p>\n<p><strong>Celtic paganism</strong> is polytheistic nature worship: seasons and the land, gods with animal or natural\naspects (stag horns, a home in the sea or a grove). In Cthulhu Invictus, cultists confuse several Celtic gods with avatars\nof Elder or Outer Gods or with very powerful Sídhe.</p>\n<p><em>Sidebar, Mythology:</em> British, Scottish, Irish and Welsh traditions share one Celtic root; the same god may have\nmany names and stories from region to region.</p>",
         "format": 1,
         "markdown": ""
       },
@@ -32,16 +32,196 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
       },
       "_key": "!journal.pages!MviKBYaJbFyxdrhp.Vq0x9hIhRkw2pyhS"
+    },
+    {
+      "_id": "MQaEkrvCUi3yIvlb",
+      "name": "Gods of the Celtic pantheon",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 52–53</em></p>\n<table><thead><tr><th>Deity</th><th>Associations</th><th>Variants</th><th>Mythos connection</th></tr></thead><tbody><tr><td><strong>Aengus</strong></td><td>Love and youth</td><td>Aonghus, Angus, Mac Óg, Maponos, The Fair</td><td>Patron of the Sídhe</td></tr><tr><td><strong>Belenus</strong></td><td>Sun; daytime and summer</td><td>Bel, Beli Mawr, Fair Shining One, Sun God</td><td>—</td></tr><tr><td><strong>Brigit</strong></td><td>Healing, poetry, smithing; dawn and spring</td><td>Brighid, Brigid, Bríd, The Three, The Triple-Faced Goddess</td><td>Three benevolent Sídhe sisters, all of the same name</td></tr><tr><td><strong>Cailleach</strong></td><td>Winter and night; storm, darkness, creativity</td><td>Caillagh, Beira, Bhéara, Bheur, Queen of Winter, Winter Mother, The Dark Hag, The Veiled One</td><td>—</td></tr><tr><td><strong>Camulos</strong></td><td>War; blood, sunset, autumn</td><td>Camulus, Camu, The War God</td><td>—</td></tr><tr><td><strong>Ceridwen</strong></td><td>Reincarnation, transformation, inspiration; change, stories, wisdom</td><td>Crooked One, The Crooked Woman, The Keeper of the Cauldron</td><td>Shapeshifting avatar of Shub-Niggurath</td></tr><tr><td><strong>Cernunnos</strong></td><td>Beasts, nature, forests; animals, fertility, wealth</td><td>The Green Man, The Horned One, Peaked One, Lord of the Wild, The Ram-Horned Serpent</td><td>Avatar of Nyarlathotep, called \"The Corrupter\" by the Sídhe</td></tr><tr><td><strong>Dagda</strong></td><td>Strength, fertility, farming, weather; leader of the Tuatha Dé Danann</td><td>Daghdha, Dag Dia, The Dagda, Ollathir, The Good God</td><td>—</td></tr><tr><td><strong>Dana</strong></td><td>Wisdom, regeneration, death; mother of the Tuatha Dé Danann</td><td>Ana, Anu, Danu, Anann</td><td>Father and/or leader of the Sídhe (as printed)</td></tr><tr><td><strong>Lugh</strong></td><td>Light and the arts; storm, thunder, ravens</td><td>Lug, Lugus, Lugos, Lord of Light, Lámhfhada (\"The Long Arm\"), Samildánach (\"Skilled in All Arts\")</td><td>—</td></tr><tr><td><strong>Manannán</strong></td><td>Sea and death; oceans, open water, dreams</td><td>Manann, Mannin, Manandán, Manawydan fab Llyr, Manannan Mac Y Leir, Oirbsiu, Oirbsen</td><td>Spectral avatar of Cthulhu</td></tr><tr><td><strong>Morrigan</strong></td><td>War, fate, nightmare; dream, prophecy, carrion crows</td><td>Mórrígan, Morríghan, Morrígu, The Morrigan, Queen of Phantoms, the three Morrígna (Badb, Macha, Nemain)</td><td>Patron of the Sídhe, especially bean-sídhe and baobhan sith (banshees and vampires)</td></tr><tr><td><strong>Nuada</strong></td><td>Hunting and fishing; healing and the sea</td><td>Nuada Airgetlám, Nuadu, Nudd, Nudons, Nodens, Nechtan</td><td>Avatar of the Elder God Nodens</td></tr><tr><td><strong>Ogma</strong></td><td>Knowledge and language; song, speech, wealth</td><td>Ogmius, The Old Man, The Golden One</td><td>—</td></tr><tr><td><strong>Rhiannon</strong></td><td>Horses, journeys, the moon; quests, riddles, desire</td><td>Rigantona, Epona, The Rider, The Enchantress, The Great Queen</td><td>—</td></tr><tr><td><strong>Scáthach</strong></td><td>War and shadow; martial arts, arms and armour</td><td>Sgàthach an Eilean, Sgitheanach, Sgathaich, The Shadow, Warrior Maid</td><td>Immortal Sídhe warrior and trainer</td></tr><tr><td><strong>Taranis</strong></td><td>Sky, thunder, fire; death and sacrifice</td><td>Taran, The Thunder God</td><td>—</td></tr><tr><td><strong>Toutatis</strong></td><td>The people; protection in battle</td><td>Teutates, Tot</td><td>—</td></tr></tbody></table>\n<h3>Worship of the pantheon</h3>\n<p>Tribes are selective. Only a few gods are worshipped everywhere (most often Cernunnos, Dana, Dagda, Rhiannon and\nTaranis); the rest of the pantheon of heroes, ancestors, demigods and gods varies. Warlike tribes favour Camulos or\nTaranis, coastal tribes Nuada or Manannán, the rich elite Ogma or Cernunnos. Local cults worship gods bound to a place:\nSul or Sulis in the hot springs of Aquae Sulis, the war god Lenus in the forest round Venta Silurum. The lowest spirits\nand heroes are found at a single grove or peak.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!MviKBYaJbFyxdrhp.MQaEkrvCUi3yIvlb"
+    },
+    {
+      "_id": "0dq04W63HjyBXR9j",
+      "name": "The druids",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 53–54</em></p>\n<p>The least understood people in Britain, and they mean it to be so. Greek and Roman accounts contradict each other:\nBritish or continental, savage pre-Celtic cult or learned elite, butchers or protectors of life. Late Antonine Romans see\na hostile priest caste of blood magic and human sacrifice working with rebels, and carry out the policy of killing every\ndruid without looking further. <em>(The chapter's quotations from \"Spurius Niger\" and a \"druidic mantra\" are\nfictional.)</em></p>\n<h3>The truth about druids</h3>\n<p>The druids were the stabilising force that let the warlike Celts thrive: a third class below the nobles and far above\ncommoners, drawn from every tribe and gender, and belonging to no tribe, so they could travel anywhere in safety. Their\nroles:</p>\n<ul>\n<li><strong>Adviser</strong> to nobles on any great undertaking, for the good of all tribes; their word on the gods' will\nwas hard to ignore.</li>\n<li><strong>Lawyer and mediator</strong> in Celtic law and disputes.</li>\n<li><strong>Counsellor</strong> on daily life: planting, building, marriage, trade.</li>\n<li><strong>Historian:</strong> memorised oral history and witnessed great events.</li>\n<li><strong>Teacher</strong> of the nobles' written language and of many skills (\"a sort of travelling internet\").</li>\n<li><strong>Healer:</strong> herbalist, surgeon, midwife, bone-setter, tooth-puller.</li>\n<li><strong>Clergy:</strong> the link to the gods and the Otherworld; rituals, festivals, blessings, sacred sites, and the\nbalance with unseen realities.</li>\n</ul>\n<p>Druids were chosen as children for intelligence, memory or wisdom and trained apart for twenty or thirty years.</p>\n<p><strong>Bards</strong> are a sub-class of the order: teachers, counsellors and historians who neither heal nor perform\nrites. As poets and musicians they shape opinion: they sing of heroes and mock villains, and reputation is worth as much as\nlife to a Celt. Harming a bard is a great taboo.</p>\n<p><strong>The Druidic faith</strong> teaches balance: within families, tribes and between tribes; between the physical\nworld, the spirit world and the Otherworld between them; and between people and nature, which must be respected and\nharmed as little as possible.</p>\n<p><em>Keeper's note:</em> Chapter 5 says druid character options are in this chapter, but the book prints none.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!MviKBYaJbFyxdrhp.0dq04W63HjyBXR9j"
+    },
+    {
+      "_id": "wwYr2yXRumO7Hyda",
+      "name": "Druids versus the Mythos",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 54–55</em></p>\n<p>The druids always fought the Mythos as a corruption of the balance, destroying many threats over centuries at great\ncost. Mythos knowledge was a curse, but their only weapon. Great Old Ones could only be imprisoned, never killed; Outer\nGods were kept away by constantly maintained bargains, many needing human sacrifice (usually condemned criminals or war\ncaptives) for the good of all. Wards were bound to physical markers: stone circles, great mounds at places of power,\ncarvings, embroidery or painted knotwork. Neglected, they fade or break. The war was never won; ground was slowly lost,\nthen Rome shattered the defences, and the Mythos is now quickly regaining its power in Britannia.</p>\n<h3>The Tyraullte druids</h3>\n<p>Some druids were corrupted (<em>Tyraullte</em>, \"corrupted, polluted\") by pride, greed, hate, revenge or despair at\nRoman rule, and secretly served the things they had fought: wearing down wards and bargains and loosening the Great Old\nOnes' bonds. True druids killed them when found; both sides kept the struggle secret to protect the order's standing.</p>\n<h3>The conflict with Rome</h3>\n<p>Most druids urged resistance, fearing outsiders would neglect or break the prisons and bargains. The Tyraullte pushed\nhardest for violence and atrocities, knowing Rome's brutal answer would destroy the order. Hunted, the order retreated to\nValentia, where its worst prisoners were held.</p>\n<p><strong>The collapse.</strong> Around 57 A.D. Governor Suetonius Paulinus launched a war of extermination, driving the\ndruids west to their island stronghold of Mona. Most Tyraullte slipped away first to keep serving their masters in the new\nprovince; the true druids stayed and died, children in training included, burned on great pyres. The druids' power in\nBritain was broken.</p>\n<h3>The druids today</h3>\n<p>The order is gone. Survivors hide from Rome, the emboldened Tyraullte and the freed Mythos. Most are very old (the purge\nwas over 80 years ago in 145 A.D.), but some trained successors in secret; young druids are rare, bards only a little\nless so. They have no plans to revive the order or the bardic council; they help where they can and avoid notice. A druid\nseldom reveals themself, even to save humanity: a secret told cannot be untold.</p>\n<h3>Repercussions</h3>\n<p>Hardly any governor suspects that the druids and their sacred landscape protected Britain from the Mythos. Rome keeps\nkilling druids and destroying stones, shrines and sigils until 410 A.D., so between 43 and 410 A.D. many Mythos entities,\nservitor races and even Great Old Ones wake or return.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!MviKBYaJbFyxdrhp.wwYr2yXRumO7Hyda"
+    },
+    {
+      "_id": "bWhFApvVupTI4MDv",
+      "name": "Mythos tome: The Eternal Sacrifice",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, p. 56</em></p>\n<p>After the druids' defeat at Ynys Môn, several occult treatises, above all Oscarios Tabularius' <em>De Aeterno\nSacrificio</em> (178 A.D.), discussed the druids' \"ultimate sacrifice\". All rely on the account of the inquisitor Placus\nFlorius, who tortured druids for the governor and delivered a full, if fantastical, report: a contract binding each druid,\nin life and after death, to protect the living and the land from \"strange others\" (Tabularius suggests the Old Ones).\nTabularius argued the sacrifice is eternal: dead druids' spirits pass into an oak or a standing stone, where living\ndruids can draw on their power.</p>\n<ul>\n<li><strong>Sanity loss:</strong> 1D8</li>\n<li><strong>Cthulhu Mythos:</strong> +2/+6 percentiles</li>\n<li><strong>Mythos rating:</strong> 24</li>\n<li><strong>Study:</strong> 36 weeks</li>\n<li><strong>Suggested spells:</strong> any the Keeper wants, mostly Folk Magic, Environmental and Enchantment spells (see\n<em>The Grand Grimoire of Cthulhu Mythos Magic</em>, pp. 23–24).</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!MviKBYaJbFyxdrhp.bWhFApvVupTI4MDv"
+    },
+    {
+      "_id": "WPKC7tgkkLAGCt2W",
+      "name": "Britannia's temples",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, p. 56</em></p>\n<p>Most active temples stand in the cities, civitates and coloniae; rich landowners and merchants build smaller ones near\ntheir villas. Celtic temples are few and modest, partly because Rome built over them. Temples proclaim Rome's power (the\ngreat Imperial Cult temples tell the Celts that Rome's gods stand above all) and are social centres for festivals.</p>\n<p>A temple centres on its <em>cella</em>, with altar and divine image (candles and incense for rites, food and wine for\nfeasts); side rooms hold statues, equipment or private altars, and priests and acolytes live in small rooms or behind.\nOnly priests enter the cella; worshippers pass through to leave coins, pottery, figurines or votives and whisper a prayer.\nFestivals and ceremonies happen on the portico or the square in front. Londinium has over a dozen provincial temples,\nCamulodunum eight, Eboracum five; a rural temple may serve several towns.</p>\n<p>Imperial Cult temples stand where Rome won great victories; small roadside and riverside shrines honour local spirits\nand protectors of travellers. Roman temples most often honour Apollo, Cybele, Juno, Jupiter, Mars, Minerva and the Imperial\nCult; Celtic ones Cernunnos, Dagda, Dana, Rhiannon and Taranis. The god most widely worshipped by Romans, Romano-Celts and\nCelts alike is the horse goddess Rhiannon, Epona to the Romans.</p>\n<p><em>Keeper's note:</em> temples breed intrigue, political, economic or Mythos-driven. Priests are powerful and can be\nmanipulated, the Imperial Cult above all; priests, acolytes and Celtic shamans are more aware of magic and ritual than\nmost.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!MviKBYaJbFyxdrhp.WPKC7tgkkLAGCt2W"
     }
   ],
   "folder": null,
-  "sort": 6000,
+  "sort": 7000,
   "flags": {
     "coc7-britannia-beyond": {
       "chapter": 7,
@@ -56,7 +236,7 @@
     "duplicateSource": null,
     "coreVersion": "13",
     "systemId": "CoC7",
-    "systemVersion": "0.10.0",
+    "systemVersion": "9.2.0",
     "createdTime": null,
     "modifiedTime": null,
     "lastModifiedBy": null

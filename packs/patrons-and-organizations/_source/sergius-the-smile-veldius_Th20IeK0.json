@@ -1,0 +1,64 @@
+{
+  "_id": "Th20IeK0W8JIJwhe",
+  "_key": "!journal!Th20IeK0W8JIJwhe",
+  "name": "Sergius \"The Smile\" Veldius",
+  "pages": [
+    {
+      "_id": "P5ELmIQt36DCBgxW",
+      "name": "Sergius \"The Smile\" Veldius",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 83, 86</em></p>\n<p><strong>Camulodunum crime boss.</strong> Son of a Celtic brothel matron and an unknown Roman customer; raised in the\nbrothel, he learned to read and to manage people. Too slight (SIZ 40) to be a bouncer, he became a skilled manager. When\nhis mother died, the local criminal collegium claimed her brothel; after two years of war he emerged as one of\nCamulodunum's six crime bosses. He controls nearly a dozen brothels, gambling dens and drinking houses; fair, feared for\ncunning and ruthlessness, admired for charm and insight (Charm 75%, Insight 75%). His collegium, the <strong>North Ward\nConsortium</strong>, has almost a hundred thieves, fences, enforcers and mercenaries.</p>\n<p>He knows monsters wear human form and that magic is real, and that heroes who fight them die, go mad or sink into doom:\n\"Why join the ranks of the damned when you can hire them outright?\" He keeps several investigator groups as well-paid\nclients and expects them to drop everything when a witch, sorcerer, cultist or inhuman thing enters his territory, and to\nhandle it quickly and quietly. He pays a bonus for a witch or sorcerer handed to the vigiles with proof, which makes the\nConsortium look good. Currently the cult of the Dark Venus is pushing into his territory with secret brothels.</p>\n<h3>Patron bonus</h3>\n<p>Clients of lower-middle status or below (Status 50% or lower) get +10 to their daily expenses (as printed); 25% discounts\nat any establishment, legal or not, the Consortium controls; and a bonus die on Intimidation in Camulodunum when they say\nthey are friends of Veldius.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!Th20IeK0W8JIJwhe.P5ELmIQt36DCBgxW"
+    }
+  ],
+  "folder": null,
+  "sort": 4000,
+  "flags": {
+    "coc7-britannia-beyond": {
+      "chapter": 11,
+      "orgType": "patron"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "9.2.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  }
+}

@@ -4,11 +4,11 @@
   "name": "Geography, Economy & Trade",
   "pages": [
     {
-      "_id": "IGnejvk2sAxwlQZJ",
-      "name": "Geographic features and terrain",
+      "_id": "BaV9McuOnORDbVRx",
+      "name": "Britannia at a glance",
       "type": "text",
       "text": {
-        "content": "<p><em>Content for Geographic features and terrain — refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, p. 23</em></p>\n<p>Britain and Hibernia form a large archipelago. The misty isles off western and northern Caledonia, and northern\nHibernia, are still largely unknown to Rome, which is content to exploit the known mainland.</p>\n<ul>\n<li><strong>Total area:</strong> c. 60,000 sq mi / c. 155,400 sq km.</li>\n<li><strong>Population:</strong> c. 2,600,000.</li>\n<li><strong>Terrain:</strong> rugged hills and low mountains in the north, low hills in the middle, rolling hills and plains\nin the south; heavily forested except in the south.</li>\n<li><strong>Longest river:</strong> the Sabrina (Severn), 220 mi / 354 km.</li>\n<li><strong>Largest lake:</strong> Windermere, 6 sq mi / 15.5 sq km (the lake table gives 16 sq km).</li>\n<li><strong>Deepest lake:</strong> Wast Water, 249 ft / 76 m.</li>\n<li><strong>Largest mountain range:</strong> the Pennines, c. 19,000 sq mi / c. 49,210 sq km, much of north Britannia.</li>\n<li><strong>Highest peak:</strong> Snowdon in Valentia (north Wales), 3,560 ft / 1,085 m.</li>\n<li><strong>Largest island:</strong> Monapia or Manavia Insula (Isle of Man), 355 sq mi / 919 sq km.</li>\n<li><strong>Largest bay:</strong> Cardigan Bay, 1,600 sq mi / 4,144 sq km.</li>\n</ul>\n<p><em>The chapter's story: on a wet road the travellers watch an export caravan pass, with fleeces, long-horned cattle,\npainted pottery and lumber, and at its rear a line of chained captives, women, and a cage of children bound for the\nslave markets.</em></p>",
         "format": 1,
         "markdown": ""
       },
@@ -32,19 +32,19 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
       },
-      "_key": "!journal.pages!cgbCfCJoPFtGcHk6.IGnejvk2sAxwlQZJ"
+      "_key": "!journal.pages!cgbCfCJoPFtGcHk6.BaV9McuOnORDbVRx"
     },
     {
-      "_id": "oVcQBl8etOcVak2c",
-      "name": "Climate and weather",
+      "_id": "IGnejvk2sAxwlQZJ",
+      "name": "Major geographical features",
       "type": "text",
       "text": {
-        "content": "<p><em>Content for Climate and weather — refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, p. 25</em></p>\n<h3>Rivers</h3><table><thead><tr><th>Name</th><th>Miles</th><th>Kilometres</th></tr></thead><tbody><tr><td>Sabrina (Severn)</td><td>220</td><td>354</td></tr><tr><td>Tamesis (Thames)</td><td>215</td><td>346</td></tr><tr><td>Trivona (Trent)</td><td>195</td><td>314</td></tr><tr><td>Great Ouse</td><td>143</td><td>230</td></tr><tr><td>Wye</td><td>134</td><td>215</td></tr><tr><td>Ure</td><td>129</td><td>208</td></tr><tr><td>Nen (Nene)</td><td>100</td><td>160</td></tr><tr><td>Avon</td><td>96</td><td>154</td></tr><tr><td>Ituna (Eden)</td><td>90</td><td>145</td></tr><tr><td>Tina (Tyne)</td><td>73</td><td>117</td></tr><tr><td>Mersey</td><td>70</td><td>113</td></tr><tr><td>Tees</td><td>70</td><td>113</td></tr><tr><td>Exe</td><td>60</td><td>97</td></tr></tbody></table><h3>Lakes</h3><table><thead><tr><th>Name</th><th>Sq miles</th><th>Sq km</th></tr></thead><tbody><tr><td>Windermere</td><td>6</td><td>16</td></tr><tr><td>Ullswater</td><td>3</td><td>10</td></tr><tr><td>Derwentwater</td><td>2</td><td>5</td></tr><tr><td>Bassenthwaite</td><td>2</td><td>5</td></tr><tr><td>Llyn Tegid</td><td>2</td><td>5</td></tr><tr><td>Llangorse</td><td>1</td><td>2.5</td></tr><tr><td>Llyn Cowlyd</td><td>0.5</td><td>1.3</td></tr><tr><td>Llyn Padarn</td><td>0.4</td><td>1</td></tr></tbody></table><h3>Peaks</h3><table><thead><tr><th>Name</th><th>Feet</th><th>Metres</th></tr></thead><tbody><tr><td>Snowdon</td><td>3,560</td><td>1,085</td></tr><tr><td>Crib y Ddysgl</td><td>3,496</td><td>1,066</td></tr><tr><td>Carnedd Llewelyn</td><td>3,491</td><td>1,064</td></tr><tr><td>Carnedd Dafydd</td><td>3,425</td><td>1,044</td></tr><tr><td>Glyder Fawr</td><td>3,284</td><td>1,001</td></tr><tr><td>Glyder Fach</td><td>3,262</td><td>994</td></tr><tr><td>Scafell Pike</td><td>3,209</td><td>978</td></tr><tr><td>Helvellyn</td><td>3,114</td><td>949</td></tr><tr><td>Cross Fell</td><td>2,930</td><td>893</td></tr></tbody></table><h3>Bays</h3><table><thead><tr><th>Name</th><th>Sq miles</th><th>Sq km</th></tr></thead><tbody><tr><td>Cardigan Bay</td><td>1,600</td><td>4,144</td></tr><tr><td>Lyme Bay</td><td>312</td><td>808</td></tr><tr><td>Ramsey Bay</td><td>216</td><td>559</td></tr><tr><td>Moricambe</td><td>120</td><td>311</td></tr><tr><td>Metaris Aestuarium (The Wash)</td><td>100</td><td>259</td></tr></tbody></table><h3>Islands</h3><table><thead><tr><th>Name</th><th>Sq miles</th><th>Sq km</th></tr></thead><tbody><tr><td>Monapia / Manavia Insula</td><td>355</td><td>919</td></tr><tr><td>Ynys Môn</td><td>276</td><td>715</td></tr><tr><td>Vectis</td><td>147</td><td>381</td></tr><tr><td>Isle of Sheppey</td><td>58</td><td>150</td></tr><tr><td>Hayling Island</td><td>17</td><td>44</td></tr><tr><td>Foulness Island</td><td>16</td><td>41</td></tr></tbody></table>\n<p>Britannia is small (just under 60,000 sq mi) but rich, and only 21 mi / 34 km from Gaul. The south is fertile plain and\nlow chalk hills broken by thick forest; the eastern fens are drained for farmland; the western hills hold tin and other\nmetals; the northern uplands mix farming and mining. Forests teem with game and rivers with fish.</p>",
         "format": 1,
         "markdown": ""
       },
@@ -68,19 +68,19 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
       },
-      "_key": "!journal.pages!cgbCfCJoPFtGcHk6.oVcQBl8etOcVak2c"
+      "_key": "!journal.pages!cgbCfCJoPFtGcHk6.IGnejvk2sAxwlQZJ"
     },
     {
-      "_id": "1kxsONkqE4DOXQ0x",
-      "name": "Agriculture and farming",
+      "_id": "oVcQBl8etOcVak2c",
+      "name": "Climate",
       "type": "text",
       "text": {
-        "content": "<p><em>Content for Agriculture and farming — refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 25–26</em></p>\n<p>To a Roman, Britannia is gloomy, stormy, foggy and dreary, a storm-tossed island in Oceanus. Rain, mist and fog hide\nthe land, blur judgement and cost time; the weather favours whoever lives in the shadows, brigands or things older than\nhistory. It is a climate made for the Shadow War.</p>\n<ul>\n<li><strong>Spring</strong> (March–May): cool and calm; snow possible in March. Warmer days bring downpours and\nthunderstorms.</li>\n<li><strong>Summer</strong> (June–August): warmest and sometimes sunniest; near-daily storms between sunny spells, very\nheavy rain in the south, east and north; heatwaves of up to a week.</li>\n<li><strong>Autumn</strong> (September–November): the most unsettled; weather changes by the hour and cannot be\npredicted, broken by odd summery spells of a week or more.</li>\n<li><strong>Winter</strong> (December–February): windy, wet, cold and cloudy; the wettest season. Snow is unusual\n(commoner in Caledonia), but sudden blizzards can last days, especially in the north. Morning frosts and icy fogs.</li>\n</ul>\n<p><strong>Temperatures:</strong> summer highs near 30 °C / 86 °F in the south and Londinium, only 20 °C / 68 °F in the\nfar northern isles; winter lows of −10 °C / 14 °F in the south and −20 °C / −4 °F in the far north. The south and\nHadrian's Wall differ by about 6–8 degrees, and the south is sunnier.</p>\n<p><strong>Severe weather:</strong> gales, cyclones and rarely hurricanes bring floods to low ground (especially the\nsouth), flash floods near fast rivers and coastal mudslides; summer droughts are rare. Long extremes are unusual, but the\nKeeper is encouraged to play up the weather for mood, drama and suspense.</p>",
         "format": 1,
         "markdown": ""
       },
@@ -104,19 +104,19 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
       },
-      "_key": "!journal.pages!cgbCfCJoPFtGcHk6.1kxsONkqE4DOXQ0x"
+      "_key": "!journal.pages!cgbCfCJoPFtGcHk6.oVcQBl8etOcVak2c"
     },
     {
       "_id": "Tgmd0kDuriBEGQ2H",
-      "name": "Trade routes and commerce",
+      "name": "Travel and trade routes",
       "type": "text",
       "text": {
-        "content": "<p><em>Content for Trade routes and commerce — refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 26–27</em></p>\n<p>Before 43 A.D., trade moved by sea, river and winding Iron Age tracks; goods went by pony or ox-cart, slowly. Rome\nbuilt roads at once to move troops, messages and supplies, linking camps, depots and the empire. Over the occupation\nmore than 7,500 mi / 12,070 km of road are laid; legionaries and auxiliaries do the work under military engineers, and\nthere is always another project.</p>\n<p><strong>Construction:</strong> layered stone and gravel form a raised bank (<em>agger</em>) with canted sides and\nwide drainage ditches, topped with compacted gravel. A milestone marks every mile; the longest ways have up to 400. The\nfull width with ditches (used by walkers and animals when troops or caravans fill the road) is 20–40 ft / 6–12 m. Southern\nroads are wider and better; frontier roads are rough, the worst a gravel agger barely 5 ft wide.</p>\n<p><strong>The great roads</strong> of the period:</p>\n<ul>\n<li><strong>Watling Street</strong>, from Rutupiae (Richborough, Kent) to Viroconium Cornoviorum (Wroxeter), the artery\nfrom the Thames and Londinium to the north-west; site of the battle that ended Boudicca's revolt.</li>\n<li><strong>Fosse Way</strong>, from Lindum Colonia (Lincoln) to Isca Dumnoniorum (Exeter), an almost perfectly straight\n200 mi / 322 km.</li>\n<li><strong>Ermine Street</strong>, the longest, over 400 mi / 644 km, from Londinium through Eboracum (York) to Hadrian's\nWall and southern Caledonia.</li>\n</ul>\n<p>The book's road map (p. 26) also shows Stane Street, Dere Street, Akeman Street and the Portway.</p>\n<p>Journeys of days or weeks now take a fraction of the time, opening trade and social and political ties between\ntribes. Rebels use the roads too, so forts and fortlets guard the main ones. Once roads reach the ports, Britannia's\nlumber, metals, livestock, horses, dogs and slaves flow out and Roman luxuries flow in.</p>\n<p><strong>Roadside towns.</strong> Military resupply stations every 10–12 miles serve the legions and the <em>cursus\npublicus</em> (imperial post). They grow into villages with <em>mansiones</em> (inns, taverns and brothels), smiths,\ncartwrights, merchants and entertainers.</p>\n<p><strong>By sea and river.</strong> Water is still cheaper for bulk goods, and boat plus road is often best for troops.\nCanals extend river traffic and ports gain new docks. The only way to Rome is by ship; sailors, pilots and harbour\nmasters matter as much as legions.</p>",
         "format": 1,
         "markdown": ""
       },
@@ -140,7 +140,7 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
@@ -148,11 +148,11 @@
       "_key": "!journal.pages!cgbCfCJoPFtGcHk6.Tgmd0kDuriBEGQ2H"
     },
     {
-      "_id": "HlxtRhDo3kJtLbWr",
-      "name": "Economic resources",
+      "_id": "yK5IGfkl1bYuVC4y",
+      "name": "Destinations and distances",
       "type": "text",
       "text": {
-        "content": "<p><em>Content for Economic resources — refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 27–28</em></p>\n<p>Distances on the main routes. \"For\" is the first stop on that road; \"Onto\" lists places further along it.\nNames are as printed (the book uses both Veronae and Veronis).</p>\n<h3>South Britannia</h3><table><thead><tr><th>Road departing</th><th>For</th><th>Onto</th></tr></thead><tbody><tr><td>Aquae Sulis NE</td><td>Corinium (36 mi / 58 km)</td><td>Veronae, Lindum Colonia</td></tr><tr><td>Aquae Sulis E</td><td>Calleva (78 mi / 126 km)</td><td>Londinium, Portus Dubris</td></tr><tr><td>Aquae Sulis SW</td><td>Isca Dumnoniorum (102 mi / 164 km)</td><td></td></tr><tr><td>Calleva NW</td><td>Corinium (59 mi / 95 km)</td><td>Veronae</td></tr><tr><td>Calleva E</td><td>Londinium (50 mi / 80 km)</td><td>Portus Dubris</td></tr><tr><td>Calleva S</td><td>Venta Belgarum (27 mi / 43 km)</td><td>Noviomagus Reginorum</td></tr><tr><td>Calleva SW</td><td>Durnovaria (88 mi / 143 km)</td><td>Isca Dumnoniorum</td></tr><tr><td>Calleva W</td><td>Aquae Sulis (78 mi / 126 km)</td><td></td></tr><tr><td>Londinium N</td><td>Lindum Colonia (143 mi / 230 km)</td><td>Eboracum, Isurium, Cataractonium, Hadrian's Wall</td></tr><tr><td>Londinium NE</td><td>Camulodunum (67 mi / 108 km)</td><td>Venta Icenorum</td></tr><tr><td>Londinium NW</td><td>Verulamium (25 mi / 40 km)</td><td>Veronae, Letocetum, Viroconium, Deva, Segontium</td></tr><tr><td>Londinium S</td><td>Noviomagus Reginorum (81 mi / 130 km)</td><td></td></tr><tr><td>Londinium SE</td><td>Durovernum Cantiacorum (62 mi / 100 km)</td><td>Rutupiae, Portus Dubris</td></tr><tr><td>Londinium W</td><td>Calleva (50 mi / 80 km)</td><td>Durnovaria, Isca Dumnoniorum, Aquae Sulis, Corinium, Glevum, Isca Augusta</td></tr></tbody></table><h3>North Britannia</h3><table><thead><tr><th>Road departing</th><th>For</th><th>Onto</th></tr></thead><tbody><tr><td>Deva NE</td><td>Mancunium (40 mi / 64 km)</td><td>Eboracum</td></tr><tr><td>Deva SE</td><td>Viroconium (50 mi / 80 km)</td><td>Letocetum, Veronis, Londinium</td></tr><tr><td>Deva W</td><td>Segontium (68 mi / 109 km)</td><td></td></tr><tr><td>Eboracum N</td><td>Isurium (17 mi / 27 km)</td><td>Luguvalium, Cataractonium, Hadrian's Wall</td></tr><tr><td>Eboracum S</td><td>Lindum Colonia (80 mi / 129 km)</td><td>Londinium</td></tr><tr><td>Eboracum SE</td><td>Mancunium (72 mi / 116 km)</td><td>Deva</td></tr><tr><td>Lindum Colonia N</td><td>Eboracum (80 mi / 129 km)</td><td>Luguvalium, Isurium, Cataractonium, Hadrian's Wall</td></tr><tr><td>Lindum Colonia S</td><td>Londinium (143 mi / 230 km)</td><td></td></tr><tr><td>Lindum Colonia SW</td><td>Veronis (130 mi / 209 km)</td><td>Corinium</td></tr><tr><td>Veronae N</td><td>Lindum Colonia (130 mi / 209 km)</td><td></td></tr><tr><td>Veronae SE</td><td>Londinium (75 mi / 121 km)</td><td>Portus Dubris</td></tr><tr><td>Veronae SW</td><td>Corinium (65 mi / 105 km)</td><td>Aquae Sulis, Isca Dumnoniorum</td></tr><tr><td>Veronae W</td><td>Viroconium (40 mi / 64 km)</td><td>Letocetum, Deva</td></tr><tr><td>Viroconium N</td><td>Deva (50 mi / 80 km)</td><td>Segontium</td></tr><tr><td>Viroconium E</td><td>Letocetum (28 mi / 45 km)</td><td>Veronis, Londinium</td></tr><tr><td>Viroconium SW</td><td>Isca Augusta (94 mi / 151 km)</td><td>Moridunum</td></tr></tbody></table>",
         "format": 1,
         "markdown": ""
       },
@@ -176,19 +176,19 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
       },
-      "_key": "!journal.pages!cgbCfCJoPFtGcHk6.HlxtRhDo3kJtLbWr"
+      "_key": "!journal.pages!cgbCfCJoPFtGcHk6.yK5IGfkl1bYuVC4y"
     },
     {
-      "_id": "yK5IGfkl1bYuVC4y",
-      "name": "Connections to Empire and beyond",
+      "_id": "1kxsONkqE4DOXQ0x",
+      "name": "The economy",
       "type": "text",
       "text": {
-        "content": "<p><em>Content for Connections to Empire and beyond — refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 28–29</em></p>\n<p>Rome invaded mainly to exploit Britain's resources. Celtic tribes had long grown rich exporting metals (above all\nlead, silver, copper and tin), grain, livestock and hunting dogs to the continent, so Rome knew what it would gain, and\nits hopes were soon exceeded.</p>\n<h3>Primary exports and imports</h3>\n<table><thead><tr><th>Industry</th><th>Exports</th><th>Imports</th></tr></thead><tbody>\n<tr><td>Agriculture</td><td>Grain (esp. wheat, barley), livestock (esp. cattle, pigs, sheep), oysters, shellfish</td><td>Fruit (esp. cherries, dates, figs, lemons, grapes, plums), olives, spices, vegetables (esp. asparagus, cabbages, celery, cucumbers, onions, peas)</td></tr>\n<tr><td>Arts / crafts</td><td>Art, jewellery, pottery</td><td>Art, glass, ivory, jewellery, literature, pottery</td></tr>\n<tr><td>Forestry and wildlife</td><td>Dogs, fish, lumber (esp. oak and pine), wild boar</td><td>Pheasants, swans</td></tr>\n<tr><td>Labour</td><td>Gladiators, slaves</td><td>Skilled labour</td></tr>\n<tr><td>Manufacturing</td><td>Clothing (esp. woollen), leather, pewter, raw textiles</td><td>Arms and armour, coinage, olive oil, papyrus, salted fish, wine</td></tr>\n<tr><td>Mining</td><td>Metals (esp. copper, gold, iron, lead, silver, tin), quarried rock (esp. chalk, flint, limestone, sandstone, slate), salt</td><td>Asbestos, marble, precious gems</td></tr>\n</tbody></table>\n<p>The procurator runs the economy: markets, trade policy, banks and credit, with silver coin and market prices. Like the\nempire's, the economy suffers inflation and slumps with each emperor's whims, yet it flourishes. Romans in Britain grow\nricher every year, more than elsewhere; senators, patricians and merchants often leave very wealthy. Romano-Celts gain\nless, Celts least, but even they live better.</p>\n<h3>Banking and taxation</h3>\n<p>There is no provincial bank; the imperial one mostly moves military funds. Banking and lending go through an\n<em>argentarius</em> (often a merchant turned banker) or a rich patron lending from their own fortune, unregulated and\nuninsured.</p>\n<p>Taxes: civic (poll and land), income or business, and travel and transport (at ports and borders). The system is\nconvoluted and impossible to dispute. Most pay 2–5% of their yearly income; rates drop to ease relations or soar in time\nof war. Governors short of money often invent claims against rich Romano-Celts, or even Roman elites, to clear provincial\nor personal debts.</p>",
         "format": 1,
         "markdown": ""
       },
@@ -212,16 +212,52 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
       },
-      "_key": "!journal.pages!cgbCfCJoPFtGcHk6.yK5IGfkl1bYuVC4y"
+      "_key": "!journal.pages!cgbCfCJoPFtGcHk6.1kxsONkqE4DOXQ0x"
+    },
+    {
+      "_id": "HlxtRhDo3kJtLbWr",
+      "name": "Commodities, coinage and alcohol",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, p. 29</em></p>\n<p>Goods leave daily through Londinium, Rutupiae (Richborough) and Portus Dubris (Dover) for Gaul and the empire.\nExports far outweigh imports, which are mostly luxuries and food for Romans, soldiers and the Romanising elite. Oak and pine\ngo to shipyards and forts, livestock to slaughterhouses, grain to granaries, cloth to clothe soldiers and citizens; hunting\ndogs and Celtic slaves serve legions and households.</p>\n<p><strong>Mines</strong> matter most. Gold and silver add wealth, but lead is the most sought-after metal (pipes, baths,\nand minting coins). Copper and tin make bronze and pewter; iron has many domestic and military uses, especially arms and\narmour. Celtic jewellery with its interlaced knotwork is prized across the empire; Celtic slaves, and a few gladiators,\nreach Carthage, Athens and Antioch.</p>\n<h3>Coinage of Britannia</h3>\n<p>Britannia uses the same currency as the rest of the empire.</p>\n<table><thead><tr><th>Coin</th><th>Value</th></tr></thead><tbody>\n<tr><td>Aureus (gold; pl. aurei)</td><td>100 sestertii</td></tr>\n<tr><td>Denarius (silver; pl. denarii)</td><td>4 sestertii</td></tr>\n<tr><td>Sestertius (brass; pl. sestertii)</td><td>1 sestertius</td></tr>\n<tr><td>Dupondius (middle brass; pl. dupondii)</td><td>½ sestertius</td></tr>\n<tr><td>As (low brass; pl. asses)</td><td>¼ sestertius</td></tr>\n</tbody></table>\n<h3>Alcohol</h3>\n<p>After oak and pine, apples, wheat and hops are the most prized plants, for drink. Grapes are not native, so Britons\nbrew ale and cider, and mead from diluted honey is very popular; all have cooking and medicinal uses. Drink that has gone\noff is spiced with pepper, black myrtle or wormwood, which leads to new drinks from other fruit and vegetables and to\ndried fruit in brewing. Wine never goes out of fashion.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!cgbCfCJoPFtGcHk6.HlxtRhDo3kJtLbWr"
     }
   ],
   "folder": null,
-  "sort": 3000,
+  "sort": 4000,
   "flags": {
     "coc7-britannia-beyond": {
       "chapter": 4,
@@ -236,7 +272,7 @@
     "duplicateSource": null,
     "coreVersion": "13",
     "systemId": "CoC7",
-    "systemVersion": "0.10.0",
+    "systemVersion": "9.2.0",
     "createdTime": null,
     "modifiedTime": null,
     "lastModifiedBy": null

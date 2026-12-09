@@ -1,0 +1,64 @@
+{
+  "_id": "axWHkXNt6ANMKt25",
+  "_key": "!journal!axWHkXNt6ANMKt25",
+  "name": "Cammius Fimbria Trenico",
+  "pages": [
+    {
+      "_id": "gJgqRdj4kMkzEChH",
+      "name": "Cammius Fimbria Trenico",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 84, 86</em></p>\n<p><strong>Retired legion engineer and road builder.</strong> Over fifty, battle-scarred, with an eyepatch over his lost\nright eye. A Romano-Celtic provincial, he served more than half his life with Legio XV Apollinaris on the Armenian border,\nrising to tribune; after 25 years he was kept on as an <em>evocatus</em>, and in his 31st year a wound ended his career with\nan honourable medical discharge (<em>Misso Causaria</em>, as printed) and full pension. Bored at home, and with engineers drawn north\nto the walls, he spent his pension training his many nephews, relatives and their friends into a copy of his old unit,\ncombat training included. They win road and bridge contracts across the province and are known for excellent work.</p>\n<p>When he found huge hoof prints sunk deep in a forest where his men were to build a road, tracks he had seen once in\nArmenia, he hired specialists in \"the Shadow War\", as his old legion called it. It became a lasting arrangement: a kelpie on\na river to be bridged, a ghostly seductress on an aqueduct hilltop. Fair and generous but disciplined, he hates delays and\nprotects his crews (mostly blood relatives) from the Mythos; he wants clients who work fast on little information and short\nnotice.</p>\n<h3>Patron bonus</h3>\n<p>+5% when dealing with the military (+10% with Legio XV members) and with Romano-Celtic people; and he can be consulted\non Mythos matters involving Roman roads (+2 bonus dice to the roll, as printed).</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!axWHkXNt6ANMKt25.gJgqRdj4kMkzEChH"
+    }
+  ],
+  "folder": null,
+  "sort": 6000,
+  "flags": {
+    "coc7-britannia-beyond": {
+      "chapter": 11,
+      "orgType": "patron"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "9.2.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  }
+}

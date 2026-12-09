@@ -5,10 +5,10 @@
   "pages": [
     {
       "_id": "1hjV2TVsyYyhsgtp",
-      "name": "Praefectura Civilis VII",
+      "name": "Praefectura Civilis VII (Civic Division VII)",
       "type": "text",
       "text": {
-        "content": "<p><em>Provincial security and intelligence organization based in Londinium. Commands Centuria VII for armed operations on sensitive matters.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 84–85</em></p>\n<p>Investigator groups native to Britannia include the Army of Metilius (<em>7th Edition Guide to Cthulhu Invictus</em>,\np. 104) and the four in this pack. The veil between the world, the Dreamlands and the Mythos is thin here, and thinner\nevery year because of Rome's damage; a few surviving druids still keep up their defences.</p>\n<p>Hidden in the provincial bureaucracy. Most who notice it think it manages informers in the households of doubtful\nCeltic nobles. In truth it funds and runs up to four teams of Mythos investigators for the governor.</p>\n<p><strong>Origins.</strong> While Londinium was rebuilt after Boudicca's revolt, builders met many ghosts; the province hired\nprofessional psychopomps (\"soul conductors\") to lay the dead to rest, and one group took an exclusive contract for food,\nhousing, funding and a modest stipend. It soon took on cultists, magic and Mythos creatures.</p>\n<p><strong>Today:</strong> four teams work from safe houses: the north (Eboracum), the west (Deva in Valentia), the south\n(Aqua Sulis, as printed) and Londinium itself. Their mandate includes discretion: keep operations secret, answer vaguely, and use\ntheir letters of authority to win help from officials and sometimes military commanders. It also keeps the soldiers of\nthe <strong>Centuria VII</strong> (see that entry).</p>\n<p>How it fits the budget, and who commands it, is a mystery. Governors are sometimes, not always, told of it; very few know\nof the Shadow War, and some governors are themselves under its investigation.</p>\n<p><strong>The Vault:</strong> its greatest secret, a secure chamber of Mythos tomes, magic artefacts and dangerous alien\ndevices, directly below the Centuria VII barracks.</p>",
         "format": 1,
         "markdown": ""
       },
@@ -32,7 +32,7 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
@@ -41,9 +41,10 @@
     }
   ],
   "folder": null,
-  "sort": 2000,
+  "sort": 7000,
   "flags": {
     "coc7-britannia-beyond": {
+      "chapter": 11,
       "orgType": "organization"
     }
   },
@@ -55,7 +56,7 @@
     "duplicateSource": null,
     "coreVersion": "13",
     "systemId": "CoC7",
-    "systemVersion": "0.10.0",
+    "systemVersion": "9.2.0",
     "createdTime": null,
     "modifiedTime": null,
     "lastModifiedBy": null

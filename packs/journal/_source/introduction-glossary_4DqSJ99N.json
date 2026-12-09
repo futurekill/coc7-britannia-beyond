@@ -1,0 +1,136 @@
+{
+  "_id": "4DqSJ99NLaKqHvrg",
+  "_key": "!journal!4DqSJ99NLaKqHvrg",
+  "name": "Introduction & Glossary",
+  "pages": [
+    {
+      "_id": "Uzoyq0ecaL1AD130",
+      "name": "Why Britannia?",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, p. 4</em></p>\n<ul>\n<li><strong>The land.</strong> An island across the sea, then good roads and many rivers; a few large, modern,\ncosmopolitan cities; between them hills, forests, mountains, valleys, marshes, and frequent sudden rain.</li>\n<li><strong>A local Mythos.</strong> The Sabrina Valley (the Severn Valley) is home to several Great Old Ones from\nRamsey Campbell's fiction <em>(third-party Mythos; placeholder)</em>.</li>\n<li><strong>History.</strong> Conquest, the campaigns against the druids, alliances, risings and betrayals between\nRome and the tribes and among the tribes themselves. Old wounds still matter.</li>\n<li><strong>Women.</strong> Roman society is patriarchal (see the <em>7th Edition Guide to Cthulhu Invictus</em>, p. 17),\nbut Britons are used to powerful women and warrior queens. After Boudicca, men think twice before slighting a woman.</li>\n<li><strong>Folklore.</strong> The home of fairy tales: heroes, witches, monsters, and the sídhe who cross from beyond\nthe veil to meddle and sometimes steal people away.</li>\n<li><strong>Beyond the wall and the sea.</strong> Hibernia lies across the sea to the north-west, Caledonia beyond\nHadrian's or the Antonine Wall. Hibernian slavers raid the coasts and Caledonians raid the north. Rome and both\npeoples share one enemy, the Mythos: enough to make them occasional allies?</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!4DqSJ99NLaKqHvrg.Uzoyq0ecaL1AD130"
+    },
+    {
+      "_id": "QOROOFIFxD0ArnRD",
+      "name": "Glossary",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, p. 5</em></p>\n<dl>\n<dt>Argentarius</dt><dd>A rich merchant turned banker and moneylender.</dd>\n<dt>Brittunculi</dt><dd>\"Nasty little Britons\": a Roman insult for tribal Britons, above all those who reject Rome.</dd>\n<dt>Caledonia</dt><dd>\"Land of the Picts\", beyond Hadrian's (later the Antonine) Wall; never truly conquered.\nTribes: Otadini, Damnonii, Novantae, Selgovae, Votadini.</dd>\n<dt>Celtic tribes of Britannia</dt><dd>Atrebates, Belgae, Brigantes, Cantii, Carvetii, Catuvellauni, Cornovii, Cotitani,\nDecangii, Demetae, Dobunni, Durotriges, Dumnonii, Gangani, Iceni, Ordovices, Parisi, Regni, Silures, Trinovantes.</dd>\n<dt>Centuria VII Munerum Extraordinariorum</dt><dd>\"7th Special Service Centuria\": officially part of Londinium's\nwatch, used against riots; secretly the armed arm of Praefectura Civilis VII.</dd>\n<dt>Centurio regionarius</dt><dd>A veteran centurion who manages relations with one or more tribes.</dd>\n<dt>Civitas / civitates</dt><dd>Tribal civic capitals with their own local senates.</dd>\n<dt>Colonia / coloniae</dt><dd>Settlements that start as military bases and become homes for veterans; other towns\nare founded independently.</dd>\n<dt>Concilium provinciae</dt><dd>The yearly provincial council in Londinium: town leaders report, petition the\ngovernor or procurator, and profess loyalty.</dd>\n<dt>Cornicularii</dt><dd>Respected veterans who run the officium in Londinium.</dd>\n<dt>Corruption</dt><dd>The druids' word for the Mythos and its influence.</dd>\n<dt>Curia</dt><dd>Local councils under the governor and procurator.</dd>\n<dt>Cursus publicus</dt><dd>The imperial post and courier service.</dd>\n<dt>Domus</dt><dd>A town house of the upper classes and rich freedmen.</dd>\n<dt>Hibernia</dt><dd>\"The Land of Winter\", across the Mare Hibernicum; the edge of the known world, never conquered.</dd>\n<dt>Legatus juridicus</dt><dd>A senior legal adviser to the governor.</dd>\n<dt>Legatus legionis</dt><dd>Legion commander; in Britannia the governor holds this role.</dd>\n<dt>Mansions</dt><dd>Public or private rest stops with inns, taverns and brothels.</dd>\n<dt>Mansio / mansiones</dt><dd>Government buildings that serve as embassy, post office and inn at once.</dd>\n<dt>Municipium</dt><dd>A town or city.</dd>\n<dt>Officium</dt><dd>The governor's and procurator's staff in Londinium: chosen officials, advisers and clerks.</dd>\n<dt>Ophidians</dt><dd>Survivors and descendants of the ancient serpent people.</dd>\n<dt>Praefectura Civilis VII</dt><dd>\"Civic Division VII\": a secret office in the provincial bureaucracy that runs\nteams of Mythos investigators and Centuria VII for the governor.</dd>\n<dt>Praefectus civitatis</dt><dd>A civil official who manages relations with tribes when they are less friendly.</dd>\n<dt>Ráth</dt><dd>A circular earth-walled enclosure: a Hibernian chief's fort and home.</dd>\n<dt>Sídhe</dt><dd>(Pronounced \"shee\".) Immortal, innately magical, capricious people of Tír na nÓg who sometimes\ndeal with the World of Iron.</dd>\n<dt>Tír na nÓg</dt><dd>(Pronounced \"teer-na-noog\".) \"Land of the Young\", the sídhe's home: a reflection of the\nhuman world, between the Wall of Sleep and the Dreamlands.</dd>\n<dt>Tyraullte druids</dt><dd>Druids corrupted by pride and the Mythos, who fight the surviving druids and use the\nMythos to drive Rome out.</dd>\n<dt>Vexillation</dt><dd>A detachment of a legion sent to deal with a smaller problem.</dd>\n<dt>Vici</dt><dd>Communities (small, but some grow large) that trade with a fort's soldiers and nearby tribes.</dd>\n<dt>World of Iron</dt><dd>The sídhe's name for the human world (iron poisons them).</dd>\n<dt>Worms of the earth</dt><dd>Degenerate, mutated descendants of the serpent people.</dd>\n</dl>\n<h3>Place names</h3>\n<table><thead><tr><th>Latin</th><th>Modern</th></tr></thead><tbody>\n<tr><td>Fretum Gallicum</td><td>Straits of Dover</td></tr><tr><td>Germanicus Oceanus</td><td>German Ocean</td></tr>\n<tr><td>Mare Britannicum</td><td>English Channel</td></tr><tr><td>Mare Pigrum</td><td>North Sea</td></tr>\n<tr><td>Monapia or Manavia Insula</td><td>Isle of Man</td></tr><tr><td>Oceanus Hibernicus</td><td>Irish Sea</td></tr>\n<tr><td>Sabrina Valley</td><td>Severn Valley</td></tr><tr><td>Tamesis</td><td>River Thames</td></tr>\n<tr><td>Valentia</td><td>Wales</td></tr><tr><td>Verginium Mare</td><td>St George's Channel</td></tr>\n</tbody></table>\n<p><em>Placeholders (book pages):</em> Valusia <em>(third-party Mythos; placeholder)</em>, p. 5.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!4DqSJ99NLaKqHvrg.QOROOFIFxD0ArnRD"
+    },
+    {
+      "_id": "rraClgZHYl4aqunj",
+      "name": "Introduction",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 6–8</em></p>\n<p>To the Romans, Britain lay at the very edge of the known world, across an ocean full of sea monsters. Most of what\nwe know of it comes from Roman writers; the Celts kept their history orally, and that voice is lost.</p>\n<p>In the Cthulhu Invictus default period (100–180 A.D.) Britannia is a province of contradictions: conquered and\nbrutally oppressed, yet peaceful, productive and richer than it will be again for a thousand years after Rome\nleaves. \"Britannia\" and \"Britons\" are Roman words; the many rival tribes shared only their language, Brythonic.</p>\n<p>Beneath both histories lies a third. Long before humans, the islands held two empires, now fallen but not gone,\nand they are home to entities, gods and servitors, waiting in the shadows. Their strength is growing as the barriers\nkept by the druids and other mystics crumble.</p>\n<h3>Becoming Britannia</h3>\n<p>Rome landed at Rutupiae (Richborough) in 43 A.D. and changed everything: coinage and trade routes, laws, civil\nservice and taxes, Latin and literacy among the elite, Romanised Britons, forts and walls, towns and roads. The Celtic\nelite and the ambitious middle classes can work the system for profit; the poor, and above all slaves, suffer.</p>\n<p>Rome's hatred of the druids and shamans had a hidden cost: for thousands of years their rites had barely held the\ndarkness in check. Subjugating the tribes and hunting the druids has weakened the island's defences, and Great Old\nOnes and other entities have grown stronger or broken free. Roman walls do little against that tide.</p>\n<p><em>The chapter opens with a short story (Dexia, a Vestal; the scholar Zosimos; the centurion Galarius Rufus and\nhis hound Brita) that continues through the book.</em></p>\n<p>See @UUID[Compendium.coc7-britannia-beyond.journal.JournalEntry.bmMyAfj2Xw4JUj7C]{The Shadow War of Britannia} for the hidden war against the Mythos.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!4DqSJ99NLaKqHvrg.rraClgZHYl4aqunj"
+    }
+  ],
+  "folder": null,
+  "sort": 1000,
+  "flags": {
+    "coc7-britannia-beyond": {
+      "chapter": 1,
+      "category": "lore"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "9.2.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  }
+}

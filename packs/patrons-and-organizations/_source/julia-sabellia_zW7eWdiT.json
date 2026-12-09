@@ -1,0 +1,64 @@
+{
+  "_id": "zW7eWdiThlhoMYD2",
+  "_key": "!journal!zW7eWdiThlhoMYD2",
+  "name": "Julia Sabellia",
+  "pages": [
+    {
+      "_id": "hRoMRBwW8ndCpMNq",
+      "name": "Julia Sabellia",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 82–83, 86</em></p>\n<p><strong>Eboracum merchant patrician.</strong> Born rich in Rome and married at fourteen to a Sicilian cavalry officer in\nEboracum, she was widowed three seasons later when he died of illness on patrol in Caledonia. Minerva Lucatacis, a blunt\nRomano-Celtic patrician, and her husband Tertius Naevius Lucatacus, a retired <em>legatus juridicus</em>, took her in as a\nsecond daughter. At 24 she married Suedius Carisius, second son of a rich provincial Londinium family; her northern\ncontacts and gift for negotiation made the family rich, and by thirty she ran a small merchant empire from Eboracum while\nher husband pursued literature, local history, folklore, art and astrology.</p>\n<p>Welcoming and charming, of average height and build, easily taken for an equestrian lady on a stroll. Well liked; even\nrivals respect her. Officially working for her husband, she runs clients across the \"Sabellius\" business in the north (its\nexact interests are for the Keeper). When reports of dangerous mysteries come in, she and her husband pool their knowledge,\nand if a threat seems real, she calls on clients experienced with such things.</p>\n<h3>Patron bonus</h3>\n<p>+5% Status in Eboracum; a 30% discount at any business she runs; and her husband's expertise for research: Astrology\n65%, Occult 75%.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!zW7eWdiThlhoMYD2.hRoMRBwW8ndCpMNq"
+    }
+  ],
+  "folder": null,
+  "sort": 3000,
+  "flags": {
+    "coc7-britannia-beyond": {
+      "chapter": 11,
+      "orgType": "patron"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "9.2.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  }
+}

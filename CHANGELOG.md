@@ -14,6 +14,9 @@ Release notes come from this file.
 - Adventures: a paraphrased Keeper's Guide for each scenario (every part, cast, rewards, with book pages), the
   scenario stat blocks as actors (pp. 124-125 and 140-141), the scenario items with their rules, and placeholder
   scenes whose note opens the matching guide page.
+- Lore: new journals *Introduction & Glossary* and *Folklore & the Mythos*; in Patrons & Organizations, the
+  patronage rules, the five patrons (each with their p. 86 bonus), the Cohort of the Red Oak and the Fellowship of
+  the Silver Spear. Wiki page *Lore*.
 
 ### Changed
 - Bestiary rebuilt from the book (pp. 58-111): every value is read from the page and cites it. Skills, Dodge and
@@ -26,6 +29,12 @@ Release notes come from this file.
 - Ignore LevelDB `LOCK` files from local pack compiles.
 - Adventure NPCs that the book gives no statistics (for example Carra, Old Regol, the prefect) are now cast
   entries in the guide, not actors with invented statistics. Gla'aki and its servants are placeholders.
+- Lore journals rebuilt from the book (chapters 1-14): every section of every chapter is a page, paraphrased, with
+  its book page. Tables and rules are kept (distances, tribes, gods, legions, character-creation bonuses, the Pict
+  and Hibernian warriors, the sídhe, chariot rules). The Shadow War entry links the related journals. Existing
+  entry and page ids are kept, so old links still work. Journals that you already imported into a world do not
+  change: import them again to get the new text.
+- Third-party Mythos in the lore (also Tsathoggua and Valusia) is a name and the placeholder notice only.
 - The Long Dark's farm list is a table in the guide, not an empty roll table. The invented "harvest festival
   garment" and "harps" items are removed.
 

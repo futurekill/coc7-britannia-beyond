@@ -5,10 +5,10 @@
   "pages": [
     {
       "_id": "6enVmgxWRSFEszrK",
-      "name": "Caledonia, the Land of the Picts",
+      "name": "Caledonia at a glance",
       "type": "text",
       "text": {
-        "content": "<p><em>Lands beyond Hadrian's Wall. Never truly conquered by Rome. Picts, wild tribes, savage barbarians (by Roman view). Contains tribes: Otadini, Damnonii, Novantae, Selgovae, Votadini. Remote, dangerous, less explored.</em></p><p><em>Refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 97–98</em></p>\n<p><em>The chapter's story: nine days north of the Antonine Wall, Zosimos helps the Caledonian bard Dulcinea close a\ndoorway between worlds while Dexia's iron-tipped arrows, Rufus and Dulcinea's kin hold off baobhan sith. The Decantae\ncelebrate, and their chieftain gives the trio the information they sought. \"People were people, after all.\"</em></p>\n<p>North of the walls lies a land Rome never conquered. To Romans, everything south of Hadrian's and the Antonine Wall is\ncivilisation; everything north is the savage land of the Picts, and going there means death. To its people it is the\nKingdom of Caledonia.</p>\n<p><em>Note (book sidebar):</em> much Roman \"knowledge\" of Caledonia is propaganda. \"Picts\" (painted) is a Roman slur not\nused until the third century, and \"Caledonia\" names only one of many peoples. The setting follows history where it can and\ndeparts from it for the sake of the story.</p>\n<h3>Geography</h3>\n<ul>\n<li>All the land north of the Antonine Wall: just over 30,000 square miles, over 40% of the island.</li>\n<li>Three regions: the <strong>Highlands</strong> (mountains, north), the <strong>Uplands</strong> (high hills and valleys,\nsouth) and the <strong>Lowlands</strong> between them.</li>\n<li>Cooler than Britannia; the west is warmer and wetter (ocean currents, storms). Harsher winters, with heavy snow in the\nLowlands and on high ground. Mostly moorland with conifer and deciduous woods.</li>\n<li>Very few large settlements and no proper roads, which would only help an invader. People live in countless hillforts\nand villages, many hidden, because Rome destroyed those it found; the survivors are hardened by decades of war.</li>\n</ul>",
         "format": 1,
         "markdown": ""
       },
@@ -32,16 +32,232 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
       },
       "_key": "!journal.pages!TKEbZSawLtAjVr3z.6enVmgxWRSFEszrK"
+    },
+    {
+      "_id": "XIUsMvnO1mycTvlO",
+      "name": "Brief history",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 98–99</em></p>\n<p>Caledonia's dealings with Rome (see also <em>A History of Britannia</em>):</p>\n<ul>\n<li><strong>43 A.D.</strong> The Cornavii chieftain submits to Claudius as one of eleven British chieftains; the bond is too\ndistant to last.</li>\n<li><strong>71 A.D.</strong> Governor Quintus Petellius Cerialis invades; the Votodini (as printed) come under Roman control,\nthe Selgovae are nearly encircled, the Venicones hold, and their border becomes the frontier.</li>\n<li><strong>78 A.D.</strong> Governor Gnaeus Julius Agricola fortifies the frontier, including a large fortress on the north\nbank of the Tay.</li>\n<li><strong>82 A.D.</strong> Agricola invades. Legio IX Hispana is nearly destroyed in a night attack, saved by cavalry. The\nPicts turn to raids until Roman troops are sent to Germania, then rival tribes unite for an offensive.</li>\n<li><strong>83 A.D.</strong> Battle of Mons Graupius: 30,000 Picts under Calgacus (\"the most distinguished for birth and\nvalor\" even to Romans) against Agricola's 20,000 with naval support. The Picts lose 10,000, Rome 360; two-thirds of the\nPicts escape into the Highlands. The fleet sails round the north, proving Britain an island; Rome claims total\npacification.</li>\n<li><strong>85 A.D.</strong> Agricola is recalled to acclaim, falls from the emperor's favour, holds no further post, and\ndies in 93 A.D. aged 53, perhaps poisoned.</li>\n<li><strong>87 A.D.</strong> Too costly after troops leave for the Dacian Wars, Rome pulls back to the Uplands.</li>\n<li><strong>122 A.D.</strong> Hadrian's Wall begun: 80 miles from the Mare Germanicum to the Mare Hibernicum, with linked\nforts of nearly 600 men and towers of 12 to 20. Completed 128 A.D.</li>\n<li><strong>139–142 A.D.</strong> Antoninus Pius reverses Hadrian's containment and orders governor Quintus Lollius Urbicus,\na veteran general and former governor of Germania Inferior, to conquer Caledonia.</li>\n<li><strong>143 A.D.</strong> Urbicus retakes much of the Lowlands abandoned in 87, conquers the Votadini, Selgovae,\nNovantae and Dumonii, and begins the Antonine Wall. Rome again claims total victory.</li>\n<li><strong>155 A.D.</strong> The Antonine Wall is completed. (Beyond the usual period: in 163 A.D. it and the lands south of\nit are abandoned and Hadrian's Wall is the border again.)</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!TKEbZSawLtAjVr3z.XIUsMvnO1mycTvlO"
+    },
+    {
+      "_id": "rCy5ovEq9cjK03YJ",
+      "name": "People, language and culture",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 99–100</em></p>\n<p>There is no \"Pictish\" people: the word is a Roman slur for everyone in Caledonia. They are Celts, close in culture and\nlanguage to the southern Celts: light-skinned, tall and sturdy, often red-haired; men usually bearded and long-haired; men\nand women often bear large tattoos on arms, chest and sometimes face.</p>\n<h3>Tribes (south to north)</h3>\n<ul>\n<li><strong>Verturiones:</strong> closest to the Antonine Wall, in the lower Spey valley.</li>\n<li><strong>Venicones:</strong> the isthmus between the Tay and Forth bays.</li>\n<li><strong>Caledonii:</strong> central Caledonia, north of the Verturiones; Rome named the whole land after them.</li>\n<li><strong>Cerones:</strong> the west coast, around the coastal hillfort of Credigone.</li>\n<li><strong>Decantae:</strong> north of the Caledonii in central Caledonia; the name means \"the Noble Ones\"; they fought\nAgricola early on.</li>\n<li><strong>Vacomagi:</strong> the west coast, around the hillfort of Tamia; the name may mean \"Those who share a bond\".</li>\n<li><strong>Taexali:</strong> northern coast, around the large seaside hillfort town of Devana; defeated early but never\noccupied.</li>\n<li><strong>Carnonacae:</strong> the north-west coast; they have never met Roman forces.</li>\n<li><strong>Caernii and Cornavii:</strong> the far north; unknown to Rome, and other Picts speak of them only in\nwhispers.</li>\n</ul>\n<p>A tribe's wealth often rests on successful raids. Tribes always raided each other for cattle and treasure; the legions\ngave them a common enemy and rich plunder, and Roman coin and luxuries now reach the far north and the islands.</p>\n<h3>Language</h3>\n<p>\"Pictish\" is close to Brythonic, structurally like the Brythonic of Valentia (Wales). A Brythonic speaker understands\nPictish fully with a successful roll with one penalty die (and the reverse); on a failure they still get the general\nidea.</p>\n<h3>Culture</h3>\n<p>Celtic culture without a century of Roman rule: the same art, music, religion, myths, traditions and moral code as\nthe south. Noble chieftains agree the laws; bards memorise and recite them and advise chieftains on what is lawful, and a\nchieftain who breaks the law risks public dishonour. Druids keep the people in balance with nature and guard them from\nmystical dangers. Strong family ties and a warrior culture; proud, defiant, quick to anger, slow to forgive. Defending their\nhomeland has become part of their identity.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!TKEbZSawLtAjVr3z.rCy5ovEq9cjK03YJ"
+    },
+    {
+      "_id": "0VSjkPGIZHg38OIt",
+      "name": "Caledonia's defenders",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 100–101</em></p>\n<p>Every man able to fight, and many women, are trained to defend home and family. Men must keep their arms in repair and\nanswer the chieftain's muster. All women learn to fight with knife, feet and fists; children learn to evade danger or help\nfrom a distance.</p>\n<ul>\n<li>Every man, woman and child in Caledonia has at least <strong>35% Brawl</strong>.</li>\n<li>Men: at least +10% in two of Spear (30%), Axe (25%), Sword (30%), Bow (25%), Throw (20%), or a good reason not to.</li>\n<li>Non-warrior women and children (12 or younger): +10% in Dodge (35%), Stealth (20%) and Throw (20%).</li>\n</ul>\n<p>Pict warriors are hardy runners, stealthy, fearless and fierce but not reckless: they strike hard and fast and vanish,\nrefusing to stand toe to toe with armoured legionaries. Rome calls it cowardice; Caledonia remains free.</p>\n<p><strong>Weapons and armour:</strong> spear or axe plus a knife; some carry knives and bows; elite troops carry a seax or\na gladius. Shields are medium (oval, Celtic) or large (square, often captured Roman or copied). Most wear hardened leather;\nnobles may have leather and rings, scale or mail, if they wear armour at all. Many charge barefoot and bare-chested in\nwoollen trousers (or less) for speed, footing and shock.</p><h3>Average Pict warrior: Commoner</h3><table><thead><tr><th>Char.</th><th>Value</th></tr></thead><tbody><tr><td>STR</td><td>60</td></tr><tr><td>CON</td><td>60</td></tr><tr><td>SIZ</td><td>60</td></tr><tr><td>DEX</td><td>50</td></tr><tr><td>INT</td><td>45</td></tr><tr><td>POW</td><td>55</td></tr><tr><td>APP</td><td>45</td></tr><tr><td>EDU</td><td>45</td></tr><tr><td>SAN</td><td>55</td></tr></tbody></table><p><strong>Derived:</strong> Hit Points 12, Damage Bonus 0, Build 0, Magic Points 11, Move 8.</p><p><strong>Attacks per round:</strong> 1. Fighting (Brawl) 50% (25/10), 1D3+DB; Fighting (Large Shield) 35% (17/7), 1D4+1+DB; Fighting (Long Spear) 50% (25/10), 1D10+1+DB; Fighting (Short Sword: Seax or Gladius) 50% (25/10), 1D6+DB; Dodge 45% (22/9).</p><p><strong>Armor:</strong> Soft leather (1D3), Light Helmet (+1).</p><p><strong>Skills:</strong> Charm 20%, Climb 35%, Insight 35%, Intimidate 40%, Language (Other): Latin 35%, Language (Own): Pictish 45%, Listen 40%, Own Kingdom: Britannia 25%, Oratory 25%, Persuade 40%, Ride 35%, Spot Hidden 45%, Stealth 30%, Throw 30%, Track 30%.</p><h3>Average Pict warrior: Raider</h3><table><thead><tr><th>Char.</th><th>Value</th></tr></thead><tbody><tr><td>STR</td><td>65</td></tr><tr><td>CON</td><td>60</td></tr><tr><td>SIZ</td><td>65</td></tr><tr><td>DEX</td><td>50</td></tr><tr><td>INT</td><td>80</td></tr><tr><td>POW</td><td>70</td></tr><tr><td>APP</td><td>30</td></tr><tr><td>EDU</td><td>95</td></tr><tr><td>SAN</td><td>70</td></tr></tbody></table><p><strong>Derived:</strong> Hit Points 12, Damage Bonus +1D4, Build 1, Magic Points 14, Move 8. (INT 80 and EDU 95 as printed, the same as the Noble.)</p><p><strong>Attacks per round:</strong> 1. Fighting (Brawl) 65% (32/13), 1D3+DB; Fighting (Spear) 40% (20/8) or Fighting (Axe) 45% (22/9); Fighting (Short Sword: Seax or Gladius) 40% (20/8), 1D6+DB; Fighting (Bow) 35% (17/7), 1D8; Dodge 40% (20/8).</p><p><strong>Armor:</strong> Hard Leather (1D4) or nude (+1 bonus die to Intimidate).</p><p><strong>Skills:</strong> Appraise 20%, Climb 45%, Empire 10%, First Aid 35%, Intimidate 45%, Language (Other): Latin 35%, Language (Own): Pictish 95%, Listen 40%, Own Kingdom: Britannia 25%, Spot Hidden 45%, Stealth 40%, Throw 40%, Track 30%.</p><h3>Average Pict warrior: Noble</h3><table><thead><tr><th>Char.</th><th>Value</th></tr></thead><tbody><tr><td>STR</td><td>65</td></tr><tr><td>CON</td><td>60</td></tr><tr><td>SIZ</td><td>65</td></tr><tr><td>DEX</td><td>50</td></tr><tr><td>INT</td><td>80</td></tr><tr><td>POW</td><td>70</td></tr><tr><td>APP</td><td>55</td></tr><tr><td>EDU</td><td>95</td></tr><tr><td>SAN</td><td>70</td></tr></tbody></table><p><strong>Derived:</strong> Hit Points 12, Damage Bonus +1D4, Build 1, Magic Points 14, Move 8.</p><p><strong>Attacks per round:</strong> 1. Fighting (Brawl) 50% (25/10), 1D3+DB; Fighting (Large Shield) 35% (17/7), 1D4+1+DB; Fighting (Long Spear) 50% (25/10), 1D10+1+DB; Fighting (Short Sword: Seax or Gladius) 50% (25/10), 1D6+DB; Dodge 45% (22/9).</p><p><strong>Armor:</strong> Chainmail (1D8), Medium Helmet (1D2) and Medium Shield (1D4).</p><p><strong>Skills:</strong> Charm 20%, Climb 35%, Empire 10%, Insight 35%, Intimidate 40%, Language (Other): Latin 35%, Language (Own): Pictish 95%, Listen 40%, Own Kingdom: Britannia 35%, Oratory 25%, Persuade 40%, Ride 35%, Spot Hidden 45%, Stealth 30%, Throw 30%, Track 30%.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!TKEbZSawLtAjVr3z.0VSjkPGIZHg38OIt"
+    },
+    {
+      "_id": "dxVevfuAikLrqvPc",
+      "name": "Government and attitudes",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 101–103</em></p>\n<h3>Government</h3>\n<p>Clan chieftains rule territories round hilltop strongholds; most people in a domain are kin. Clans may be friends or\nrivals, and cattle raids still start wars, but neighbours try to stay on good terms for mutual defence. A strong chieftain\nsometimes leads others in a confederation, usually only for one crisis; attempts to make it lasting, or to crown a high king,\nusually fail, as proud warriors will not hand over control for long.</p>\n<h3>Attitudes towards Rome and Celtic Britons</h3>\n<p>To the Picts, Romans are evil invaders hungry for land, lives and blood; they may respect Roman order and strength but\nnothing else. There may be quiet, but never true peace until Rome leaves and lost land is regained. Romanised Celts in the\nsouth are thought worse: to share tongue, gods and stories and yet adopt the invader's dress, language and culture is\ndisgraceful, and those who grow rich on imperial trade are collaborators. Southern Celts who resist are kin, so many\nfugitives and rebels vanish north, and bring useful intelligence about Rome; but Mythos sorcerers, dark druids and disguised\nalien things have also found sanctuary this way and repaid it with horror.</p>\n<p><strong>Roman and Caledonian ties (sidebar):</strong> even enemies keep quiet channels (unofficial diplomacy, prisoner\nexchanges, the black market) that neither admits to. In the Shadow War, those fighting the Mythos share information when\nthey can, whether Roman, Caledonian or Hibernian.</p>\n<h3>The Lost Legion (sidebar)</h3>\n<p>In or around 108 A.D. Legio IX Hispania (as printed) vanished from Eboracum. Some say it went to the Rhine; legend says\nit died in Caledonia. Only a handful on each side know the truth, and they never speak of it.</p>\n<p><em>Keeper:</em> in late 109 A.D. the legion raided north to burn the interior villages and crops of the Verturiones,\nVenicones and Caledonii. North of the River Tummel it burned Pit Cloich Aire, the Place of the Sentinel Stone. Elpin, a\nwidow and once a powerful druid who had just seen her children die, offered her body as a vessel, praying to Erecura;\nShub-Niggurath answered and burst through her as the <strong>Keeper of the Moon Lens</strong> (<em>Malleus Monstrorum\nVolume II</em>, p. 197). It killed thousands, its dark young sealed every escape, and in one night the whole legion was\ndead or devoured. For every five Romans eaten it regurgitated one living victim in a wad of jelly and buried it; a month later,\npacks of goat-like mutants emerged from these \"seeds\". It has happened every new moon for about forty years since, and more\nPicts than legionaries have now died. The area round the Sentinel Stone is shunned; nearby villagers bar their doors at\nnight, above all at the new moon.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!TKEbZSawLtAjVr3z.dxVevfuAikLrqvPc"
+    },
+    {
+      "_id": "M8EXf2rgZODV0I5l",
+      "name": "Mythos forces at work",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 102–103</em></p>\n<h3>The Dogs of War</h3>\n<p>The Venicones warrior <strong>Taran</strong> leads a band that raids south of the wall and returns with coin and captives,\nnever losing or even wounding a raider. The few captives who escape speak of savagery and cannibalism. Livestock and people\nvanish on full-moon nights, and huge wolf tracks are found; the band now lives apart, feared even by their families.\n<em>Keeper:</em> Taran, the band and their druid adviser <strong>Bridei</strong> are werewolves; they recruit the best\nfighters and kill any who refuse the final rites. Their raids will soon bring Roman reprisals on the Venicones, and Taran\nnow covets the chieftainship.</p>\n<h3>The High King</h3>\n<p>Chieftains and warriors scheme to unite the clans under a high king, with shifting alliances, secret pacts, knives and\npoison. Each candidate believes the Phantom Queen, Morrigan (in Caledonia, <strong>Muicheartach</strong>), chose them; she\nappears to whisper of assassins and traitors and promises a great destiny once they are purged. <em>Keeper:</em> she is one of\nNyarlathotep's masks. Posing as a force for unity, she is the clans' greatest source of division; in some years as many die\nin this strife as against Rome, and the Crawling Chaos finds the irony too amusing to stop.</p>\n<h3>The Shadow over Caledonia</h3>\n<p>For decades the <strong>Cornavii</strong> have withdrawn from the other clans, grown rich on fishing, and worship only\nCliodna, goddess of sea and afterlife. Outsiders find them surly; there are tales of strange gold jewellery and of youths\nwith wide unblinking eyes, thick lips, greasy hair, mottled skin and a smell of low tide, who are now starting to marry. Deep\nones have a foothold, and it is spreading to the <strong>Caernii</strong>. The worried <strong>Taexali</strong> and\n<strong>Carnonacae</strong> have sent envoys south of the wall: a Sicilian slave spoke of similar towns at home, so perhaps\nRomans know what to do, and hiring \"southern experts\" keeps the tribes' own hands clean and avoids breaking alliances.</p>\n<h3>The Dragon of the North</h3>\n<p>After a great landslide in Decantae land, a creature a dozen feet long, a huge serpent with strong clawed forelegs and a\ngiant head, haunts the heights. Hunters have not returned, livestock vanish, and land, cattle, coin and status are offered to\nany hero who ends it. <em>Keeper:</em> it is a monstrous worm of the earth, freed by the landslide, joyfully bringing food,\ntreasure and captives to its nest mates: smaller worms with human-like torsos on long snake bodies, cleverer, speaking a\nlittle Brythonic/Pictish (40%), defensive and wishing to avoid a fight. The \"dragon\" can no longer speak. The ending is up to\nthe investigators.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!TKEbZSawLtAjVr3z.M8EXf2rgZODV0I5l"
+    },
+    {
+      "_id": "DiUaD9yYH6NW0cUT",
+      "name": "Notable Picts",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 103–105</em></p>\n<p>Each has a full stat block in the book (pp. 104–105).</p>\n<ul>\n<li><strong>Kertigerna of the Caledonii</strong> (age 26): red-haired daughter and granddaughter of chieftains, schooled in\nlaw, lore and history; learned Latin from a Roman slave. Curious to see Romans, she strayed onto a patrol route; her\nbodyguards were killed and she was taken south. She blinded a would-be abuser with her bare hands and was slashed and\nstabbed; an officer protected her, and the man got twenty-five lashes and a dishonourable discharge (<em>misso\nignominosa</em>, as printed). Through her, Rome made a treaty: she and 50 cattle returned, and no threat to Caledonii land for 10 years,\nin return for no raids or ambushes. Now she advises chieftains and translates in dealings with Rome; respected by both sides,\nshe always serves the Picts.</li>\n<li><strong>Eoganan of the Vacomagi</strong> (age 30; \"Vagomagi\" in the heading): explorer who has seen the Orkneys and the\nGiant's Causeway, raised near Pinnata Castra. He guides Caledonian raiders south and Roman parties north and sells each to\nthe other, driven only by a passion for new places; he knows ancient forts, lost sites and sídhe stone rings. Governor\nCaerellius Priscus, who has plans for Caledonia, wants his maps; Eoganan means to sell what he learns to everyone.</li>\n<li><strong>Gartnait of the Dumnonii</strong> (age 32): lost family, clan and people to a Roman night attack in the\nsouth-west and fled north. A raider in many skirmishes, called <em>picta insania</em> (\"the painted madman\") by the\ngarrisons, with a bounty no one has collected. Hearing that many of his tribe's slaves are in Londinium, he plans an\nunprecedented raid and seeks allies who can get him in or his kin out.</li>\n<li><strong>Alpin of the Taexali</strong> (age 40): Highland merchant who bought an old Roman slave, Aliburnus, to learn\nLatin, and runs a secret overland trade with raiders and with Roman merchants at Habitancum. The route is growing dangerous\nand his partners hard to hide. He plans coastal shipping to Londinium and wants people to show his tribe, who think Roman\ngoods are plunder, that peaceful trade pays.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!TKEbZSawLtAjVr3z.DiUaD9yYH6NW0cUT"
     }
   ],
   "folder": null,
-  "sort": 8000,
+  "sort": 10000,
   "flags": {
     "coc7-britannia-beyond": {
       "chapter": 13,
@@ -56,7 +272,7 @@
     "duplicateSource": null,
     "coreVersion": "13",
     "systemId": "CoC7",
-    "systemVersion": "0.10.0",
+    "systemVersion": "9.2.0",
     "createdTime": null,
     "modifiedTime": null,
     "lastModifiedBy": null

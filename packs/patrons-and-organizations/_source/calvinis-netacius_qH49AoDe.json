@@ -1,0 +1,64 @@
+{
+  "_id": "qH49AoDe3qlT9JHM",
+  "_key": "!journal!qH49AoDe3qlT9JHM",
+  "name": "Calvinis Netacius",
+  "pages": [
+    {
+      "_id": "MVJ0VgmRH8R6oqRE",
+      "name": "Calvinis Netacius",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 83, 86</em></p>\n<p><strong>Master of the gladiator school Ludi Cornovii, Viroconium Cornociorum (as printed).</strong> Fit for his fifty years, with a\nface and hands marked by hard work. His father, black-sheep son of the patrician Flavius Calvinis Bulla, married the\nfreed gladiatrix Senorixae the Serpent and was banished to the edge of the empire for it; she wanted to go home to the\nCornovii, and they founded the ludus (her life-size statue stands at its gate). Netacius learned Roman society, the\ngladiator's life and Cornovii tribal ties; he now runs the school, one of the most successful in the province, and is its\nchief trainer. About half its gladiators are sold as bodyguards to rich British families, giving him dozens of\nconnections. Married, with several children who work as overseers, physicians, accountants and armourers.</p>\n<p>People across the province ask him for skilled fighters. When blades are not enough (magic, creatures immune to steel),\nhe sends clients rather than students, preferring groups with retired gladiators.</p>\n<h3>Patron bonus</h3>\n<p>A bonus die on social interaction rolls (Charm, Persuade, Fast Talk, Intimidate) in Valentia, thanks to the ludus'\nreputation; free recovery from wounds or illness under the ludus' physicians and surgeons; and its smiths repair weapons\nand armour and make custom items.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!qH49AoDe3qlT9JHM.MVJ0VgmRH8R6oqRE"
+    }
+  ],
+  "folder": null,
+  "sort": 5000,
+  "flags": {
+    "coc7-britannia-beyond": {
+      "chapter": 11,
+      "orgType": "patron"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "9.2.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  }
+}

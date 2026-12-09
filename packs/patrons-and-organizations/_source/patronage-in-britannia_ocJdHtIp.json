@@ -1,0 +1,64 @@
+{
+  "_id": "ocJdHtIpYB5iVPAG",
+  "_key": "!journal!ocJdHtIpYB5iVPAG",
+  "name": "Patronage in Britannia",
+  "pages": [
+    {
+      "_id": "ie27umNpO2nCix0Z",
+      "name": "Patronage rules",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, p. 81</em></p>\n<p><em>The chapter's story: Dexia's family friend Calvinis Netacius and his mother, the famous retired gladiatrix\nSenorixae the Serpent, ask for help: men of their gladiator school were bitten by a headless beast with mouths in its\npalms that turned into a woman when it died, and the wounds will not heal. Zosimos knows \"other ways of healing\".</em></p>\n<p>Romanisation is slowly bringing patronage (as in the <em>7th Edition Guide to Cthulhu Invictus</em>) to Britannia's\nlarger cities and coloniae; it is practised almost only by rich Romans. Patrons give regular, often daily, gifts of coin to\nclients for favours, respect and influence; the richest run dozens of clients, sometimes through family members or\noverseers.</p>\n<p>Romano-Celtic and Celtic patronage is smaller, relies less on money, and is more discreet, but works the same way.</p>\n<ul>\n<li><strong>Hidden patronage:</strong> no effect on the client's Status.</li>\n<li><strong>Visible patronage of a Roman patron:</strong> +1D6 percentile points of Status per patron.</li>\n<li><strong>Well-known but poorly regarded association:</strong> the investigator may take a penalty die on interaction\nrolls with others.</li>\n<li><strong>Several patrons:</strong> allowed and very useful, but a client who fails a patron can make powerful enemies and\nlose <em>all</em> patrons at once. Clients stay loyal until they can leave quietly. Breaking with a Romano-Celtic or Celtic\npatron is just as tricky.</li>\n</ul>\n<p>The patrons in this pack are starting points; the Keeper may create others. Each patron's bonus (book p. 86) is on\nthat patron's entry.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!ocJdHtIpYB5iVPAG.ie27umNpO2nCix0Z"
+    }
+  ],
+  "folder": null,
+  "sort": 1000,
+  "flags": {
+    "coc7-britannia-beyond": {
+      "chapter": 11,
+      "orgType": "rules"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "9.2.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  }
+}

@@ -5,10 +5,10 @@
   "pages": [
     {
       "_id": "FoNZdXzmgUAcocrj",
-      "name": "Roman settlers and veterans",
+      "name": "Population and status",
       "type": "text",
       "text": {
-        "content": "<p><em>Content for Roman settlers and veterans — refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 30–31</em></p>\n<p><em>The chapter's story: in Glevum, Rufus picks out Atrebates, Dobunni and Silures in the crowd: Britannia's tribes\nare not one colour but a mosaic.</em></p>\n<p>The population grows from about 2.25 million at the start of the century to nearly three million by its end. Forests\ngive way to farms, roads and towns, and more people move to the towns; Londinium alone has over 30,000 (it will double\ntwice before Rome leaves).</p>\n<p>Up to a quarter of a million Romans live among the Britons: about half with the legions and auxilia (soldiers, veterans\nand families), half in government and trade (officials, clerks, merchants, skilled workers and families). Another\nhundred thousand or more are slaves, Celtic or from across the empire. Romano-Celts in the cities adopt Roman dress,\ncustoms and names; client kingdoms live much as before, shaped by Rome; most Britons, the conquered Iron Age tribes,\nlive watched and unfree. Beyond the frontier, free tribes, Caledonians and Hibernians raid and make war.</p>\n<p><em>Sidebar, Imperial attitudes:</em> physically Romans and Celts are the same; culturally, to be Roman is to be\ncivilised, and everything else is barbarian and inferior.</p>\n<h3>The occupiers and the occupied</h3>\n<p>The period is called peaceful, but it is not calm: open war is mostly on the northern frontier and in rare southern\nrisings, while tension runs everywhere. More tribes submit, Romanise and intermarry, yet hostility does not fade.</p>\n<h3>Status and role</h3>\n<p>About 5% are rich (nearly all Romans) and under 1% truly wealthy (all Roman); a third are poor by Roman standards;\nthe rest are middle class (see the <em>7th Edition Guide to Cthulhu Invictus</em>, pp. 15–17). Natives, Celtic or\nRomano-Celtic, meet many subtle barriers to advancement; only Romans and the richest Romano-Celtic citizens reach the\ntop. <em>Sidebar:</em> Tacitus describes how Agricola won the Britons over with temples, baths, Latin and the toga, a\n\"civilisation\" that was really part of their enslavement.</p>",
         "format": 1,
         "markdown": ""
       },
@@ -32,7 +32,7 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
@@ -40,11 +40,11 @@
       "_key": "!journal.pages!kwKjN0a8uJ5M6T3V.FoNZdXzmgUAcocrj"
     },
     {
-      "_id": "zeaP6Sh7Z6xGL96u",
-      "name": "Celtic tribes of the South - various tribal groups",
+      "_id": "hjAVyPEH5jOstM9b",
+      "name": "Character creation options",
       "type": "text",
       "text": {
-        "content": "<p><em>Content for Celtic tribes of the South - various tribal groups — refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 32–33</em></p>\n<p>Options for Roman, Romano-Celtic and Celtic investigators. Druid investigators are in <em>Religion &amp; the\nDruids</em> (Chapter 7).</p>\n<h3>Roman characters</h3>\n<ul>\n<li><strong>Birthplace and language:</strong> anywhere in the empire. May learn Brythonic (Celtic) as Language (Other).</li>\n<li><strong>Common occupations:</strong> Apothecary, Archer, Artisan/Craftsman, Astrologer, Auxiliary, Bard, Bathhouse\nAttendant, Bodyguard/Lictor, Caravanner, Cavalry, Centurion/Legionary, Charioteer (Military), Courier, Criminal Collegium\nMember, Engineer/Builder, Entertainer, Farmer, Finder, Gaesatae, Horse Breeder/Trainer, Hunter, Laborer, Merchant, Miner,\nOverseer, Physician, Slave, Slaver, Slinger, Soothsayer, Teacher, Thief, Vigilis.</li>\n<li><strong>Uncommon occupations:</strong> Advocate/Jurisconsult, Augur, Banker, Courtesan, Gladiator, Magus/Saga,\nNewsreader, Patrician, Philosopher, Prefect, Priest/Priestess, Publican, Sailor, Scholar, Senator, Surgeon, Writer.</li>\n<li><strong>Optional skill bonuses:</strong> +10% to Empire and +10% to Natural World. An occupation in close contact\nwith a barbarian kingdom starts with 5% in Other Kingdom (Caledonia or Hibernia).</li>\n<li><strong>Attitudes:</strong> Romans think themselves superior in every way. \"Briton\" (Brython) is their own scornful\nword for anyone from the islands. They tolerate Romanised Celts, and accept Romano-Celtic citizens in society and the\narmy, but the elite see non-Romanised natives as tools or slaves. Free and resisting tribes are <em>brittunculi</em>\n(\"dirty little Britons\"), little better than animals; Celtic slaves are lower still.</li>\n</ul>\n<h3>Romano-Celtic characters</h3>\n<ul>\n<li><strong>Birthplace and language:</strong> anywhere in Britannia. Usually Brythonic as Language (Own) and Latin as\nLanguage (Other).</li>\n<li><strong>Common occupations:</strong> Apothecary, Archer, Artisan/Craftsman, Astrologer, Barbarian, Bard,\nBodyguard/Lictor, Courier, Engineer/Builder, Entertainer, Farmer, Finder, Horse Breeder/Trainer, Hunter, Laborer,\nMerchant, Miner, Overseer, Physician, Slave, Slaver, Slinger, Soothsayer, Teacher, Thief, Vigilis.</li>\n<li><strong>Uncommon occupations:</strong> Augur, Banker, Courtesan, Gladiator, Magus/Saga, Newsreader, Philosopher,\nScholar, Writer.</li>\n<li><strong>Optional skill bonuses:</strong> +10% to one social skill of choice and +10% to Empire.</li>\n<li><strong>Attitudes:</strong> caught between two worlds; most want to become more Roman, or citizens, and admire Rome\nfor its security and opportunity. A few opportunists milk both sides through charm, duplicity and manipulation.</li>\n</ul>\n<h3>Celtic characters</h3>\n<ul>\n<li><strong>Birthplace and language:</strong> anywhere in Britannia. Brythonic as Language (Own); may have Latin as\nLanguage (Other), especially in an occupied civitas or region.</li>\n<li><strong>Common occupations:</strong> Apothecary, Artisan/Craftsman, Astrologer, Bard, Caravanner, Courier,\nEngineer/Builder, Entertainer, Farmer, Finder, Horse Breeder/Trainer, Hunter, Laborer, Miner, Physician, Slave, Slaver,\nSoothsayer, Thief.</li>\n<li><strong>Uncommon occupations:</strong> Augur, Courtesan, Magus/Saga, Merchant, Philosopher, Priest/Priestess,\nSailor.</li>\n<li><strong>Optional skill bonuses:</strong> +10% to Natural World, +10% to Animal Handling, and +10% to either Ride\nor Pilot Boat.</li>\n<li><strong>Attitudes:</strong> occupied tribes accept Roman rule in silence as second- or third-class subjects;\nsubversion is rare and seldom lasts. Some prefer Rome's \"security in a cage\" to the endless tribal wars before it.</li>\n</ul>\n<p><em>Sidebar, The unoccupied:</em> free peoples of the north, Caledonia and Hibernia hate Romans (above all the army),\nresent Romano-Celtic \"traitors\" and despise the conquered tribes as weak. There are exceptions: some take bribes, trade,\nor work with Rome toward shared goals.</p>",
         "format": 1,
         "markdown": ""
       },
@@ -68,19 +68,19 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
       },
-      "_key": "!journal.pages!kwKjN0a8uJ5M6T3V.zeaP6Sh7Z6xGL96u"
+      "_key": "!journal.pages!kwKjN0a8uJ5M6T3V.hjAVyPEH5jOstM9b"
     },
     {
-      "_id": "bKUe3fQW8rFgR75a",
-      "name": "Tribes of Valentia - central region tribes",
+      "_id": "s4lCoiR2OSs1vnLl",
+      "name": "Celtic tribes and names",
       "type": "text",
       "text": {
-        "content": "<p><em>Content for Tribes of Valentia - central region tribes — refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 34–35</em></p>\n<p>Before Rome, Britain was split into more than twenty warring kingdoms and domains; raiding was a way of life. Tacitus\nnotes that the tribes rarely act together, and so are conquered one by one. Brythonic, the shared language of trade,\ndiplomacy and culture, united them; with an oral tradition, little pre-Roman history survives except what Rome wrote.</p>\n<p>Rome Latinised the tribes' names and lost the originals, often naming them for a trait: the Cornovii (\"People of the\nHorn\") for horned Cernunnos; the Parisi for an oddly shaped cauldron; the painted Picti. Most Roman knowledge of the\ntribes comes from Ptolemy (100–170 A.D.), who sailed round the islands in 149–150 A.D. and mapped the tribal lands. The\nchapter follows his map.</p>\n<h3>Celtic names</h3>\n<p>Celts usually have a single name. No names start with J, W, X, Y or Z, and most below are masculine; make a feminine\nform by adding a vowel ending such as \"a\" or \"ae\".</p>\n<dl><dt>A</dt><dd>Aboacus, Adatuucus, Adixoui, Aesu, Aedic, Age, Alatucca, Alauna, Albiso, Amb, Amminus, Andangiv, Andecarus, Andoc, Ario, Atavacus, Atined, Atto, Aucissa, Aun, Austus</dd><dt>B</dt><dd>Banna, Bel, Belcasti, Belicianus, Bellator, Bellicus, Biccus, Birginus, Bitius, Bitucus, Blatero, Bodeni, Bodicacia, Boduoc, Bori, Boud, Brituenda, Briginus, Brigio, Bruceti, Bucaddus, Burcterda, Butu</dd><dt>C</dt><dd>Calgacus, Callisuni, Camb, Camulogeni, Cara, Caranti, Caratacus, Carnucus, Cassouna, Catus, Cennosus, Cingetorix, Codon, Cogidumnus, Comitinus, Commios, Cor, Cost, Cunittus, Cunobelinus, Cunovendus</dd><dt>D</dt><dd>Dagobiti, Dagvalda, Deiana, Deieda, Demoeiorix, Diatoua, Divixtus, Docca, Docigenius, Docimedis, Dubnovellaunos, Dubnus, Dumnocoveros, Dumnovellaunos, Duro</dd><dt>E</dt><dd>Eburacio, Eburus, Ecen, Eisia, Eisu, Enemnogenus, Enestinus, Enica, Epaticcus, Epillicus, Epillus, Esico, Esup, Excingus, Exsibuus, Exuperatus</dd><dt>F</dt><dd>Fracus, Frid, Frymiacus</dd><dt>G</dt><dd>Gamigoni, Gauorignus, Gavo, Glav, Gleva, Gnal, Gotto</dd><dt>H</dt><dd>Hathus, Held, Hisauus, Horix</dd><dt>I</dt><dd>Iamcilla, Iatiso, Icostagus, Illomarus, Illica, Inam, Isarninus, Isxarnicus, Iulla, Iullavius, Iuti, Iviacus</dd><dt>K</dt><dd>Kandianus, Kandus, Kuna, Kunaris</dd><dt>L</dt><dd>Lanuccus, Lestinus, Linditus, Linu, Litegenus, Litullus, Locinna, Lossio, Loubus, Lousico, Lovernisca, Lucanus, Luccus, Luci, Lucianus, Lucillus, Lucius, Lucon, Luc, Lugotorix, Lugracus</dd><dt>M</dt><dd>Maccis, Magl, Maglorius, Magunna, Malledo, Mallianus, Mandubracius, Manduorix, Map, Mato, Matugenus, Maviloduus, Med, Metti, Miccio, Miconis, Minoveni, Minura, Moguntius, Morirex, Moxius</dd><dt>N</dt><dd>Narina, Nectovelius, Nemmonius, Netacius, Neuuassius, Nini, Noutani</dd><dt>O</dt><dd>Oconea, Oilocus, Olondus, Orbiotalus, Ovincus</dd><dt>P</dt><dd>Paltucca, Pertacus, Petiacus, Pisso, Prasto, Prasutagus</dd><dt>Q</dt><dd>Qunavo, Quorro</dd><dt>R</dt><dd>Regalis, Rentius, Ria, Racus, Rianorix, Riomandus, Riovassus, Ritici, Rosula, Rues, Ruul</dd><dt>S</dt><dd>Santunus, Satavacus, Scoruilos, Scotius, Searagillus, Searigis, Sedebelia, Sego, Sen, Senaculus, Seneca, Senecio, Senedo, Senicianus, Senna, Senorix, Senovarus, Senoviri, Sentica, Serano, Solidu, Solinus, Suagrius, Sualinos, Suasso, Suetius, Sulinus, Suoicenus, Surenus, Syragrius</dd><dt>T</dt><dd>Tam, Tamesubugus, Tancorix, Tasulus, Taximagulus, Tincommius, Titumus, Tocitamus, Togodumnos, Tota, Trenico, Trenus, Trinnus, Troua, Troucisso</dd><dt>U</dt><dd>Uccu, Uricalus, Urilucolus, Experus</dd><dt>V</dt><dd>Valaunecus, Vallaunius, Vannus, Varasuis, Varcillus, Vassedo, Vassinus, Vassu, Vastini, Vatiaucus, Vatta, Vatto, Veda, Vedauonis, Velbutena, Veldicca, Vellocatus, Veloriga, Verica, Vetinus, Vinda, Vindacianus, Vindiorix, Vinoma, Vipsassuus, Virucius, Vodenos, Volisios, Vorvena, Vrca, Vrocata</dd></dl>",
         "format": 1,
         "markdown": ""
       },
@@ -104,19 +104,19 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
       },
-      "_key": "!journal.pages!kwKjN0a8uJ5M6T3V.bKUe3fQW8rFgR75a"
+      "_key": "!journal.pages!kwKjN0a8uJ5M6T3V.s4lCoiR2OSs1vnLl"
     },
     {
-      "_id": "h95TVAM4ByrCKoin",
-      "name": "Northern Tribes - Caledonian and frontier tribes",
+      "_id": "zeaP6Sh7Z6xGL96u",
+      "name": "Tribes of the South",
       "type": "text",
       "text": {
-        "content": "<p><em>Content for Northern Tribes - Caledonian and frontier tribes — refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 35–36</em></p>\n<p>Four tribes held the south-west: Atrebates, Belgae, Dumnonii and Durotriges. The Durotriges (\"hillfort dwellers\") were\nthe most populous and troublesome: Vespasian had to take twenty hillforts and two fortified towns in Dorset. The Dumnonii\nwere as many, but a loose alliance; the Belgae were small; the Atrebates were a client before 43 A.D. These farmers,\nfishers and traders had long traded with the continent and Romanised quickly, except the Dumnonii, who kept their\ntraditions, so the army stays stronger in the far south-west. Today the south is quiet.</p>\n<p>The south-east (Cantiaci, Catuvellauni, Iceni, Regni, Trinovantes) is rich, powerful through influence and trade rather\nthan warriors. Rebuilt on trade after Boudicca's revolt, it is the most Romanised region; many have taken Roman names and\ngods. Londinium, at the Thames ford (later bridge) and road hub, is the largest and richest city.</p><table><thead><tr><th>Tribe (meaning)</th><th>Modern region</th><th>Major settlements</th><th>Notable figures</th><th>Relationship to Rome</th></tr></thead><tbody><tr><td><strong>Atrebates</strong> (Owners of the Soil)</td><td>Hampshire, West Sussex, Berkshire</td><td>Calleva, Noviomagus Reginorum</td><td>Kings Commius, Cogidubnus, Verica</td><td>Client kingdom from 43 B.C.; occupied since 75 A.D.</td></tr><tr><td><strong>Belgae (printed \"Belgea\")</strong> (The People Who Swell With Fury)</td><td>Hampshire, Somerset, Avon</td><td>Venta Belgarum, Clausentum, Aquae Sulis</td><td>King Galba</td><td>Occupied since 80 A.D.</td></tr><tr><td><strong>Cantii (Cantiaci)</strong> (The Host of Singers)</td><td>Kent, East Sussex</td><td>Durovernum Cantiacorum</td><td>Kings Dubnovellanus, Eppillus, Cunobelinus</td><td>Client kingdom from 43 A.D.; occupied since 69 A.D.</td></tr><tr><td><strong>Dumnonii</strong> (Deep Valley Dwellers)</td><td>Cornwall, Devon, West Somerset</td><td>Isca Dumnoniorum</td><td>Chieftain Vatucolcos</td><td>Occupied since 43 A.D.</td></tr><tr><td><strong>Durotriges</strong> (Dwellers of the Hill Top)</td><td>Dorset, South Wiltshire, South Somerset, Devon</td><td>Durnovaria</td><td>Chieftain Anerotolcus</td><td>Occupied since 60 A.D.</td></tr><tr><td><strong>Regni (Regnenses)</strong> (The Proud Ones)</td><td>Sussex, Hampshire</td><td>Noviomagus Reginorum</td><td>King Cogidubnus</td><td>Client kingdom from 43 A.D.; occupied since 75 A.D.</td></tr><tr><td><strong>Trinovantes</strong> (The Lively Newcomers)</td><td>Essex, South Suffolk</td><td>Camulodunum</td><td>King Cunobelinus</td><td>Occupied since 43 A.D.</td></tr></tbody></table><p><em>The book prints Atrebates as a client from 43 B.C.; Chapter 3 gives 55 B.C.–75 A.D.</em></p>",
         "format": 1,
         "markdown": ""
       },
@@ -140,19 +140,19 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
       },
-      "_key": "!journal.pages!kwKjN0a8uJ5M6T3V.h95TVAM4ByrCKoin"
+      "_key": "!journal.pages!kwKjN0a8uJ5M6T3V.zeaP6Sh7Z6xGL96u"
     },
     {
-      "_id": "hjAVyPEH5jOstM9b",
-      "name": "Integration and conflict",
+      "_id": "bKUe3fQW8rFgR75a",
+      "name": "Tribes of Valentia",
       "type": "text",
       "text": {
-        "content": "<p><em>Content for Integration and conflict — refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 36–37</em></p>\n<p>Once fiercely resistant (the Ordovices and Silures above all), Valentia is now mostly pacified, and ironically among\nthe emperor's most loyal regions. The Ordovices and Silures are stronger than the Demetae. Wealth comes from farming and\nabove all mining (tin, lead, silver); the people of the Llŷn Peninsula fish. The Demetae hold the south-west coast, the\nSilures the whole south coast along the Bristol Channel and Severn estuary, and the Ordovices much of the centre.</p><table><thead><tr><th>Tribe (meaning)</th><th>Modern region</th><th>Major settlements</th><th>Notable figures</th><th>Relationship to Rome</th></tr></thead><tbody><tr><td><strong>Cornovii</strong> (People of the Horn)</td><td>Shropshire, plus Staffordshire, Herefordshire, Cheshire, Clwyd, eastern Powys</td><td>Viroconium</td><td>King Volisios</td><td>Occupied since 44 A.D.</td></tr><tr><td><strong>Demetae</strong> (The Children of Dagda)</td><td>Pembrokeshire, Carmarthenshire</td><td>Moridunum</td><td>King Vortiporius</td><td>Occupied since 60 A.D.</td></tr><tr><td><strong>Ordovices</strong> (Those of the Hammer)</td><td>Gwynedd, Powys</td><td>Hilltop fortress of Dinorwig</td><td>Chieftain Catamagus</td><td>Occupied since 77 A.D.</td></tr><tr><td><strong>Silures</strong> (Kindred of the Grain)</td><td>South Wales from Swansea to Newport and Blaenau Gwent, and southern Powys</td><td>Hilltop fortress of Llanmelin</td><td>King Caratacus</td><td>Occupied since 75 A.D.</td></tr></tbody></table>\n<p><em>Sidebar, The last stand of the druids:</em> Roman persecution drove Valentia's many druids to the north-west,\nabove all Mona (Ynys Môn, Anglesey). Not a tribe, they were judges, record-keepers and priests with great influence. The\nOrdovices fought to protect them and suffered under Gaius Suetonius Paulinus (58–61 A.D.) and later governors; Tacitus\ncalls Mona a haven for refugees. Later campaigns wiped the druids out, as Rome tried to kill them all.</p>",
         "format": 1,
         "markdown": ""
       },
@@ -176,19 +176,19 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
       },
-      "_key": "!journal.pages!kwKjN0a8uJ5M6T3V.hjAVyPEH5jOstM9b"
+      "_key": "!journal.pages!kwKjN0a8uJ5M6T3V.bKUe3fQW8rFgR75a"
     },
     {
-      "_id": "s4lCoiR2OSs1vnLl",
-      "name": "Cultural practices and traditions",
+      "_id": "h95TVAM4ByrCKoin",
+      "name": "Northern Tribes",
       "type": "text",
       "text": {
-        "content": "<p><em>Content for Cultural practices and traditions — refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 37–38</em></p>\n<p>The Brigantes, Carvetii and Parisi control the north. The Brigantes, an alliance like the others but the most\npopulous (Tacitus calls them the largest tribe in Britain), hold land on both sides of Hadrian's Wall, down to the Peak\nDistrict and from the Solway to the Tyne; they excel as farmers, fishers, merchants, miners and hunters. The smaller\nParisi, mostly farmers, bear Roman rule more quietly, helped by the legion and auxilia at Eboracum.</p>\n<p>The Catuvellauni and Iceni allied with Rome early; the Catuvellauni are counted the most loyal tribe. The Iceni's\nstory changed with Prasutagus' death in 60 A.D. and Boudicca's revolt (see <em>A History of Britannia</em>).</p><table><thead><tr><th>Tribe (meaning)</th><th>Modern region</th><th>Major settlements</th><th>Notable figures</th><th>Relationship to Rome</th></tr></thead><tbody><tr><td><strong>Brigantes</strong> (The High Ones)</td><td>Yorkshire, Lancashire, Northumberland, Durham</td><td>Isurium Brigantum</td><td>Queen Cartimandua</td><td>Client kingdom from 43 A.D.; occupied since 69 A.D.</td></tr><tr><td><strong>Catuvellauni (printed \"Catuvallauni\")</strong> (The Chiefs of War)</td><td>Mainly Bedfordshire, Buckinghamshire, Hertfordshire; parts of Berkshire, Cambridgeshire, Essex, Greater London, Oxfordshire</td><td>Camulodunum</td><td>King Volisios</td><td>Occupied since 50 A.D.</td></tr><tr><td><strong>Cotitani (Corieltauvi)</strong> (The Howling Army)</td><td>Leicestershire, Nottinghamshire, Lincolnshire, lower South Yorkshire</td><td>Ratae Cortianorum</td><td>King Volisios</td><td>Client kingdom since 43 A.D.</td></tr><tr><td><strong>Dobunni</strong> (The Victorious Ones)</td><td>West Oxfordshire, Gloucestershire, Monmouthshire, North Somerset, Bristol, South Herefordshire, Warwickshire, Wiltshire, Worcester, Breconshire</td><td>Corinium</td><td>Kings Antedios and Boduacos</td><td>Client kingdom since 43 A.D.</td></tr><tr><td><strong>Iceni</strong> (The Oxen Tribe)</td><td>Norfolk, Suffolk, the Lincolnshire and Cambridgeshire Fens</td><td>Venta Icenorum</td><td>Kings Antedios and Prasutagus, Queen Boudicca</td><td>Client kingdom from 43 A.D.; occupied since 62 A.D.</td></tr><tr><td><strong>Parisi</strong> (The Commanders)</td><td>East Yorkshire</td><td>Eboracum</td><td>Chieftain Drachus</td><td>Occupied since 55 A.D.</td></tr></tbody></table><p><em>As printed, King Volisios is listed for the Cornovii, Catuvellauni and Cotitani alike.</em></p>",
         "format": 1,
         "markdown": ""
       },
@@ -212,16 +212,52 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
       },
-      "_key": "!journal.pages!kwKjN0a8uJ5M6T3V.s4lCoiR2OSs1vnLl"
+      "_key": "!journal.pages!kwKjN0a8uJ5M6T3V.h95TVAM4ByrCKoin"
+    },
+    {
+      "_id": "DaKdvYcjM7CDbWSY",
+      "name": "The Frontier tribes",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, p. 38</em></p>\n<p>Four \"tribes between the walls\" hold the land between the Antonine Wall and Hadrian's Wall. The Votadini are by far the\nstrongest: aggressive hunters whose force keeps them dominant. The more peaceful Damnonii, renowned traders and craftsmen\nand useful to everyone, could rival them but avoid it. The smaller Novantae and Selgovae are rural hunters, fishers and\nfarmers, loosely organised and slow to respond to threats; Hibernian raiders across the Irish Sea harried them until\nRome ended the threat, so they are less hostile to their occupiers. (See <em>Life in Roman Britannia</em> for the\nVotadini client kingdom.)</p><table><thead><tr><th>Tribe (meaning)</th><th>Modern region</th><th>Major settlements</th><th>Notable figures</th><th>Relationship to Rome</th></tr></thead><tbody><tr><td><strong>Damnonii</strong> (Those Who Deepen the Earth)</td><td>Strathclyde</td><td>Camelon</td><td>Chieftain Altrocus</td><td>Occupied since 122 A.D.</td></tr><tr><td><strong>Novantae</strong> (The Vigorous Leaders)</td><td>Galloway and Carrick, south-west Scotland</td><td>Locopibium (military camp)</td><td>Chieftains Dedullos, Cartovico, Terviscus</td><td>Occupied since 74 A.D.</td></tr><tr><td><strong>Selgovae</strong> (The Hunters)</td><td>Dumfries and Galloway, southern Scotland</td><td>Trimontium</td><td>Chieftain Vortordi</td><td>Occupied since 125 A.D.</td></tr><tr><td><strong>Votadini (printed \"Votodini\"; also Otadini)</strong> (People of the Broad Place)</td><td>South-east Scotland, north-east England</td><td>Hill fort of Dunpelder</td><td>King Martorunus</td><td>Client kingdom since 140 A.D.</td></tr></tbody></table>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!kwKjN0a8uJ5M6T3V.DaKdvYcjM7CDbWSY"
     }
   ],
   "folder": null,
-  "sort": 4000,
+  "sort": 5000,
   "flags": {
     "coc7-britannia-beyond": {
       "chapter": 5,
@@ -236,7 +272,7 @@
     "duplicateSource": null,
     "coreVersion": "13",
     "systemId": "CoC7",
-    "systemVersion": "0.10.0",
+    "systemVersion": "9.2.0",
     "createdTime": null,
     "modifiedTime": null,
     "lastModifiedBy": null

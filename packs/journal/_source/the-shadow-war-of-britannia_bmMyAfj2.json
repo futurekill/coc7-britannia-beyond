@@ -5,10 +5,10 @@
   "pages": [
     {
       "_id": "iedaWXqs4o3ZzCzw",
-      "name": "The Shadow War of Britannia",
+      "name": "The hidden war",
       "type": "text",
       "text": {
-        "content": "<p><em>Unknown to almost everyone in the Roman Empire, a hidden war rages on the shores of Britannia. Ancient and alien gods have broken free from prisons, with human worshippers seeking to curry favor. Human soldiers face shattered minds as much as broken bodies. The misty island province is the front line of the Shadow War.</em></p><p><em>Refer to the Britannia & Beyond rulebook for full details.</em></p>",
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 6–8, 84, 87</em></p>\n<p>Beneath Britannia's Roman and Celtic histories lies a third: two pre-human empires, the serpent people's and the\nsídhe's, fallen but not gone, and gods and servitors waiting in the shadows. For thousands of years the druids' rites held\nthem back. Rome's war on the druids broke those wards, and since about 100 A.D. Mythos cults and entities have grown\nstronger every year. Legion veterans call the struggle against them \"the Shadow War\" (pp. 6–8, 84, 87).</p>\n<ul>\n<li>Most people know nothing of it. A few Romans and Celts, and most investigator organisations, know something of the\ndanger, if not its usual names.</li>\n<li>It crosses borders: Roman, Caledonian and Hibernian fighters share what they learn when they can (p. 103).</li>\n<li>Its enemies are local: the Great Old Ones of the Sabrina Valley, Shub-Niggurath's woods, deep ones on the coasts,\nserpent people in disguise, and corrupted sídhe. See @UUID[Compendium.coc7-britannia-beyond.journal.JournalEntry.HwOM25MNhajIZQwr]{The Mythos in Britannia}.</li>\n<li>Its oldest defenders were the druids and their sídhe teachers. See @UUID[Compendium.coc7-britannia-beyond.journal.JournalEntry.MviKBYaJbFyxdrhp]{Religion & the Druids} and\n@UUID[Compendium.coc7-britannia-beyond.journal.JournalEntry.JmldKqpQOG8I0oqb]{Folklore & the Mythos}.</li>\n</ul>",
         "format": 1,
         "markdown": ""
       },
@@ -32,19 +32,91 @@
         "duplicateSource": null,
         "coreVersion": "13",
         "systemId": "CoC7",
-        "systemVersion": "0.10.0",
+        "systemVersion": "9.2.0",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null
       },
       "_key": "!journal.pages!bmMyAfj2Xw4JUj7C.iedaWXqs4o3ZzCzw"
+    },
+    {
+      "_id": "bvBFeSSS8Jl6mph3",
+      "name": "Key events",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 10–13</em></p>\n<p>From @UUID[Compendium.coc7-britannia-beyond.journal.JournalEntry.RQ9htGX9YfVnAebA]{A History of Britannia}:</p>\n<ul>\n<li><strong>Before Rome:</strong> druids, with sídhe help, imprison several Great Old Ones in and near the Sabrina Valley.</li>\n<li><strong>77 A.D.</strong> The druids' last stronghold falls; the wards begin to fail.</li>\n<li><strong>109 A.D.</strong> Legio IX Hispana is destroyed in Caledonia (see \"The Lost Legion\" in\n@UUID[Compendium.coc7-britannia-beyond.journal.JournalEntry.TKEbZSawLtAjVr3z]{Caledonia, the Land of the Picts}).</li>\n<li><strong>131 A.D.</strong> Governor Sextus Julius Severus attacks Mythos cults and founds\n@UUID[Compendium.coc7-britannia-beyond.patrons-and-organizations.JournalEntry.rQdeqGNPlsZ0F1Ok]{Praefectura Civilis VII}.</li>\n<li><strong>138 A.D.</strong> Quintus Lollius Urbicus, a Shadow War veteran, greatly expands it and wins major victories.</li>\n<li><strong>140 A.D.</strong> At the Praefectura's request Legio II Augusta drives a lake cult back, losing over a thousand\nmen.</li>\n<li><strong>145–146 A.D.</strong> Governor Aelianus falls to a cult; the Shadow War rages as never before, more than half\nthe Praefectura's agents die, and its funding is cut.</li>\n<li><strong>147 A.D.</strong> Titus Gargilius Venator restores and expands the Praefectura.</li>\n<li><strong>151 A.D.</strong> Ophidians infiltrate the Praefectura through a new recruit.</li>\n<li><strong>175 A.D.</strong> Governor Dolabella dies; his library of lore ends up in the Praefectura's secret Vault, hunted\nby ophidians, sídhe, cults and sorcerers.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!bmMyAfj2Xw4JUj7C.bvBFeSSS8Jl6mph3"
+    },
+    {
+      "_id": "7bwQiLFMncKGhyBV",
+      "name": "Who fights it",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 81–86</em></p>\n<ul>\n<li><strong>Organisations:</strong> @UUID[Compendium.coc7-britannia-beyond.patrons-and-organizations.JournalEntry.rQdeqGNPlsZ0F1Ok]{Praefectura Civilis VII} and its soldiers, @UUID[Compendium.coc7-britannia-beyond.patrons-and-organizations.JournalEntry.plMvVJKjIyL8SZOr]{Centuria VII Munerum Extraordinariorum};\nthe Romano-Celtic @UUID[Compendium.coc7-britannia-beyond.patrons-and-organizations.JournalEntry.Zaw82c6dH8Kli70W]{Cohort of the Red Oak}; Allura's @UUID[Compendium.coc7-britannia-beyond.patrons-and-organizations.JournalEntry.quCIq5RDmXRz3npR]{Fellowship of the Silver Spear}; and its rebels,\n@UUID[Compendium.coc7-britannia-beyond.patrons-and-organizations.JournalEntry.28dZoGXASUsp8Poe]{The Iron Society}. The Army of Metilius (<em>7th Edition Guide to Cthulhu Invictus</em>, p. 104) also works here.</li>\n<li><strong>Patrons</strong> who hire investigators (see @UUID[Compendium.coc7-britannia-beyond.patrons-and-organizations.JournalEntry.ocJdHtIpYB5iVPAG]{Patronage in Britannia}): @UUID[Compendium.coc7-britannia-beyond.patrons-and-organizations.JournalEntry.eYvdWf6gtIQyDb5x]{Amulius Drusus Elvorix} in\nLondinium, @UUID[Compendium.coc7-britannia-beyond.patrons-and-organizations.JournalEntry.zW7eWdiThlhoMYD2]{Julia Sabellia} in Eboracum, @UUID[Compendium.coc7-britannia-beyond.patrons-and-organizations.JournalEntry.Th20IeK0W8JIJwhe]{Sergius \"The Smile\" Veldius} in Camulodunum, @UUID[Compendium.coc7-britannia-beyond.patrons-and-organizations.JournalEntry.qH49AoDe3qlT9JHM]{Calvinis Netacius} at Viroconium,\nand the road builder @UUID[Compendium.coc7-britannia-beyond.patrons-and-organizations.JournalEntry.axWHkXNt6ANMKt25]{Cammius Fimbria Trenico}.</li>\n<li><strong>Beyond the walls:</strong> see @UUID[Compendium.coc7-britannia-beyond.journal.JournalEntry.TKEbZSawLtAjVr3z]{Caledonia, the Land of the Picts} and @UUID[Compendium.coc7-britannia-beyond.journal.JournalEntry.5P4pGw2qFja3tr2g]{Hibernia, the Land of Winter}.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!bmMyAfj2Xw4JUj7C.7bwQiLFMncKGhyBV"
     }
   ],
   "folder": null,
-  "sort": 0,
+  "sort": 12000,
   "flags": {
     "coc7-britannia-beyond": {
-      "chapter": "Introduction & Chapters 1-12",
+      "chapter": "overview",
       "category": "lore"
     }
   },
@@ -56,7 +128,7 @@
     "duplicateSource": null,
     "coreVersion": "13",
     "systemId": "CoC7",
-    "systemVersion": "0.10.0",
+    "systemVersion": "9.2.0",
     "createdTime": null,
     "modifiedTime": null,
     "lastModifiedBy": null

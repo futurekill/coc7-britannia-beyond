@@ -1,0 +1,64 @@
+{
+  "_id": "Zaw82c6dH8Kli70W",
+  "_key": "!journal!Zaw82c6dH8Kli70W",
+  "name": "Cohort of the Red Oak",
+  "pages": [
+    {
+      "_id": "gTLfbMvKffbuHaco",
+      "name": "Cohort of the Red Oak",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, p. 85</em></p>\n<p>A few legionaries who knew of the Shadow War saw that the druids were protecting the land from the Mythos with rituals\nand barriers, and helped some druids and bards escape and blend in. Mistrust gave way to friendship, love and marriage; their\nRomano-Celtic children were raised as Mythos investigators, and in <strong>92 A.D.</strong> they founded the Cohort of the\nRed Oak. They call the Mythos \"the Corruption\", buy land where druid sites stood and quietly restore them, and keep the\ndruids' knowledge alive.</p>\n<p><strong>Membership:</strong> once only Romano-Celts with a veteran, druid or bard parent or grandparent; now anyone who\nembraces both cultures, speaks Latin and Brythonic, and will risk their life for the province. Any trade or class, from\nfarmers and barmaids to lawyers and landowners: a wide net that misses little.</p>\n<p><strong>Organisation:</strong> no leaders, headquarters, training grounds or libraries; a network sharing secret\nknowledge that gathers when a \"Corrupting\" threat needs Mythos lore and magic. Members call each other \"cousins\". Few fight;\nmost give food, lodging, information, healing, supplies or protection, and some guard a holy site (standing stones, a\nlake, a mound) for life, like a dog with its flock.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!Zaw82c6dH8Kli70W.gTLfbMvKffbuHaco"
+    }
+  ],
+  "folder": null,
+  "sort": 9000,
+  "flags": {
+    "coc7-britannia-beyond": {
+      "chapter": 11,
+      "orgType": "organization"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "9.2.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  }
+}

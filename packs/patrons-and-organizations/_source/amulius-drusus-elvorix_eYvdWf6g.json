@@ -1,0 +1,64 @@
+{
+  "_id": "eYvdWf6gtIQyDb5x",
+  "_key": "!journal!eYvdWf6gtIQyDb5x",
+  "name": "Amulius Drusus Elvorix",
+  "pages": [
+    {
+      "_id": "OAWGxdhFm6yLyD2s",
+      "name": "Amulius Drusus Elvorix",
+      "type": "text",
+      "text": {
+        "content": "<p class=\"source\"><em>Britannia and Beyond, pp. 82, 86</em></p>\n<p><strong>Londinium equestrian and patron.</strong> Said to be the third most powerful man in Londinium after the\nprocurator and the governor; a gifted tactician who plays the city like a <em>latrunculi</em> board, and little happens\nwithout his consent. He has crossed the governors three times (imprisoned once, banished twice) and returned stronger each\ntime. Now older, he has toned down his style and parties and aims for slow, steady gain. He keeps many clients, generous to\nthem, choosing intelligent and capable people and weeding out cheats and spies.</p>\n<p><em>Appearance:</em> paunchy, thinning brown hair streaked with grey, striking silver-blue watchful eyes, thin lips and\nheavy jowls that look disapproving, though he is generally amiable.</p>\n<p><em>Keeper:</em> secretly a major financier of the Shadow War. Politics has led him to immortal sorcerers, cultists and\nnon-humans blending in (ophidian spellcasters, sídhe agents). Not all are threats, so clients first watch, research or burgle\nto confirm. Those he judges a threat to the city, province, empire or his own business are dealt with: planted evidence,\narson, sabotage, or an \"accident\". He plays from a distance, through clients.</p>\n<h3>Patron bonus</h3>\n<p>+5% Status in Londinium; financial support of 50% off all expenses; and, when working a case for him, access to his\ncollection of Mythos tomes taken from dead sorcerers, for reference.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!eYvdWf6gtIQyDb5x.OAWGxdhFm6yLyD2s"
+    }
+  ],
+  "folder": null,
+  "sort": 2000,
+  "flags": {
+    "coc7-britannia-beyond": {
+      "chapter": 11,
+      "orgType": "patron"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "9.2.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  }
+}

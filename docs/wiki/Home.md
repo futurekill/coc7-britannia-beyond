@@ -15,4 +15,5 @@ Call of Cthulhu 7th Edition system (CoC7) on Foundry VTT 13. It adds the content
 
 - [[Bestiary]]: what is in the bestiary and how to use it.
 - [[Adventures]]: importing and running the two scenarios.
+- [[Lore]]: the setting journals and the patrons.
 - [[Known Issues]]
