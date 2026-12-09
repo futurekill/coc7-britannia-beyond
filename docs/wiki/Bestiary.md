@@ -1,13 +1,14 @@
 # Bestiary
 
-The **Britannia Bestiary** compendium holds 39 actors, built from the stat blocks of *Britannia & Beyond*
-(pp. 58-111). Every actor cites its book page in the Keeper notes.
+The **Britannia Bestiary** compendium holds 45 actors, built from the stat blocks of *Britannia & Beyond*
+(pp. 58-114). Every actor cites its book page in the Keeper notes.
 
 | Group | Actors |
 |-------|--------|
 | Wildlife (ch. 8) | Badger, Celtic Wildcat, Roe Deer, Red Deer, Hunting / Guard / War Dog, Eurasian Brown Bear, Auroch, Elk, Lynx, Wolf, White-tailed Eagle, Wild Boar |
 | Monsters (ch. 9) | Agassian, Baobhan Sith, Bean Sídhe, Beithir, Changeling, Hag (Cailech), Kelpie, Leannan Sídhe, Llamhigyn Y Dwr, Thalassomedon, Os Ora, Leviathan, Selkie, Torc Triath |
 | Warriors (ch. 13-14) | Pict Warrior (Commoner, Noble, Raider), Hibernian Warrior (Commoner, Noble) |
+| Named NPCs (ch. 13-14) | Kertigerna of the Caledonii, Eoganan of the Vacomagi, Gartnait of the Dumnonii, Alpin of the Taexali; Auitoriga the Druid, Cunovali of the Ebdani |
 | Placeholders | Byatis, Eihort, Gla'aki, Y'golonac, Yegg-ha, Aphoom Zhah |
 
 ## Using an actor

@@ -14,7 +14,7 @@ Based on *Britannia & Beyond* by Golden Goblin Press.
 
 This module adds content only — no new mechanical systems. All optional rules from Module 1 work seamlessly with Britannia content.
 
-### Bestiary (39 actors)
+### Bestiary (45 actors)
 
 Rebuilt from the book: every stat block is read from the page and cites its page number. Each actor has its
 skills, Dodge and attacks as embedded items (attacks roll from the sheet), the special powers on the sheet, and
@@ -27,6 +27,7 @@ Book creatures have painted portraits and round tokens.
   Hag (Cailech), Kelpie, Leannan Sídhe, Llamhigyn Y Dwr, the three sea monsters (Thalassomedon, Os Ora,
   Leviathan), Selkie, Torc Triath.
 - **Warriors (5, ch. 13-14):** Pict Warrior (Commoner, Noble, Raider) and Hibernian Warrior (Commoner, Noble).
+- **Named NPCs (6, ch. 13-14):** Kertigerna of the Caledonii, Eoganan of the Vacomagi, Gartnait of the Dumnonii, Alpin of the Taexali (ch. 13); Auitoriga the Druid, Cunovali of the Ebdani (ch. 14).
 - **Mythos placeholders (6):** Byatis, Eihort, Gla'aki, Y'golonac, Yegg-ha and Aphoom Zhah are third-party
   intellectual property. These entries hold only the name and the book page until the digital licence for them is
   confirmed. The book itself gives them no statistics.
@@ -98,7 +99,7 @@ coc7-britannia-beyond/
 ├── lang/en.json                             # English localization
 ├── styles/britannia.css                     # Supplementary styles
 ├── packs/
-│   ├── bestiary/_source/                    # 39 creature and NPC Actors
+│   ├── bestiary/_source/                    # 45 creature and NPC Actors
 │   ├── journal/_source/                     # 12 lore JournalEntries
 │   ├── patrons-and-organizations/_source/   # 11 patron and organization JournalEntries
 │   ├── the-long-dark/_source/               # 1 Adventure (The Long Dark)

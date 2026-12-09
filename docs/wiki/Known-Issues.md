@@ -5,5 +5,3 @@
 - **Lore journals** are paraphrased references, not the book's prose. Use the book for read-aloud text.
 - **Already imported journals** do not update with the module. Import them again from the compendium.
 - **Mythos placeholders:** six third-party entities hold only their name and page (see [[Bestiary]]).
-- Named NPCs from chapters 13-14 (for example Kertigerna and Eoganan) are not in the bestiary yet. Their journal
-  entries give the book page of the stat block.

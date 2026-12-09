@@ -12,6 +12,10 @@ Painterly fantasy RPG illustration, rich oil-paint brushwork, soft directional c
 
 Square creature portrait. The creature is centred and fills most of the frame, head and upper body clearly visible, so it still reads when cropped to a small circle. Dark atmospheric background suited to its lair. Menacing and alien, not cute.
 
+## NPC framing
+
+Square character portrait of a real person. Head and shoulders, centred, filling most of the frame, so it still reads when cropped to a small circle. Dark atmospheric background suited to their life. Dignified and realistic, not a caricature, not a monster.
+
 ## Subjects
 
 | File | Subject |
@@ -49,4 +53,10 @@ Square creature portrait. The creature is centred and fills most of the frame, h
 | `pict-warrior-raider.webp` | A PICTISH RAIDER of Caledonia, 2nd century AD: a wiry fighter in hard leather with blue tattoos, a bow over the shoulder and an axe in hand, crouched in heather at dusk ready to ambush. |
 | `hibernian-warrior-commoner.webp` | A HIBERNIAN (ancient Irish) WARRIOR, 2nd century AD: a clothed man in a linen tunic, a woollen mantle and soft leather, a large whitened wooden shield with a metal boss, a leaf-bladed thrusting spear, limewashed spiky hair. Green Irish hills. |
 | `hibernian-warrior-noble.webp` | A HIBERNIAN (ancient Irish) NOBLE WARRIOR, 2nd century AD: a moustached aristocrat in a colourful embroidered tunic and mantle with a gold torc and ornate brooch, a large decorated shield, javelins and a short sword. Green Irish hills and a ringfort. |
+| `kertigerna-of-the-caledonii.webp` | KERTIGERNA of the Caledonii, a Pictish noblewoman of 26, 2nd century AD: fair skin, a thick flowing mane of red hair, an old healed scar across one cheek, intelligent steady eyes, a fine woollen cloak with a bronze brooch. Misty Caledonian hills and a distant Roman wall. |
+| `eoganan-of-the-vacomagi.webp` | EOGANAN of the Vacomagi, a Caledonian explorer and guide of 30, 2nd century AD: weathered face, sharp watchful eyes, a hunter's fur cloak over leather and ring armour, a spear and a bow on his back. A wild northern coast with standing stones behind. |
+| `gartnait-of-the-dumnonii.webp` | GARTNAIT of the Dumnonii, a Briton raider of 32 who fled north, 2nd century AD: fierce scarred face painted with blue woad, wild hair, leather scale armour, a great axe over his shoulder, burning hatred in his eyes. Smoky dusk over heather. |
+| `alpin-of-the-taexali.webp` | ALPIN of the Taexali, a prosperous Caledonian merchant of 40, 2nd century AD: shrewd friendly face, neat beard, good woollen clothes with a mix of Celtic and Roman jewellery, a short sword at his belt, bales of furs and Roman amphorae behind, a grey northern harbour. |
+| `auitoriga-the-druid.webp` | AUITORIGA the druid, a Hibernian woman of almost forty, 2nd century AD: one vivid blue eye and one deep brown eye, flaming red hair with a single snow-white streak, long black robes, a sickle-shaped knife, frost on her shoulders. Frozen lake and bare trees in Ireland at dusk. |
+| `cunovali-of-the-ebdani.webp` | CUNOVALI of the Ebdani, a Hibernian prince of 20, 2nd century AD: tall and handsome, a long moustache, blonde hair stiffened with lime into a spiky mane, a gold torc, a colourful embroidered tunic and mantle, javelins in hand, a light two-horse war chariot behind on green Irish hills. |
 | `mythos-placeholder.webp` | An unnamed sealed horror: a great ancient stone door set into a hillside in Britain, carved with abstract spirals, sealed with iron bands, a faint sickly green light leaking around its edges and coils of darkness pressing against it from inside. No figure, no face, no text. |

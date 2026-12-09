@@ -8,6 +8,8 @@ Release notes come from this file.
 ### Added
 - Bestiary: Bean Sídhe, Beithir, Torc Triath, the three sea monsters (Thalassomedon, Os Ora, Leviathan), and the
   Pict (Commoner, Noble, Raider) and Hibernian (Commoner, Noble) warriors.
+- Bestiary: the six named NPCs of chapters 13-14 (Kertigerna, Eoganan, Gartnait, Alpin, Auitoriga, Cunovali)
+  with portraits and tokens; the Caledonia and Hibernia journals link to them.
 - Painted portraits and round tokens for every book creature and warrior.
 - Release checks: every referenced asset must exist, and the release notes come from this file.
 - Wiki pages in `docs/wiki/` (Home, Bestiary, Adventures, Known Issues); the release copies them to the GitHub Wiki.
