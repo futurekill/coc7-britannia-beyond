@@ -1,0 +1,1552 @@
+{
+  "_id": "qzzd3DTCCeLqN92L",
+  "_key": "!actors!qzzd3DTCCeLqN92L",
+  "name": "Hibernian Warrior (Noble)",
+  "type": "npc",
+  "img": "modules/coc7-britannia-beyond/assets/art/bestiary/hibernian-warrior-noble.webp",
+  "prototypeToken": {
+    "name": "Hibernian Warrior (Noble)",
+    "displayName": 20,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/coc7-britannia-beyond/assets/tokens/bestiary/hibernian-warrior-noble.webp"
+    },
+    "disposition": 0,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attribs.hp"
+    },
+    "bar2": {
+      "attribute": "attribs.mp"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 16000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "coc7-britannia-beyond": {
+      "source": "britannia-bestiary",
+      "bookPage": 111
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "9.2",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "system": {
+    "characteristics": {
+      "str": {
+        "value": 80,
+        "formula": ""
+      },
+      "con": {
+        "value": 75,
+        "formula": ""
+      },
+      "siz": {
+        "value": 80,
+        "formula": ""
+      },
+      "dex": {
+        "value": 70,
+        "formula": ""
+      },
+      "app": {
+        "value": 75,
+        "formula": ""
+      },
+      "int": {
+        "value": 55,
+        "formula": ""
+      },
+      "pow": {
+        "value": 65,
+        "formula": ""
+      },
+      "edu": {
+        "value": 60,
+        "formula": ""
+      }
+    },
+    "attribs": {
+      "hp": {
+        "value": 15,
+        "max": 15,
+        "auto": false
+      },
+      "mp": {
+        "value": 13,
+        "max": 13,
+        "auto": false
+      },
+      "mov": {
+        "value": 8,
+        "type": "walk",
+        "auto": false
+      },
+      "db": {
+        "value": "+1D4",
+        "auto": false
+      },
+      "build": {
+        "value": 1,
+        "auto": false
+      },
+      "armor": {
+        "notes": true,
+        "value": null
+      },
+      "lck": {
+        "value": 65
+      },
+      "san": {
+        "value": 65,
+        "max": 99,
+        "auto": false
+      }
+    },
+    "special": {
+      "sanLoss": {
+        "checkPassed": "",
+        "checkFailled": ""
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "Average Hibernian Warrior: Noble",
+      "occupation": "",
+      "organization": "",
+      "age": "35"
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>A typical Hibernian warrior. They travel light in raiding war bands and shun heavy armour; every warrior carries javelins and a thrusting spear (some barbed, 1D3 more damage when pulled out), a short stabbing sword and a large shield (1D6 armour). Bows are almost unknown in Hibernia.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> Britannia and Beyond, p. 111.</p><p><strong>Found in:</strong> Hibernia.</p><p><strong>Armour:</strong> Large shield (1D6) and soft leather (1D3).</p><p><strong>Javelin:</strong> Thrown javelins; the book lists it under Fighting.</p>"
+    }
+  },
+  "items": [
+    {
+      "_id": "Pq3nlRhyLly5xmBq",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.Pq3nlRhyLly5xmBq",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "55",
+        "adjustments": {
+          "base": 55,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "9JCSCUYpQdG8fZ6M",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.9JCSCUYpQdG8fZ6M",
+      "name": "Art/Craft (Poetry)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/paint-brush.svg",
+      "system": {
+        "skillName": "Poetry",
+        "specialization": "Art/Craft",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "30",
+        "adjustments": {
+          "base": 30,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.art-craft-poetry",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "TSH1yku9vlJ97bdz",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.TSH1yku9vlJ97bdz",
+      "name": "Insight",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/all-seeing-eye.svg",
+      "system": {
+        "skillName": "Insight",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "55",
+        "adjustments": {
+          "base": 55,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.insight",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "AUNPTxO3HzrZ6FMu",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.AUNPTxO3HzrZ6FMu",
+      "name": "Intimidate",
+      "type": "skill",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "skillName": "Intimidate",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "60",
+        "adjustments": {
+          "base": 60,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.intimidate",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "KZbL3wd7X8lsaJKx",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.KZbL3wd7X8lsaJKx",
+      "name": "Language (Goidelic)",
+      "type": "skill",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "skillName": "Goidelic",
+        "specialization": "Language",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "60",
+        "adjustments": {
+          "base": 60,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.language-goidelic",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "E4fG6yD87jnaaINL",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.E4fG6yD87jnaaINL",
+      "name": "Listen",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/sound-on.svg",
+      "system": {
+        "skillName": "Listen",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 105000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.listen",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "7DLfBhluGVxE7qj9",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.7DLfBhluGVxE7qj9",
+      "name": "Natural World",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/forest.svg",
+      "system": {
+        "skillName": "Natural World",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 106000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.natural-world",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "libI3pT89HaFmaOm",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.libI3pT89HaFmaOm",
+      "name": "Occult",
+      "type": "skill",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "skillName": "Occult",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "65",
+        "adjustments": {
+          "base": 65,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 107000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.occult",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "KngAggj8Bky9cgF5",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.KngAggj8Bky9cgF5",
+      "name": "Oratory / Rhetoric",
+      "type": "skill",
+      "img": "modules/coc7-cthulhu-invictus/assets/icons/skills/oratory-rhetoric.webp",
+      "system": {
+        "skillName": "Oratory / Rhetoric",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "45",
+        "adjustments": {
+          "base": 45,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 108000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.oratory-rhetoric",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "szPRVrkAd7IrbQWg",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.szPRVrkAd7IrbQWg",
+      "name": "Ride",
+      "type": "skill",
+      "img": "modules/coc7-cthulhu-invictus/assets/icons/skills/ride.webp",
+      "system": {
+        "skillName": "Ride",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "65",
+        "adjustments": {
+          "base": 65,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 109000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.ride",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "nOOoxQDbQjilaqhQ",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.nOOoxQDbQjilaqhQ",
+      "name": "Spot Hidden",
+      "type": "skill",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "skillName": "Spot Hidden",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 110000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.spot-hidden",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "CpDxR4L7hj6YoXEQ",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.CpDxR4L7hj6YoXEQ",
+      "name": "Stealth",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/hidden.svg",
+      "system": {
+        "skillName": "Stealth",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "35",
+        "adjustments": {
+          "base": 35,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 111000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.stealth",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "AV9GXV44vmH6VbJN",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.AV9GXV44vmH6VbJN",
+      "name": "Status",
+      "type": "skill",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "skillName": "Status",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "80",
+        "adjustments": {
+          "base": 80,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 112000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.status",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "zZjOM9AtMVtSxuGM",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.zZjOM9AtMVtSxuGM",
+      "name": "Fighting (Brawl)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Brawl",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "65",
+        "adjustments": {
+          "base": 65,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 113000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-brawl",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "0nngKcThPkPlrypW",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.0nngKcThPkPlrypW",
+      "name": "Fighting (Brawl)",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Brawl)",
+            "id": "zZjOM9AtMVtSxuGM"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D3"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 114000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.hibernian-warrior-noble-fighting-brawl",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "LwNBE5WEWB4Oe0sI",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.LwNBE5WEWB4Oe0sI",
+      "name": "Fighting (Large Shield)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Large Shield",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "55",
+        "adjustments": {
+          "base": 55,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 115000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-large-shield",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "LssWVMWvyYKNbERD",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.LssWVMWvyYKNbERD",
+      "name": "Large Shield",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Large Shield)",
+            "id": "LwNBE5WEWB4Oe0sI"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D4+1"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 116000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.hibernian-warrior-noble-large-shield",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "DQChr3i2uSB4KtxL",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.DQChr3i2uSB4KtxL",
+      "name": "Fighting (Long Spear)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Long Spear",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "65",
+        "adjustments": {
+          "base": 65,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 117000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-long-spear",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "HTyzDQpG0QzBaISg",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.HTyzDQpG0QzBaISg",
+      "name": "Long Spear",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Long Spear)",
+            "id": "DQChr3i2uSB4KtxL"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D10+1"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 118000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.hibernian-warrior-noble-long-spear",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "72gxt9LK9JSg6OLp",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.72gxt9LK9JSg6OLp",
+      "name": "Fighting (Javelin)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Javelin",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "60",
+        "adjustments": {
+          "base": 60,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 119000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-javelin",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "i8U7kG8l94IFPMR8",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.i8U7kG8l94IFPMR8",
+      "name": "Javelin",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Thrown javelins; the book lists it under Fighting.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Javelin)",
+            "id": "72gxt9LK9JSg6OLp"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D6"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 120000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.hibernian-warrior-noble-javelin",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "LvHVbk7yH7rzSENU",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.LvHVbk7yH7rzSENU",
+      "name": "Fighting (Short Sword)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Short Sword",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "70",
+        "adjustments": {
+          "base": 70,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 121000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-short-sword",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "11XhMj8qIL0JldjL",
+      "_key": "!actors.items!qzzd3DTCCeLqN92L.11XhMj8qIL0JldjL",
+      "name": "Short Sword",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Short Sword)",
+            "id": "LvHVbk7yH7rzSENU"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D6"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 122000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.hibernian-warrior-noble-short-sword",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "_key": "!adventures!qp5nug2MpBBbUexT",
   "name": "Lanterns made from gourds and turnips",
   "type": "item",
-  "img": "modules/coc7-britannia-beyond/assets/icons/adventures/default-item.webp",
+  "img": "icons/svg/item-bag.svg",
   "system": {
     "description": {
       "value": "<p><em>Carved protective items used during Samhain festival, carved into a variety of glowing faces.</em></p>",

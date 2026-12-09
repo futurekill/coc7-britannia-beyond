@@ -3,75 +3,546 @@
   "_key": "!actors!7fReCM0cUjz80eab",
   "name": "Eurasian Wolf",
   "type": "creature",
-  "img": "modules/coc7-britannia-beyond/assets/icons/bestiary/default-creature.webp",
-  "system": {
-    "description": {
-      "value": "<p><em>Most feared natural predator. Significantly larger than grey cousins, 2.5 feet at shoulder, weighs 110-130 pounds. Pelts prized for their luxuriant coats.</em></p>\n<hr/>\n<p><strong>Category:</strong> Wildlife of Britannia</p>\n<h3>Characteristics</h3>\n<table><tr>\n<td><strong>STR</strong><br/>95</td>\n<td><strong>CON</strong><br/>65</td>\n<td><strong>SIZ</strong><br/>80</td>\n<td><strong>DEX</strong><br/>80</td>\n<td><strong>INT</strong><br/>—</td>\n<td><strong>POW</strong><br/>50</td>\n</tr></table>\n<p><strong>HP:</strong> 14 | <strong>DB:</strong> +1D6 | <strong>Build:</strong> 2 | <strong>Move:</strong> 10</p>\n<h3>Attacks</h3><table>\n<tr><th>Attack</th><th>Skill</th><th>Damage</th></tr>\n<tr><td>Bite and nails</td><td>60%</td><td>2D6+DB</td></tr>\n</table>\n<p><strong>Armor:</strong> 2 points of coarse fur and thick skin</p>\n<p><strong>Skills:</strong> Listen 20%, Scent Prey 80%, Spot Hidden 50%, Stealth 25%</p>\n<p><strong>Habitat:</strong> Throughout Britannia, especially in forests or near larger migratory herds</p>",
-      "keeper": ""
+  "img": "modules/coc7-britannia-beyond/assets/art/bestiary/eurasian-wolf.webp",
+  "prototypeToken": {
+    "name": "Eurasian Wolf",
+    "displayName": 20,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/coc7-britannia-beyond/assets/tokens/bestiary/eurasian-wolf.webp"
     },
-    "type": "wildlife",
-    "characteristics": {
-      "str": {
-        "value": 95
-      },
-      "con": {
-        "value": 65
-      },
-      "siz": {
-        "value": 80
-      },
-      "dex": {
-        "value": 80
-      },
-      "int": {
-        "value": 0
-      },
-      "pow": {
-        "value": 50
-      }
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attribs.hp"
     },
-    "attribs": {
-      "hp": {
-        "value": 14,
-        "max": 14
-      },
-      "mp": {
-        "value": 10,
-        "max": 10
-      },
-      "mov": {
-        "value": 10
-      }
-    },
-    "special": {
-      "sanpiLoss": "0/0",
-      "armor": 2,
-      "attacksPerRound": 1,
-      "build": 2,
-      "damageBonus": "+1D6"
+    "bar2": {
+      "attribute": "attribs.mp"
     }
   },
-  "items": [],
   "effects": [],
   "folder": null,
-  "sort": 11000,
-  "flags": {
-    "coc7-britannia-beyond": {
-      "creatureType": "wildlife",
-      "region": "britannia"
-    }
-  },
+  "sort": 12000,
   "ownership": {
     "default": 0
+  },
+  "flags": {
+    "coc7-britannia-beyond": {
+      "source": "britannia-bestiary",
+      "bookPage": 62
+    }
   },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
     "coreVersion": "13",
     "systemId": "CoC7",
-    "systemVersion": "0.10.0",
+    "systemVersion": "9.2",
     "createdTime": null,
     "modifiedTime": null,
     "lastModifiedBy": null
-  }
+  },
+  "system": {
+    "characteristics": {
+      "str": {
+        "value": 95,
+        "formula": "(2D6+12)*5"
+      },
+      "con": {
+        "value": 65,
+        "formula": "(2D6+6)*5"
+      },
+      "siz": {
+        "value": 80,
+        "formula": "(3D6+6)*5"
+      },
+      "dex": {
+        "value": 80,
+        "formula": "(3D6+6)*5"
+      },
+      "app": {
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": null,
+        "formula": ""
+      },
+      "pow": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
+      }
+    },
+    "attribs": {
+      "hp": {
+        "value": 14,
+        "max": 14,
+        "auto": false
+      },
+      "mp": {
+        "value": 10,
+        "max": 10,
+        "auto": false
+      },
+      "mov": {
+        "value": 10,
+        "type": "walk",
+        "auto": false
+      },
+      "db": {
+        "value": "+1D6",
+        "auto": false
+      },
+      "build": {
+        "value": 2,
+        "auto": false
+      },
+      "armor": {
+        "notes": true,
+        "value": "2"
+      }
+    },
+    "special": {
+      "sanLoss": {
+        "checkPassed": "",
+        "checkFailled": ""
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "Wildlife",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>The most feared natural predator in the British Isles: bigger than its grey cousins, 50 to 60 kg, with a long broad skull and a prized coat from black to cream. It follows the deer, goat and boar herds and hunts alone or in packs of 1D6+4.</p><p><strong>Maul:</strong> With a successful bite the jaws lock on: 1D2 + DB damage each round after. The victim escapes only by injuring the animal (2+ damage).</p><p><strong>Pack Hunter:</strong> Animals in a pack harry prey together. An investigator attacked by two or more must make a DEX check with a penalty die or be knocked down; a mounted investigator whose horse is attacked by two or more makes a Ride or Drive check with a penalty die to keep the horse on its feet.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> Britannia and Beyond, p. 62. Some material from Malleus Monstrorum Volume I: Monsters of the Mythos, p. 189.</p><p><strong>Found in:</strong> Britannia.</p><p><strong>Habitat:</strong> Throughout Britannia, mostly in forests or near large migrating herds.</p><p><strong>Armour:</strong> 2 points of coarse fur and thick skin.</p><p><strong>Bite:</strong> Mostly bites; may rake with its claws. A successful bite allows a maul.</p>"
+    }
+  },
+  "items": [
+    {
+      "_id": "AS1pcYHgzUWMUBrL",
+      "_key": "!actors.items!7fReCM0cUjz80eab.AS1pcYHgzUWMUBrL",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "t3CjxMMfjGLlx9Tx",
+      "_key": "!actors.items!7fReCM0cUjz80eab.t3CjxMMfjGLlx9Tx",
+      "name": "Listen",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/sound-on.svg",
+      "system": {
+        "skillName": "Listen",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "20",
+        "adjustments": {
+          "base": 20,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.listen",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "2FoyWTozLkZjFrTC",
+      "_key": "!actors.items!7fReCM0cUjz80eab.2FoyWTozLkZjFrTC",
+      "name": "Scent Prey",
+      "type": "skill",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "skillName": "Scent Prey",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "80",
+        "adjustments": {
+          "base": 80,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.scent-prey",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "5nWlbf7Mowvx0r6X",
+      "_key": "!actors.items!7fReCM0cUjz80eab.5nWlbf7Mowvx0r6X",
+      "name": "Spot Hidden",
+      "type": "skill",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "skillName": "Spot Hidden",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.spot-hidden",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "3FOkuw2lxAaYmZhW",
+      "_key": "!actors.items!7fReCM0cUjz80eab.3FOkuw2lxAaYmZhW",
+      "name": "Stealth",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/hidden.svg",
+      "system": {
+        "skillName": "Stealth",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "25",
+        "adjustments": {
+          "base": 25,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.stealth",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "docdwNovDz65ZtYc",
+      "_key": "!actors.items!7fReCM0cUjz80eab.docdwNovDz65ZtYc",
+      "name": "Fighting (Brawl)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Brawl",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "60",
+        "adjustments": {
+          "base": 60,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 105000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-brawl",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "hu0kRYRo9FZS48J7",
+      "_key": "!actors.items!7fReCM0cUjz80eab.hu0kRYRo9FZS48J7",
+      "name": "Bite",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Mostly bites; may rake with its claws. A successful bite allows a maul.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Brawl)",
+            "id": "docdwNovDz65ZtYc"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "2D6"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 106000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.eurasian-wolf-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    }
+  ]
 }

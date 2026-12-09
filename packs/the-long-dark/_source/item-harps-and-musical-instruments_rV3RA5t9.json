@@ -3,7 +3,7 @@
   "_key": "!adventures!rV3RA5t9LH2grWe5",
   "name": "Harps and musical instruments",
   "type": "item",
-  "img": "modules/coc7-britannia-beyond/assets/icons/adventures/default-item.webp",
+  "img": "icons/svg/item-bag.svg",
   "system": {
     "description": {
       "value": "<p><em>Instruments used during the Samhain festival celebrations.</em></p>",

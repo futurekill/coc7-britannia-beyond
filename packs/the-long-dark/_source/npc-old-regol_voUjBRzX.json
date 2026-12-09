@@ -3,7 +3,7 @@
   "_key": "!adventures!voUjBRzXhkrwImIR",
   "name": "Old Regol",
   "type": "npc",
-  "img": "modules/coc7-britannia-beyond/assets/icons/adventures/default-npc.webp",
+  "img": "icons/svg/mystery-man.svg",
   "system": {
     "description": {
       "value": "<p><em>An old carpenter and druid living in the area who has come to warn people away from the valley. He knows the history of Neidr Aberfa and the serpent people. He is a source of information about the valley's dark past and warns of 'fallen warriors' and ghosts.</em></p>\n<p><strong>Role:</strong> ally\n | <strong>Occupation:</strong> Carpenter, druid\n</p><hr/>",

@@ -3,7 +3,7 @@
   "_key": "!adventures!pv87VcnLmGaCDZv3",
   "name": "Del'Zelaria",
   "type": "npc",
-  "img": "modules/coc7-britannia-beyond/assets/icons/adventures/default-npc.webp",
+  "img": "icons/svg/mystery-man.svg",
   "system": {
     "description": {
       "value": "<p><em>An ancient, immortal handmaiden serving Queen Maranwe. She successfully resisted being enslaved by Gla'aki and now appears as a pet bog mummy. Has agency and intelligence.</em></p>\n<p><strong>Role:</strong> supernatural_ally\n | <strong>Occupation:</strong> Sidhe handmaiden of Queen Maranwe\n</p><hr/>",

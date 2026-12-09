@@ -1,0 +1,383 @@
+{
+  "_id": "f7qti0OVAycFcPt4",
+  "_key": "!actors!f7qti0OVAycFcPt4",
+  "name": "Thalassomedon",
+  "type": "creature",
+  "img": "modules/coc7-britannia-beyond/assets/art/bestiary/thalassomedon.webp",
+  "prototypeToken": {
+    "name": "Thalassomedon",
+    "displayName": 20,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/coc7-britannia-beyond/assets/tokens/bestiary/thalassomedon.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attribs.hp"
+    },
+    "bar2": {
+      "attribute": "attribs.mp"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 29000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "coc7-britannia-beyond": {
+      "source": "britannia-bestiary",
+      "bookPage": 74
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "9.2",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "system": {
+    "characteristics": {
+      "str": {
+        "value": 225,
+        "formula": ""
+      },
+      "con": {
+        "value": 220,
+        "formula": ""
+      },
+      "siz": {
+        "value": 250,
+        "formula": ""
+      },
+      "dex": {
+        "value": 70,
+        "formula": ""
+      },
+      "app": {
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": null,
+        "formula": ""
+      },
+      "pow": {
+        "value": 65,
+        "formula": ""
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
+      }
+    },
+    "attribs": {
+      "hp": {
+        "value": 47,
+        "max": 47,
+        "auto": false
+      },
+      "mp": {
+        "value": 13,
+        "max": 13,
+        "auto": false
+      },
+      "mov": {
+        "value": 12,
+        "type": "swim",
+        "auto": false
+      },
+      "db": {
+        "value": "+5D6",
+        "auto": false
+      },
+      "build": {
+        "value": 6,
+        "auto": false
+      },
+      "armor": {
+        "notes": true,
+        "value": "8"
+      }
+    },
+    "special": {
+      "sanLoss": {
+        "checkPassed": "1",
+        "checkFailled": "1D6"
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "Gwddf Hir, the Sea Lord of Mare Britannicum",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Gwddf Hir (\"long neck\" in Brythonic), Thalassomedon (\"sea lord\" in Greek): a magically enhanced plesiosaur about 38 feet long, 20 of them neck, with an oval body, two pairs of flippers, a short tail and a snake-like head full of sharp teeth. In the days when the serpent people held Britannia, they enchanted great ocean predators, made them immortal and bound them to sleep in the depths and rise to smash human invasion fleets. One by one the invaders killed them; three survive, mostly asleep but sometimes waking to feed. Most of the spells and artifacts to command them were lost when the serpent kingdom fell, but cults and sorcerers seek them.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> Britannia and Beyond, p. 74.</p><p><strong>Found in:</strong> Mare Britannicum.</p><p><strong>Armour:</strong> 8 points of thick hide.</p><p><strong>Sanity loss:</strong> For seeing Thalassomedon.</p>"
+    }
+  },
+  "items": [
+    {
+      "_id": "7HUdqovIiENQC1X1",
+      "_key": "!actors.items!f7qti0OVAycFcPt4.7HUdqovIiENQC1X1",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "35",
+        "adjustments": {
+          "base": 35,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "she4WkA9pB7LnwKL",
+      "_key": "!actors.items!f7qti0OVAycFcPt4.she4WkA9pB7LnwKL",
+      "name": "Stealth",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/hidden.svg",
+      "system": {
+        "skillName": "Stealth",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "80",
+        "adjustments": {
+          "base": 80,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.stealth",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "5UReLMUmVrDeegZ0",
+      "_key": "!actors.items!f7qti0OVAycFcPt4.5UReLMUmVrDeegZ0",
+      "name": "Fighting (Bite)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Bite",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "r20z8C2SH1rbk9Ql",
+      "_key": "!actors.items!f7qti0OVAycFcPt4.r20z8C2SH1rbk9Ql",
+      "name": "Bite",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Bite)",
+            "id": "5UReLMUmVrDeegZ0"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D8"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.thalassomedon-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    }
+  ]
+}

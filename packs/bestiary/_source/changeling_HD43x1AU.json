@@ -3,75 +3,546 @@
   "_key": "!actors!HD43x1AUbK6B1Qbe",
   "name": "Changeling",
   "type": "creature",
-  "img": "modules/coc7-britannia-beyond/assets/icons/bestiary/default-creature.webp",
-  "system": {
-    "description": {
-      "value": "<p><em>Created when sídhe swap a human with inanimate objects given life. Perfect physical and mental copies with all memories of the person imitated. Believe they are the person they were made to copy.</em></p>\n<hr/>\n<p><strong>Category:</strong> Folklore Monster</p>\n<h3>Characteristics</h3>\n<table><tr>\n<td><strong>STR</strong><br/>50</td>\n<td><strong>CON</strong><br/>50</td>\n<td><strong>SIZ</strong><br/>50</td>\n<td><strong>DEX</strong><br/>50</td>\n<td><strong>INT</strong><br/>50</td>\n<td><strong>POW</strong><br/>50</td>\n</tr></table>\n<p><strong>HP:</strong> 10 | <strong>DB:</strong> 0 | <strong>Build:</strong> 0 | <strong>Move:</strong> 10</p>\n<h3>Attacks</h3><table>\n<tr><th>Attack</th><th>Skill</th><th>Damage</th></tr>\n<tr><td>Unarmed or weapon</td><td>45%</td><td>1D3+DB or by weapon</td></tr>\n</table>\n<p><strong>Armor:</strong> None, but armor may be worn</p>\n<p><strong>Skills:</strong> Fast Talk 50%, Intimidate 50%, Listen 60%, Stealth 70%</p>\n<p><strong>Sanity Loss:</strong> None. 1/1D6 when seeing changeling's body resume original state</p>\n<h3>Special Abilities</h3><ul>\n<li>Perfect Mimicry - all memories and physical appearance of original person</li>\n<li>Strength of 20 Men - once per day, channel rage into 2-5 combat rounds with doubled DB</li>\n<li>Truth Revealed in Death - body turns to material components (straw, sacks, buttons, etc.) then to dust</li>\n<li>Cannot travel more than 5 Roman leagues from Britannia without dispelling</li>\n<li>Can exist in Hibernia and Caledonia where sídhe also dwell</li>\n<li>Can only be identified by behavior/actions, not Iron Society iron rings</li>\n</ul>",
-      "keeper": ""
+  "img": "modules/coc7-britannia-beyond/assets/art/bestiary/changeling.webp",
+  "prototypeToken": {
+    "name": "Changeling",
+    "displayName": 20,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/coc7-britannia-beyond/assets/tokens/bestiary/changeling.webp"
     },
-    "type": "monster",
-    "characteristics": {
-      "str": {
-        "value": 50
-      },
-      "con": {
-        "value": 50
-      },
-      "siz": {
-        "value": 50
-      },
-      "dex": {
-        "value": 50
-      },
-      "int": {
-        "value": 50
-      },
-      "pow": {
-        "value": 50
-      }
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attribs.hp"
     },
-    "attribs": {
-      "hp": {
-        "value": 10,
-        "max": 10
-      },
-      "mp": {
-        "value": 10,
-        "max": 10
-      },
-      "mov": {
-        "value": 10
-      }
-    },
-    "special": {
-      "sanpiLoss": "None. 1/1D6 when seeing changeling's body resume original state",
-      "armor": 0,
-      "attacksPerRound": 1,
-      "build": 0,
-      "damageBonus": "0"
+    "bar2": {
+      "attribute": "attribs.mp"
     }
   },
-  "items": [],
   "effects": [],
   "folder": null,
-  "sort": 16000,
-  "flags": {
-    "coc7-britannia-beyond": {
-      "creatureType": "monster",
-      "region": "britannia"
-    }
-  },
+  "sort": 7000,
   "ownership": {
     "default": 0
+  },
+  "flags": {
+    "coc7-britannia-beyond": {
+      "source": "britannia-bestiary",
+      "bookPage": 69
+    }
   },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
     "coreVersion": "13",
     "systemId": "CoC7",
-    "systemVersion": "0.10.0",
+    "systemVersion": "9.2",
     "createdTime": null,
     "modifiedTime": null,
     "lastModifiedBy": null
-  }
+  },
+  "system": {
+    "characteristics": {
+      "str": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "con": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "siz": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "dex": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "app": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "int": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "pow": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "edu": {
+        "value": 50,
+        "formula": "3D6*5"
+      }
+    },
+    "attribs": {
+      "hp": {
+        "value": 10,
+        "max": 10,
+        "auto": false
+      },
+      "mp": {
+        "value": 10,
+        "max": 10,
+        "auto": false
+      },
+      "mov": {
+        "value": 10,
+        "type": "walk",
+        "auto": false
+      },
+      "db": {
+        "value": "0",
+        "auto": false
+      },
+      "build": {
+        "value": 0,
+        "auto": false
+      },
+      "armor": {
+        "notes": true,
+        "value": null
+      }
+    },
+    "special": {
+      "sanLoss": {
+        "checkPassed": "0",
+        "checkFailled": "0"
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "A Sídhe-Swapped Imposter",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>When the sídhe carry someone off to Tír na nÓg, most often a child, they may leave a changeling: a simulacrum made from sacks, twigs, leaves, buttons and twine, animated by magic into a perfect copy with all the person's memories. It believes it is that person, but it feels its memories as things it only read about; anger, spite and jealousy come easily and joy hardly at all, so it makes Sanity checks and Sanity recovery rolls with a penalty die. Most become bitter, violent, drunken or cruel (they are infertile). The Iron Society hunts changelings.</p><p><strong>Perfect Mimicry:</strong> A perfect physical copy with all the memories of the person; it believes it is that person, and Insight rolls reflect this.</p><p><strong>Strength of 20 Men:</strong> Once a day it rages for 1D4+1 rounds: its damage bonus doubles (with no damage bonus, it gains +1D4), and it ignores pain and wounds, so it may drop dead when the rage ends.</p><p><strong>Truth Revealed in Death:</strong> When it dies, or travels more than five Roman leagues (about seven miles) from the shores of Britannia, it turns back into the stuffed sack it was made from, which crumbles to dust within minutes. Caledonia and Hibernia do not count: the sídhe go there too.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> Britannia and Beyond, p. 69.</p><p><strong>Found in:</strong> Britannia, Caledonia and Hibernia.</p><p><strong>Characteristics:</strong> Use the characteristics of the person it replaced, where known.</p><p><strong>Attacks per round:</strong> Unarmed or weapon.</p><p><strong>Armour:</strong> None, but armour may be worn.</p><p><strong>Spells:</strong> Only if the person it copies knew spells, or it learned them itself.</p><p><strong>Sanity loss:</strong> None to see it. 1/1D6 to see its body return to its true material.</p><p><strong>Skills:</strong> Plus any skills the Keeper chooses (those of the person it replaced).</p><p><strong>Fighting:</strong> Or by weapon type, as humans do.</p>"
+    }
+  },
+  "items": [
+    {
+      "_id": "QLivDrn9b0WkuYWb",
+      "_key": "!actors.items!HD43x1AUbK6B1Qbe.QLivDrn9b0WkuYWb",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "35",
+        "adjustments": {
+          "base": 35,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "SxPjlvagtK52vBcy",
+      "_key": "!actors.items!HD43x1AUbK6B1Qbe.SxPjlvagtK52vBcy",
+      "name": "Fast Talk",
+      "type": "skill",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "skillName": "Fast Talk",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fast-talk",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "wytqypJ3cknTjGcC",
+      "_key": "!actors.items!HD43x1AUbK6B1Qbe.wytqypJ3cknTjGcC",
+      "name": "Intimidate",
+      "type": "skill",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "skillName": "Intimidate",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.intimidate",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "yNrL2Idzacckn93B",
+      "_key": "!actors.items!HD43x1AUbK6B1Qbe.yNrL2Idzacckn93B",
+      "name": "Listen",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/sound-on.svg",
+      "system": {
+        "skillName": "Listen",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "60",
+        "adjustments": {
+          "base": 60,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.listen",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "A2JNJoomnxTjrYHs",
+      "_key": "!actors.items!HD43x1AUbK6B1Qbe.A2JNJoomnxTjrYHs",
+      "name": "Stealth",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/hidden.svg",
+      "system": {
+        "skillName": "Stealth",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "70",
+        "adjustments": {
+          "base": 70,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.stealth",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "XPkjHjXzG40UggfZ",
+      "_key": "!actors.items!HD43x1AUbK6B1Qbe.XPkjHjXzG40UggfZ",
+      "name": "Fighting (Brawl)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Brawl",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "45",
+        "adjustments": {
+          "base": 45,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 105000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-brawl",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "64qxn5YoJhLRh6V5",
+      "_key": "!actors.items!HD43x1AUbK6B1Qbe.64qxn5YoJhLRh6V5",
+      "name": "Fighting",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Or by weapon type, as humans do.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Brawl)",
+            "id": "XPkjHjXzG40UggfZ"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D3"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 106000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.changeling-fighting",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    }
+  ]
 }

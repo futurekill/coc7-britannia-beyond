@@ -3,75 +3,436 @@
   "_key": "!actors!FZltfWHmlfmIBRe0",
   "name": "Celtic (Scottish) Wildcat",
   "type": "creature",
-  "img": "modules/coc7-britannia-beyond/assets/icons/bestiary/default-creature.webp",
-  "system": {
-    "description": {
-      "value": "<p><em>Stripped tabby-patterned fur with thick bushy ringed tails. Twice the size of regular domesticated cats. Reddish, heavier build, longer limbs.</em></p>\n<hr/>\n<p><strong>Category:</strong> Wildlife of Britannia</p>\n<h3>Characteristics</h3>\n<table><tr>\n<td><strong>STR</strong><br/>30</td>\n<td><strong>CON</strong><br/>50</td>\n<td><strong>SIZ</strong><br/>10</td>\n<td><strong>DEX</strong><br/>80</td>\n<td><strong>INT</strong><br/>—</td>\n<td><strong>POW</strong><br/>70</td>\n</tr></table>\n<p><strong>HP:</strong> 6 | <strong>DB:</strong> -2 | <strong>Build:</strong> -2 | <strong>Move:</strong> 12</p>\n<h3>Attacks</h3><table>\n<tr><th>Attack</th><th>Skill</th><th>Damage</th></tr>\n<tr><td>Claws and bite</td><td>30%</td><td>1D4+DB</td></tr>\n</table>\n<p><strong>Armor:</strong> None</p>\n<p><strong>Skills:</strong> Climb 60%, Stealth 70%</p>\n<p><strong>Habitat:</strong> Throughout Britannia and Caledonia</p>",
-      "keeper": ""
+  "img": "modules/coc7-britannia-beyond/assets/art/bestiary/celtic-scottish-wildcat.webp",
+  "prototypeToken": {
+    "name": "Celtic (Scottish) Wildcat",
+    "displayName": 20,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/coc7-britannia-beyond/assets/tokens/bestiary/celtic-scottish-wildcat.webp"
     },
-    "type": "wildlife",
-    "characteristics": {
-      "str": {
-        "value": 30
-      },
-      "con": {
-        "value": 50
-      },
-      "siz": {
-        "value": 10
-      },
-      "dex": {
-        "value": 80
-      },
-      "int": {
-        "value": 0
-      },
-      "pow": {
-        "value": 70
-      }
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attribs.hp"
     },
-    "attribs": {
-      "hp": {
-        "value": 6,
-        "max": 6
-      },
-      "mp": {
-        "value": 14,
-        "max": 14
-      },
-      "mov": {
-        "value": 12
-      }
-    },
-    "special": {
-      "sanpiLoss": "0/0",
-      "armor": 0,
-      "attacksPerRound": 1,
-      "build": -2,
-      "damageBonus": "-2"
+    "bar2": {
+      "attribute": "attribs.mp"
     }
   },
-  "items": [],
   "effects": [],
   "folder": null,
-  "sort": 1000,
-  "flags": {
-    "coc7-britannia-beyond": {
-      "creatureType": "wildlife",
-      "region": "britannia"
-    }
-  },
+  "sort": 6000,
   "ownership": {
     "default": 0
+  },
+  "flags": {
+    "coc7-britannia-beyond": {
+      "source": "britannia-bestiary",
+      "bookPage": 58
+    }
   },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
     "coreVersion": "13",
     "systemId": "CoC7",
-    "systemVersion": "0.10.0",
+    "systemVersion": "9.2",
     "createdTime": null,
     "modifiedTime": null,
     "lastModifiedBy": null
-  }
+  },
+  "system": {
+    "characteristics": {
+      "str": {
+        "value": 30,
+        "formula": "(1D6+3)*5"
+      },
+      "con": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "siz": {
+        "value": 10,
+        "formula": "(1D2+1)*5"
+      },
+      "dex": {
+        "value": 80,
+        "formula": "(3D6+6)*5"
+      },
+      "app": {
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": null,
+        "formula": ""
+      },
+      "pow": {
+        "value": 70,
+        "formula": "(3D6+4)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
+      }
+    },
+    "attribs": {
+      "hp": {
+        "value": 6,
+        "max": 6,
+        "auto": false
+      },
+      "mp": {
+        "value": 14,
+        "max": 14,
+        "auto": false
+      },
+      "mov": {
+        "value": 12,
+        "type": "walk",
+        "auto": false
+      },
+      "db": {
+        "value": "-2",
+        "auto": false
+      },
+      "build": {
+        "value": -2,
+        "auto": false
+      },
+      "armor": {
+        "notes": false,
+        "value": null
+      }
+    },
+    "special": {
+      "sanLoss": {
+        "checkPassed": "",
+        "checkFailled": ""
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "Wildlife",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>A wild cat twice the size of a house cat, with heavier bones and longer legs, striped tabby fur and a thick ringed tail with a black tip. It hunts birds, voles and mice and can interbreed with domestic cats.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> Britannia and Beyond, p. 58.</p><p><strong>Found in:</strong> Britannia and Caledonia.</p><p><strong>Habitat:</strong> Throughout Britannia and Caledonia.</p>"
+    }
+  },
+  "items": [
+    {
+      "_id": "zc7MdoIVY6871Iwi",
+      "_key": "!actors.items!FZltfWHmlfmIBRe0.zc7MdoIVY6871Iwi",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "35",
+        "adjustments": {
+          "base": 35,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "YWOmtBorMRYZ6SZw",
+      "_key": "!actors.items!FZltfWHmlfmIBRe0.YWOmtBorMRYZ6SZw",
+      "name": "Climb",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/mountain-road.svg",
+      "system": {
+        "skillName": "Climb",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "60",
+        "adjustments": {
+          "base": 60,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.climb",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "UMjDBSkUB5PFsw7X",
+      "_key": "!actors.items!FZltfWHmlfmIBRe0.UMjDBSkUB5PFsw7X",
+      "name": "Stealth",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/hidden.svg",
+      "system": {
+        "skillName": "Stealth",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "70",
+        "adjustments": {
+          "base": 70,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.stealth",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "UvCGwmquqXyIHL6W",
+      "_key": "!actors.items!FZltfWHmlfmIBRe0.UvCGwmquqXyIHL6W",
+      "name": "Fighting (Brawl)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Brawl",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "30",
+        "adjustments": {
+          "base": 30,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-brawl",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "WVztpQSCQlChNYxS",
+      "_key": "!actors.items!FZltfWHmlfmIBRe0.WVztpQSCQlChNYxS",
+      "name": "Claws and Bite",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Brawl)",
+            "id": "UvCGwmquqXyIHL6W"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D4"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.celtic-scottish-wildcat-claws-and-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    }
+  ]
 }

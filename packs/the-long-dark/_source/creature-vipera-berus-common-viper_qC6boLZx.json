@@ -3,7 +3,7 @@
   "_key": "!adventures!qC6boLZxwtxHWbkn",
   "name": "Vipera Berus (Common Viper)",
   "type": "creature",
-  "img": "modules/coc7-britannia-beyond/assets/icons/adventures/default-creature.webp",
+  "img": "icons/svg/mystery-man.svg",
   "system": {
     "description": {
       "value": "<p><em>Common venomous snakes found in the area. These are natural creatures, not Mythos beings.</em></p>\n<h3>Attacks</h3><table>\n<tr><th>Attack</th><th>Skill</th><th>Damage</th></tr>\n<tr><td></td><td>40% (20/8)</td><td>1D4+DB+ severe (1D10) poison</td></tr>\n</table>",

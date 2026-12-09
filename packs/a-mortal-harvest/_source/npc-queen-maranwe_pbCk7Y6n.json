@@ -3,7 +3,7 @@
   "_key": "!adventures!pbCk7Y6n24rYwlPu",
   "name": "Queen Maranwe",
   "type": "npc",
-  "img": "modules/coc7-britannia-beyond/assets/icons/adventures/default-npc.webp",
+  "img": "icons/svg/mystery-man.svg",
   "system": {
     "description": {
       "value": "<p><em>A sidhe noblewoman who holds the Amulet of Ludd. She is beautiful but has aged in the Otherworld for six decades. She appears as a withered crone of eighty but with immortal powers. She can be negotiated with and holds the key to stopping the Servants of Gla'aki.</em></p>\n<p><strong>Role:</strong> supernatural_ally\n | <strong>Occupation:</strong> Sidhe noblewoman, holder of the Amulet of Ludd\n</p><hr/>",

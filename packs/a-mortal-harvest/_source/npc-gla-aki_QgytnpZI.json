@@ -3,7 +3,7 @@
   "_key": "!adventures!QgytnpZIXy0avlqT",
   "name": "Gla'aki",
   "type": "npc",
-  "img": "modules/coc7-britannia-beyond/assets/icons/adventures/default-npc.webp",
+  "img": "icons/svg/mystery-man.svg",
   "system": {
     "description": {
       "value": "<p><em>The primary antagonist of the scenario. Gla'aki is an immense creature that takes the form of a massive intelligent polyp dwelling in the deep caverns beneath Cythraul Llyn. Gla'aki commands 99 undead servants and seeks to harvest human victims for forced servitude. Gla'aki is virtually impossible to defeat in direct combat.</em></p>\n<p><strong>Role:</strong> primary_antagonist\n | <strong>Occupation:</strong> Great Old One\n</p><hr/>",

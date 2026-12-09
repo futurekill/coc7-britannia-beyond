@@ -3,7 +3,7 @@
   "_key": "!adventures!TkJQcyPj7nhQ9VGu",
   "name": "Centurion Pontius Viridio",
   "type": "npc",
-  "img": "modules/coc7-britannia-beyond/assets/icons/adventures/default-npc.webp",
+  "img": "icons/svg/mystery-man.svg",
   "system": {
     "description": {
       "value": "<p><em>Commands the special expeditionary force. Grants investigators such a force if they make a proposal.</em></p>\n<p><strong>Role:</strong> ally\n | <strong>Occupation:</strong> Commander of the special expeditionary force\n</p><hr/>",

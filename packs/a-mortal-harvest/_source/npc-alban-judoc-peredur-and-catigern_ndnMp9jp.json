@@ -3,7 +3,7 @@
   "_key": "!adventures!ndnMp9jpz7vlSfDn",
   "name": "Alban, Judoc, Peredur, and Catigern",
   "type": "npc",
-  "img": "modules/coc7-britannia-beyond/assets/icons/adventures/default-npc.webp",
+  "img": "icons/svg/mystery-man.svg",
   "system": {
     "description": {
       "value": "<p><em>Clan chieftains of the Corniovii representing different groups of refugees. They are cautious about investigators but willing to negotiate.</em></p>\n<p><strong>Role:</strong> ally\n | <strong>Occupation:</strong> Corniovii clan chieftains\n</p><hr/>",

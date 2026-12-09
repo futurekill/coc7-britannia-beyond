@@ -3,75 +3,694 @@
   "_key": "!actors!r6dHflNRDpHBxzCw",
   "name": "Llamhigyn Y Dwr",
   "type": "creature",
-  "img": "modules/coc7-britannia-beyond/assets/icons/bestiary/default-creature.webp",
-  "system": {
-    "description": {
-      "value": "<p><em>Strange amphibious creatures appearing like large tan/greenish frogs with wide mouth and bulbous eyes. Have powerful membranous bat-like wings, no rear legs, long tail tipped with venomous stinger.</em></p>\n<hr/>\n<p><strong>Category:</strong> Folklore Monster</p>\n<h3>Characteristics</h3>\n<table><tr>\n<td><strong>STR</strong><br/>35</td>\n<td><strong>CON</strong><br/>45</td>\n<td><strong>SIZ</strong><br/>5</td>\n<td><strong>DEX</strong><br/>55</td>\n<td><strong>INT</strong><br/>35</td>\n<td><strong>POW</strong><br/>55</td>\n</tr></table>\n<p><strong>HP:</strong> 5 | <strong>DB:</strong> -2 | <strong>Build:</strong> -2 | <strong>Move:</strong> 4 (crawling) / 8 (swimming) / 6 (flying)</p>\n<h3>Attacks</h3><table>\n<tr><th>Attack</th><th>Skill</th><th>Damage</th></tr>\n<tr><td>Bite</td><td>50%</td><td>1D6+DB</td></tr>\n<tr><td>Sting</td><td>50%</td><td>1 point + Special (venom - paralysis)</td></tr>\n</table>\n<p><strong>Armor:</strong> 1 point of thick slimy hide</p>\n<p><strong>Skills:</strong> Climb 40%, Spot Prey 70%, Stealth in Water 80%, Swim 85%</p>\n<p><strong>Sanity Loss:</strong> Special (See 'Seeing a Water Leaper' below)</p>\n<h3>Special Abilities</h3><ul>\n<li>Seeing a Water Leaper - mere sight causes Sanity check; fumble = death; fail = 1D8; Regular = 1D6; Hard = 1D4; Extreme = 1D3</li>\n<li>Screech - blood curdling scream once per day, 1/1D6 Sanity, those driven insane stunned for 1D8 minutes</li>\n<li>Sting - venomous stinger causes fast-acting paralysis (1D4 minutes onset)</li>\n<li>Sting CON check: fumble = heart attack/death; fail = total paralysis; Regular = 2 penalty dice; Hard = 1 penalty die; Extreme = no penalty</li>\n<li>Venom duration 10 minutes to 1 hour</li>\n<li>Can only store 2 stings per day</li>\n<li>Attack in groups, cooperate to drag large prey</li>\n<li>Propel themselves out of water to fly short distances (up to 3 rounds)</li>\n<li>Also known as 'water leapers'</li>\n<li>Attracted to powerful Mythos beings, absorb magical energy through porous skin</li>\n</ul>",
-      "keeper": ""
+  "img": "modules/coc7-britannia-beyond/assets/art/bestiary/llamhigyn-y-dwr.webp",
+  "prototypeToken": {
+    "name": "Llamhigyn Y Dwr",
+    "displayName": 20,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/coc7-britannia-beyond/assets/tokens/bestiary/llamhigyn-y-dwr.webp"
     },
-    "type": "monster",
-    "characteristics": {
-      "str": {
-        "value": 35
-      },
-      "con": {
-        "value": 45
-      },
-      "siz": {
-        "value": 5
-      },
-      "dex": {
-        "value": 55
-      },
-      "int": {
-        "value": 35
-      },
-      "pow": {
-        "value": 55
-      }
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attribs.hp"
     },
-    "attribs": {
-      "hp": {
-        "value": 5,
-        "max": 5
-      },
-      "mp": {
-        "value": 11,
-        "max": 11
-      },
-      "mov": {
-        "value": 4
-      }
-    },
-    "special": {
-      "sanpiLoss": "Special (See 'Seeing a Water Leaper' below)",
-      "armor": 1,
-      "attacksPerRound": 2,
-      "build": -2,
-      "damageBonus": "-2"
+    "bar2": {
+      "attribute": "attribs.mp"
     }
   },
-  "items": [],
   "effects": [],
   "folder": null,
-  "sort": 20000,
-  "flags": {
-    "coc7-britannia-beyond": {
-      "creatureType": "monster",
-      "region": "britannia"
-    }
-  },
+  "sort": 21000,
   "ownership": {
     "default": 0
+  },
+  "flags": {
+    "coc7-britannia-beyond": {
+      "source": "britannia-bestiary",
+      "bookPage": 73
+    }
   },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
     "coreVersion": "13",
     "systemId": "CoC7",
-    "systemVersion": "0.10.0",
+    "systemVersion": "9.2",
     "createdTime": null,
     "modifiedTime": null,
     "lastModifiedBy": null
-  }
+  },
+  "system": {
+    "characteristics": {
+      "str": {
+        "value": 35,
+        "formula": "2D6*5"
+      },
+      "con": {
+        "value": 45,
+        "formula": "(2D6+2)*5"
+      },
+      "siz": {
+        "value": 5,
+        "formula": ""
+      },
+      "dex": {
+        "value": 55,
+        "formula": "(3D6+1)*5"
+      },
+      "app": {
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 35,
+        "formula": "2D6*5"
+      },
+      "pow": {
+        "value": 55,
+        "formula": "(3D6+1)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
+      }
+    },
+    "attribs": {
+      "hp": {
+        "value": 5,
+        "max": 5,
+        "auto": false
+      },
+      "mp": {
+        "value": 11,
+        "max": 11,
+        "auto": false
+      },
+      "mov": {
+        "value": 4,
+        "type": "walk",
+        "auto": false
+      },
+      "db": {
+        "value": "-2",
+        "auto": false
+      },
+      "build": {
+        "value": -2,
+        "auto": false
+      },
+      "armor": {
+        "notes": true,
+        "value": "1"
+      }
+    },
+    "special": {
+      "sanLoss": {
+        "checkPassed": "",
+        "checkFailled": ""
+      },
+      "attacksPerRound": "2",
+      "movement": [
+        {
+          "value": 8,
+          "type": "swim"
+        },
+        {
+          "value": 6,
+          "type": "fly"
+        }
+      ]
+    },
+    "infos": {
+      "type": "The Dreaded Water Leaper",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Pronounced hlam-ig-in ee door. It looks like a big tan or greenish frog with bulbous eyes and bat-like wings, no hind legs, and a tapering tail with a venomous sting. Alone, in families of 2D4 or in schools of 1D12+8, it swims with its wings and leaps out to fly briefly at prey on banks and boats: fish, sheep at the water's edge, fishermen. It absorbs magic through its skin, so it lurks near temples, artifacts or a slumbering Great Old One, which feeds it and keeps it from ageing. Its origin is unknown.</p><p><strong>Seeing a Water Leaper:</strong> Anyone who sees one makes a Sanity roll: fumble, struck dead; failure, lose 1D8 Sanity; Regular success, 1D6; Hard success, 1D4; Extreme success, 1D3.</p><p><strong>Screech:</strong> Once a day. Hearers make a Sanity check (1/1D6); those driven insane are stunned, immobile and helpless for 1D8 minutes.</p><p><strong>Sting:</strong> A fast paralytic, no damage; the victim goes numb within 1D4 minutes and makes a CON check: fumble, heart attack and death; failure, total paralysis; Regular success, 2 penalty dice to physical tasks; Hard success, 1 penalty die; Extreme success, no penalty but numb hands and feet. Effects last 1D6x10 minutes. Two stings a day.</p><p><strong>Death by Drowning:</strong> It drags helpless prey into deep water to drown. One can drag off a youth or small sheep; several together take adult humans.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> Britannia and Beyond, p. 73.</p><p><strong>Found in:</strong> Britannia, Caledonia and Hibernia (most of all the waters of Valentia).</p><p><strong>Movement:</strong> Walk is crawling. It flies for up to three rounds at a time.</p><p><strong>Attacks per round:</strong> Bite and sting at one target in the same round.</p><p><strong>Armour:</strong> 1 point of thick slimy hide.</p><p><strong>Sanity loss:</strong> Special: see Seeing a Water Leaper.</p><p><strong>Sting:</strong> 1 point plus paralytic venom within 1D4 minutes; see Sting.</p>"
+    }
+  },
+  "items": [
+    {
+      "_id": "avb5JLzCGQlK5XlB",
+      "_key": "!actors.items!r6dHflNRDpHBxzCw.avb5JLzCGQlK5XlB",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "27",
+        "adjustments": {
+          "base": 27,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "f1EkBRA3zuQ34Cve",
+      "_key": "!actors.items!r6dHflNRDpHBxzCw.f1EkBRA3zuQ34Cve",
+      "name": "Climb",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/mountain-road.svg",
+      "system": {
+        "skillName": "Climb",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.climb",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "vp9ZHqWM3iU5UzcE",
+      "_key": "!actors.items!r6dHflNRDpHBxzCw.vp9ZHqWM3iU5UzcE",
+      "name": "Spot Prey",
+      "type": "skill",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "skillName": "Spot Prey",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "70",
+        "adjustments": {
+          "base": 70,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.spot-prey",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "WErQ5KuNdBaWQf2T",
+      "_key": "!actors.items!r6dHflNRDpHBxzCw.WErQ5KuNdBaWQf2T",
+      "name": "Stealth (in water)",
+      "type": "skill",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "skillName": "in water",
+        "specialization": "Stealth",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "80",
+        "adjustments": {
+          "base": 80,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.stealth-in-water",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "aOGMqasffG8pvS0o",
+      "_key": "!actors.items!r6dHflNRDpHBxzCw.aOGMqasffG8pvS0o",
+      "name": "Swim",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/swimfins.svg",
+      "system": {
+        "skillName": "Swim",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "85",
+        "adjustments": {
+          "base": 85,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.swim",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "GAfWLTPoKVBQmgE4",
+      "_key": "!actors.items!r6dHflNRDpHBxzCw.GAfWLTPoKVBQmgE4",
+      "name": "Fighting (Bite)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Bite",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 105000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "uYLfDGnzWYyXuTIF",
+      "_key": "!actors.items!r6dHflNRDpHBxzCw.uYLfDGnzWYyXuTIF",
+      "name": "Bite",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Bite)",
+            "id": "GAfWLTPoKVBQmgE4"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D6"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 106000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.llamhigyn-y-dwr-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "JGB84WaTq9cqR352",
+      "_key": "!actors.items!r6dHflNRDpHBxzCw.JGB84WaTq9cqR352",
+      "name": "Fighting (Sting)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Sting",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 107000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-sting",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "3Oj04g35SY5dJyOT",
+      "_key": "!actors.items!r6dHflNRDpHBxzCw.3Oj04g35SY5dJyOT",
+      "name": "Sting",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>1 point plus paralytic venom within 1D4 minutes; see Sting.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Sting)",
+            "id": "JGB84WaTq9cqR352"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": false
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 108000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.llamhigyn-y-dwr-sting",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    }
+  ]
 }

@@ -1,0 +1,493 @@
+{
+  "_id": "BdP8RsRDQ9dtIcbs",
+  "_key": "!actors!BdP8RsRDQ9dtIcbs",
+  "name": "Bean Sídhe",
+  "type": "creature",
+  "img": "modules/coc7-britannia-beyond/assets/art/bestiary/bean-sidhe.webp",
+  "prototypeToken": {
+    "name": "Bean Sídhe",
+    "displayName": 20,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/coc7-britannia-beyond/assets/tokens/bestiary/bean-sidhe.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attribs.hp"
+    },
+    "bar2": {
+      "attribute": "attribs.mp"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "coc7-britannia-beyond": {
+      "source": "britannia-bestiary",
+      "bookPage": 66
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "9.2",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "system": {
+    "characteristics": {
+      "str": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "con": {
+        "value": 75,
+        "formula": "(2D6+8)*5"
+      },
+      "siz": {
+        "value": 65,
+        "formula": "(2D6+6)*5"
+      },
+      "dex": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "app": {
+        "value": 95,
+        "formula": "(2D6+12)*5"
+      },
+      "int": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "pow": {
+        "value": 55,
+        "formula": "(3D6+1)*5"
+      },
+      "edu": {
+        "value": 75,
+        "formula": "(3D6+5)*5"
+      }
+    },
+    "attribs": {
+      "hp": {
+        "value": 14,
+        "max": 14,
+        "auto": false
+      },
+      "mp": {
+        "value": 11,
+        "max": 11,
+        "auto": false
+      },
+      "mov": {
+        "value": 9,
+        "type": "walk",
+        "auto": false
+      },
+      "db": {
+        "value": "0",
+        "auto": false
+      },
+      "build": {
+        "value": 0,
+        "auto": false
+      },
+      "armor": {
+        "notes": true,
+        "value": null
+      }
+    },
+    "special": {
+      "sanLoss": {
+        "checkPassed": "1",
+        "checkFailled": "1D6"
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "Woman of the Fairy Mound",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>A sídhe driven mad by grief. When the Milesians, armed with iron, defeated the sídhe and the survivors withdrew to the Dreamlands, some who had lost loved ones slipped into the Underworld and were corrupted. The Milesians buried the fallen sídhe in great mounds, and the bean sídhe, women of the fairy mound, are drawn there to mourn, above all when they sense a death nearby. She appears as a pale woman in white with red hair, keening at twilight and dawn. She is no omen and mostly ignores people, but turns on those who interrupt her mourning.</p><p><strong>Keening Wail:</strong> Once every three rounds. Everyone within 30 feet who hears it makes a POW check: fumble, the hearer dies; failure, lose 1D8 Sanity; Regular success, 1D6; Hard success, 1D4; Extreme success, 1D3.</p><p><strong>Icy Touch:</strong> Penetrates all armour; only dodging or blocking with a shield avoids it.</p><p><strong>Invulnerability:</strong> Immune to mundane weapons; half damage from iron weapons; full damage from enchanted weapons and spells.</p><p><strong>Reasoning with a Bean Sídhe:</strong> Someone who survives a Keening Wail sane and then makes a Hard Persuade roll can talk with her: she tells her story for an hour (1D4 Sanity to listen). If no one attacks her, she leaves and promises never to return, but after 2D8 years grief takes her again and she comes back.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> Britannia and Beyond, p. 66.</p><p><strong>Found in:</strong> Burial mounds of Britannia, Caledonia and Hibernia.</p><p><strong>Attacks per round:</strong> One icy touch a round.</p><p><strong>Armour:</strong> None, but immune to mundane weapons; half damage from iron weapons; full damage from enchanted weapons and spells.</p><p><strong>Spells:</strong> 25% know 1-3 spells (Keeper's choice).</p><p><strong>Sanity loss:</strong> For seeing a bean sídhe.</p><p><strong>Icy Touch:</strong> Ignores all armour; only a dodge or a shield parry stops it.</p>"
+    }
+  },
+  "items": [
+    {
+      "_id": "KUFsL6gvMFMfkgWz",
+      "_key": "!actors.items!BdP8RsRDQ9dtIcbs.KUFsL6gvMFMfkgWz",
+      "name": "Art/Craft (Singing)",
+      "type": "skill",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "skillName": "Singing",
+        "specialization": "Art/Craft",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "80",
+        "adjustments": {
+          "base": 80,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.art-craft-singing",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "wImk4vkFQHxXc8bR",
+      "_key": "!actors.items!BdP8RsRDQ9dtIcbs.wImk4vkFQHxXc8bR",
+      "name": "Listen",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/sound-on.svg",
+      "system": {
+        "skillName": "Listen",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.listen",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "l1C7QbC9BytHsrll",
+      "_key": "!actors.items!BdP8RsRDQ9dtIcbs.l1C7QbC9BytHsrll",
+      "name": "Persuade",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/conversation.svg",
+      "system": {
+        "skillName": "Persuade",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.persuade",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "MxdjVtt1Va08ho58",
+      "_key": "!actors.items!BdP8RsRDQ9dtIcbs.MxdjVtt1Va08ho58",
+      "name": "Stealth",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/hidden.svg",
+      "system": {
+        "skillName": "Stealth",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "70",
+        "adjustments": {
+          "base": 70,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.stealth",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "3dKs7wIBsBWpeHUy",
+      "_key": "!actors.items!BdP8RsRDQ9dtIcbs.3dKs7wIBsBWpeHUy",
+      "name": "Fighting (Brawl)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Brawl",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "55",
+        "adjustments": {
+          "base": 55,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-brawl",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "Ri7geqP02rf3zoWi",
+      "_key": "!actors.items!BdP8RsRDQ9dtIcbs.Ri7geqP02rf3zoWi",
+      "name": "Icy Touch",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Ignores all armour; only a dodge or a shield parry stops it.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Brawl)",
+            "id": "3dKs7wIBsBWpeHUy"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D6"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": false
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 105000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.bean-sidhe-icy-touch",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "_key": "!adventures!i4fFoJm0BmXiTp0p",
   "name": "Sentius Paternus",
   "type": "npc",
-  "img": "modules/coc7-britannia-beyond/assets/icons/adventures/default-npc.webp",
+  "img": "icons/svg/mystery-man.svg",
   "system": {
     "description": {
       "value": "<p><em>Owner of one of the eight farms in Neidr Aberfa. Retired legionary.</em></p>\n<p><strong>Role:</strong> ally\n | <strong>Occupation:</strong> Legionary, farm owner\n</p><hr/>",

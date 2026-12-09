@@ -14,7 +14,8 @@
         "id": "CoC7",
         "type": "system",
         "compatibility": {
-          "minimum": "0.10.0"
+          "minimum": "9.0",
+          "verified": "9.2"
         }
       }
     ],
@@ -23,7 +24,8 @@
         "id": "coc7-cthulhu-invictus",
         "type": "module",
         "compatibility": {
-          "minimum": "0.1.0"
+          "minimum": "0.5.1",
+          "verified": "0.5.2"
         }
       }
     ]

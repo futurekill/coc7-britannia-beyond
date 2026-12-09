@@ -3,75 +3,381 @@
   "_key": "!actors!VmZAp121u4W8U9DU",
   "name": "Eurasian Auroch",
   "type": "creature",
-  "img": "modules/coc7-britannia-beyond/assets/icons/bestiary/default-creature.webp",
-  "system": {
-    "description": {
-      "value": "<p><em>Massive bovine with long forward-pointing curved horns and reddish coat. 5.5 feet at shoulder, weighs over 3,000 pounds. Very dangerous and aggressive, especially during breeding season.</em></p>\n<hr/>\n<p><strong>Category:</strong> Wildlife of Britannia</p>\n<h3>Characteristics</h3>\n<table><tr>\n<td><strong>STR</strong><br/>190</td>\n<td><strong>CON</strong><br/>125</td>\n<td><strong>SIZ</strong><br/>190</td>\n<td><strong>DEX</strong><br/>45</td>\n<td><strong>INT</strong><br/>—</td>\n<td><strong>POW</strong><br/>45</td>\n</tr></table>\n<p><strong>HP:</strong> 31 | <strong>DB:</strong> +4D6 | <strong>Build:</strong> 5 | <strong>Move:</strong> 12</p>\n<h3>Attacks</h3><table>\n<tr><th>Attack</th><th>Skill</th><th>Damage</th></tr>\n<tr><td>Charge, gore, and trample</td><td>35%</td><td>2D6+DB</td></tr>\n</table>\n<p><strong>Armor:</strong> 5 points of hide and muscle</p>\n<p><strong>Skills:</strong> Scent Threat 65%</p>\n<p><strong>Habitat:</strong> Throughout Britannia, remote areas of grassland and wetlands near forests</p>",
-      "keeper": ""
+  "img": "modules/coc7-britannia-beyond/assets/art/bestiary/eurasian-auroch.webp",
+  "prototypeToken": {
+    "name": "Eurasian Auroch",
+    "displayName": 20,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/coc7-britannia-beyond/assets/tokens/bestiary/eurasian-auroch.webp"
     },
-    "type": "wildlife",
-    "characteristics": {
-      "str": {
-        "value": 190
-      },
-      "con": {
-        "value": 125
-      },
-      "siz": {
-        "value": 190
-      },
-      "dex": {
-        "value": 45
-      },
-      "int": {
-        "value": 0
-      },
-      "pow": {
-        "value": 45
-      }
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attribs.hp"
     },
-    "attribs": {
-      "hp": {
-        "value": 31,
-        "max": 31
-      },
-      "mp": {
-        "value": 9,
-        "max": 9
-      },
-      "mov": {
-        "value": 12
-      }
-    },
-    "special": {
-      "sanpiLoss": "0/0",
-      "armor": 5,
-      "attacksPerRound": 1,
-      "build": 5,
-      "damageBonus": "+4D6"
+    "bar2": {
+      "attribute": "attribs.mp"
     }
   },
-  "items": [],
   "effects": [],
   "folder": null,
   "sort": 8000,
-  "flags": {
-    "coc7-britannia-beyond": {
-      "creatureType": "wildlife",
-      "region": "britannia"
-    }
-  },
   "ownership": {
     "default": 0
+  },
+  "flags": {
+    "coc7-britannia-beyond": {
+      "source": "britannia-bestiary",
+      "bookPage": 61
+    }
   },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
     "coreVersion": "13",
     "systemId": "CoC7",
-    "systemVersion": "0.10.0",
+    "systemVersion": "9.2",
     "createdTime": null,
     "modifiedTime": null,
     "lastModifiedBy": null
-  }
+  },
+  "system": {
+    "characteristics": {
+      "str": {
+        "value": 190,
+        "formula": "(5D6+20)*5"
+      },
+      "con": {
+        "value": 125,
+        "formula": "(4D6+11)*5"
+      },
+      "siz": {
+        "value": 190,
+        "formula": "(5D6+20)*5"
+      },
+      "dex": {
+        "value": 45,
+        "formula": "(2D6+2)*5"
+      },
+      "app": {
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": null,
+        "formula": ""
+      },
+      "pow": {
+        "value": 45,
+        "formula": "(2D6+2)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
+      }
+    },
+    "attribs": {
+      "hp": {
+        "value": 31,
+        "max": 31,
+        "auto": false
+      },
+      "mp": {
+        "value": 7,
+        "max": 7,
+        "auto": false
+      },
+      "mov": {
+        "value": 12,
+        "type": "walk",
+        "auto": false
+      },
+      "db": {
+        "value": "+4D6",
+        "auto": false
+      },
+      "build": {
+        "value": 5,
+        "auto": false
+      },
+      "armor": {
+        "notes": true,
+        "value": "5"
+      }
+    },
+    "special": {
+      "sanLoss": {
+        "checkPassed": "",
+        "checkFailled": ""
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "Wildlife",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>The wild ancestor of domestic cattle: a massive long-legged bovine with forward-curving horns and a reddish coat, the bull up to five and a half feet at the shoulder and well over a tonne. Dangerous and aggressive, above all bulls in the autumn rut. Already rare in Britannia.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> Britannia and Beyond, p. 61. Stats from Malleus Monstrorum Volume I: Monsters of the Mythos, p. 193.</p><p><strong>Found in:</strong> Britannia.</p><p><strong>Habitat:</strong> Remote grassland and wetland near forests.</p><p><strong>Armour:</strong> 5 points of hide and muscle.</p>"
+    }
+  },
+  "items": [
+    {
+      "_id": "wy4XbFAPvJgjpIQm",
+      "_key": "!actors.items!VmZAp121u4W8U9DU.wy4XbFAPvJgjpIQm",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "23",
+        "adjustments": {
+          "base": 23,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "RaKqQPjMDclZYFKJ",
+      "_key": "!actors.items!VmZAp121u4W8U9DU.RaKqQPjMDclZYFKJ",
+      "name": "Scent Threat",
+      "type": "skill",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "skillName": "Scent Threat",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "65",
+        "adjustments": {
+          "base": 65,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.scent-threat",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "SpUwfeVaL3QD8aI5",
+      "_key": "!actors.items!VmZAp121u4W8U9DU.SpUwfeVaL3QD8aI5",
+      "name": "Fighting (Brawl)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Brawl",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "35",
+        "adjustments": {
+          "base": 35,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-brawl",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "cbWs7RlQEgxip8U4",
+      "_key": "!actors.items!VmZAp121u4W8U9DU.cbWs7RlQEgxip8U4",
+      "name": "Charge, Gore and Trample",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Brawl)",
+            "id": "SpUwfeVaL3QD8aI5"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "2D6"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.eurasian-auroch-charge-gore-and-trample",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    }
+  ]
 }

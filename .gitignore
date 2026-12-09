@@ -19,3 +19,5 @@ packs/*/LOG
 packs/*/MANIFEST-*
 packs/*/*.ldb
 packs/*/*.log
+packs/*/LOCK
+packs/*/LOG.old

@@ -3,75 +3,740 @@
   "_key": "!actors!tPvNlFWnvnjPZGBs",
   "name": "Agassian",
   "type": "creature",
-  "img": "modules/coc7-britannia-beyond/assets/icons/bestiary/default-creature.webp",
-  "system": {
-    "description": {
-      "value": "<p><em>A breed created by serpent people mixing dogs with venomous serpents and Tindalosian hound blood. Appears as unremarkable mongrel with thin build, shaggy greyish fur. Has retractable claws like cats and venomous fangs. Possesses supernatural tracking ability.</em></p>\n<hr/>\n<p><strong>Category:</strong> Folklore Monster</p>\n<h3>Characteristics</h3>\n<table><tr>\n<td><strong>STR</strong><br/>60</td>\n<td><strong>CON</strong><br/>75</td>\n<td><strong>SIZ</strong><br/>30</td>\n<td><strong>DEX</strong><br/>75</td>\n<td><strong>INT</strong><br/>35</td>\n<td><strong>POW</strong><br/>65</td>\n</tr></table>\n<p><strong>HP:</strong> 10 | <strong>DB:</strong> 0 | <strong>Build:</strong> 0 | <strong>Move:</strong> 12</p>\n<h3>Attacks</h3><table>\n<tr><th>Attack</th><th>Skill</th><th>Damage</th></tr>\n<tr><td>Claw attack</td><td>50%</td><td>1D4</td></tr>\n<tr><td>Venomous bite</td><td>50%</td><td>1D4+Special</td></tr>\n</table>\n<p><strong>Armor:</strong> None, but takes minimal damage from non-magical weapons; heals 1 HP/hour</p>\n<p><strong>Skills:</strong> Climb 80%, Jump 70%, Listen 75%, Spot Hidden 60%, Track (scent + aura bonus die 1/day) 90%</p>\n<p><strong>Sanity Loss:</strong> 0/1D3</p>\n<h3>Special Abilities</h3><ul>\n<li>Retractable claws like cats, excellent climbers</li>\n<li>Venomous fangs deliver 1D10 damage over 1D3 hours (CON check for half)</li>\n<li>Supernatural tracking ability - can track using spiritual aura once per day</li>\n<li>Minimal damage from non-magical weapons</li>\n<li>Heals at 1 HP per hour</li>\n<li>Difficult to train, requires early bonding</li>\n<li>If bonded, extremely loyal and protective</li>\n</ul>",
-      "keeper": ""
+  "img": "modules/coc7-britannia-beyond/assets/art/bestiary/agassian.webp",
+  "prototypeToken": {
+    "name": "Agassian",
+    "displayName": 20,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/coc7-britannia-beyond/assets/tokens/bestiary/agassian.webp"
     },
-    "type": "monster",
-    "characteristics": {
-      "str": {
-        "value": 60
-      },
-      "con": {
-        "value": 75
-      },
-      "siz": {
-        "value": 30
-      },
-      "dex": {
-        "value": 75
-      },
-      "int": {
-        "value": 35
-      },
-      "pow": {
-        "value": 65
-      }
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attribs.hp"
     },
-    "attribs": {
-      "hp": {
-        "value": 10,
-        "max": 10
-      },
-      "mp": {
-        "value": 13,
-        "max": 13
-      },
-      "mov": {
-        "value": 12
-      }
-    },
-    "special": {
-      "sanpiLoss": "0/1D3",
-      "armor": 1,
-      "attacksPerRound": 2,
-      "build": 0,
-      "damageBonus": "0"
+    "bar2": {
+      "attribute": "attribs.mp"
     }
   },
-  "items": [],
   "effects": [],
   "folder": null,
-  "sort": 14000,
-  "flags": {
-    "coc7-britannia-beyond": {
-      "creatureType": "monster",
-      "region": "britannia"
-    }
-  },
+  "sort": 1000,
   "ownership": {
     "default": 0
+  },
+  "flags": {
+    "coc7-britannia-beyond": {
+      "source": "britannia-bestiary",
+      "bookPage": 64
+    }
   },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
     "coreVersion": "13",
     "systemId": "CoC7",
-    "systemVersion": "0.10.0",
+    "systemVersion": "9.2",
     "createdTime": null,
     "modifiedTime": null,
     "lastModifiedBy": null
-  }
+  },
+  "system": {
+    "characteristics": {
+      "str": {
+        "value": 60,
+        "formula": "(3D6+2)*5"
+      },
+      "con": {
+        "value": 75,
+        "formula": "(2D6+8)*5"
+      },
+      "siz": {
+        "value": 30,
+        "formula": "(2D3+2)*5"
+      },
+      "dex": {
+        "value": 75,
+        "formula": "(2D6+8)*5"
+      },
+      "app": {
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 35,
+        "formula": "(2D6+5)*5"
+      },
+      "pow": {
+        "value": 65,
+        "formula": "(2D6+6)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
+      }
+    },
+    "attribs": {
+      "hp": {
+        "value": 10,
+        "max": 10,
+        "auto": false
+      },
+      "mp": {
+        "value": 13,
+        "max": 13,
+        "auto": false
+      },
+      "mov": {
+        "value": 12,
+        "type": "walk",
+        "auto": false
+      },
+      "db": {
+        "value": "0",
+        "auto": false
+      },
+      "build": {
+        "value": 0,
+        "auto": false
+      },
+      "armor": {
+        "notes": true,
+        "value": null
+      }
+    },
+    "special": {
+      "sanLoss": {
+        "checkPassed": "0",
+        "checkFailled": "1D3"
+      },
+      "attacksPerRound": "2",
+      "movement": []
+    },
+    "infos": {
+      "type": "A Remarkable and Dangerous Breed",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>A rare hunting dog bred by the tattooed tribes beyond the Wall, praised by Oppian as the best tracker there is. It looks like a thin, shaggy grey mongrel with dull grey eyes, a wide head full of teeth, grey claws and a broad black snout. The serpent people made the breed from hunting dogs, venomous snakes and a touch of Tindalosian hound. Few clans still breed pure Agassians; they are hard to train, bond only with a handful of people from weaning, seldom bark but hiss when angry, and are fiercely loyal once bonded.</p><p><strong>Retractable Claws:</strong> Claws like a big cat's make it an excellent climber and dangerous in close combat.</p><p><strong>Venom:</strong> Its hollow lower fangs deliver a fast toxin: 1D10 damage over 1D3 hours (pain, swelling, nausea, blurred vision). A Regular CON success halves it.</p><p><strong>Aura Tracking:</strong> Once it has a scent it seldom gives up. Once a day it adds a bonus die to Track by following the quarry's spiritual aura.</p><p><strong>Preternatural Blood:</strong> Takes minimum possible damage from non-magical weapons and heals 1 HP an hour.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> Britannia and Beyond, p. 64.</p><p><strong>Found in:</strong> Caledonia and Hibernia (north of Hadrian's Wall).</p><p><strong>Attacks per round:</strong> Bite and claw.</p><p><strong>Armour:</strong> None, but takes minimum possible damage from non-magical weapons and heals 1 HP an hour.</p><p><strong>Sanity loss:</strong> For encountering an Agassian dog.</p><p><strong>Skills:</strong> Track by scent; once a day it adds a bonus die by tracking the quarry's spiritual aura.</p><p><strong>Claws:</strong> Pins the victim with its claws.</p><p><strong>Venomous Bite:</strong> Plus venom: a further 1D10 damage over the next 1D3 hours; a Regular CON check halves it.</p><p><strong>Printed values:</strong> INT average is printed 35, but the roll (2D6+5) x 5 averages 60. Both are kept as printed.</p>"
+    }
+  },
+  "items": [
+    {
+      "_id": "o4Cd3X1xB2L3Gkw2",
+      "_key": "!actors.items!tPvNlFWnvnjPZGBs.o4Cd3X1xB2L3Gkw2",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "3gkUJp5CR7MhZEbi",
+      "_key": "!actors.items!tPvNlFWnvnjPZGBs.3gkUJp5CR7MhZEbi",
+      "name": "Climb",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/mountain-road.svg",
+      "system": {
+        "skillName": "Climb",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "80",
+        "adjustments": {
+          "base": 80,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.climb",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "WgMVcQzFRy5qOZpu",
+      "_key": "!actors.items!tPvNlFWnvnjPZGBs.WgMVcQzFRy5qOZpu",
+      "name": "Jump",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/jump-across.svg",
+      "system": {
+        "skillName": "Jump",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "70",
+        "adjustments": {
+          "base": 70,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.jump",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "ntAuLy8p0hnwVH5Z",
+      "_key": "!actors.items!tPvNlFWnvnjPZGBs.ntAuLy8p0hnwVH5Z",
+      "name": "Listen",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/sound-on.svg",
+      "system": {
+        "skillName": "Listen",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "75",
+        "adjustments": {
+          "base": 75,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.listen",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "gNBgPQ6RT25pTnsH",
+      "_key": "!actors.items!tPvNlFWnvnjPZGBs.gNBgPQ6RT25pTnsH",
+      "name": "Spot Hidden",
+      "type": "skill",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "skillName": "Spot Hidden",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "60",
+        "adjustments": {
+          "base": 60,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.spot-hidden",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "3tws8HezvER3o9Oz",
+      "_key": "!actors.items!tPvNlFWnvnjPZGBs.3tws8HezvER3o9Oz",
+      "name": "Track",
+      "type": "skill",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "skillName": "Track",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "90",
+        "adjustments": {
+          "base": 90,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 105000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.track",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "Mq6ez1v2TptEznFU",
+      "_key": "!actors.items!tPvNlFWnvnjPZGBs.Mq6ez1v2TptEznFU",
+      "name": "Fighting (Claws)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Claws",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 106000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-claws",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "aFYS8eqmYzc704V3",
+      "_key": "!actors.items!tPvNlFWnvnjPZGBs.aFYS8eqmYzc704V3",
+      "name": "Claws",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Pins the victim with its claws.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Claws)",
+            "id": "Mq6ez1v2TptEznFU"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D4"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": false
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 107000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.agassian-claws",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "Eso9dcX0YMt7GP8T",
+      "_key": "!actors.items!tPvNlFWnvnjPZGBs.Eso9dcX0YMt7GP8T",
+      "name": "Fighting (Bite)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Bite",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 108000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "o3MzKV5Le59VgI5W",
+      "_key": "!actors.items!tPvNlFWnvnjPZGBs.o3MzKV5Le59VgI5W",
+      "name": "Venomous Bite",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Plus venom: a further 1D10 damage over the next 1D3 hours; a Regular CON check halves it.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Bite)",
+            "id": "Eso9dcX0YMt7GP8T"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D4"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": false
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 109000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.agassian-venomous-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    }
+  ]
 }

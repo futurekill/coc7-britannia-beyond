@@ -3,75 +3,740 @@
   "_key": "!actors!u8OL1vjB4kEswf4p",
   "name": "Hag (Cailech)",
   "type": "creature",
-  "img": "modules/coc7-britannia-beyond/assets/icons/bestiary/default-creature.webp",
-  "system": {
-    "description": {
-      "value": "<p><em>Women who suffered wrongful deaths and accepted dark power's gift. Rise one year and a day after death as frail-looking hags with great power. Appear bent and veiled, but when angered reveal true forms with long arms, sharp claws, jagged teeth, glowing eyes.</em></p>\n<hr/>\n<p><strong>Category:</strong> Folklore Monster</p>\n<h3>Characteristics</h3>\n<table><tr>\n<td><strong>STR</strong><br/>110</td>\n<td><strong>CON</strong><br/>105</td>\n<td><strong>SIZ</strong><br/>90</td>\n<td><strong>DEX</strong><br/>80</td>\n<td><strong>INT</strong><br/>65</td>\n<td><strong>POW</strong><br/>125</td>\n</tr></table>\n<p><strong>HP:</strong> 19 | <strong>DB:</strong> +1D6 | <strong>Build:</strong> 2 | <strong>Move:</strong> 12</p>\n<h3>Attacks</h3><table>\n<tr><th>Attack</th><th>Skill</th><th>Damage</th></tr>\n<tr><td>Claws</td><td>45%</td><td>1D6+DB</td></tr>\n<tr><td>Bite</td><td>45%</td><td>1D4+DB</td></tr>\n</table>\n<p><strong>Armor:</strong> 3 points thick leathery skin; takes half damage from mundane weapons</p>\n<p><strong>Skills:</strong> Climb 75%, Jump 55%, Listen 65%, Spot Hidden 50%, Stealth 65%</p>\n<p><strong>Sanity Loss:</strong> 1/1D8</p>\n<h3>Special Abilities</h3><ul>\n<li>Hunger for human flesh</li>\n<li>Take only half damage from mundane weapons</li>\n<li>Heal quickly - return to lair to fully heal when sun sets</li>\n<li>Know 2-5 spells, often folkloric and tied to death method</li>\n<li>Physical traits relate to how they died (seaweed if drowned, moss if starved, etc.)</li>\n<li>Filthy - wounds from hags suffer penalty die for infection checks</li>\n</ul>",
-      "keeper": ""
+  "img": "modules/coc7-britannia-beyond/assets/art/bestiary/hag-cailech.webp",
+  "prototypeToken": {
+    "name": "Hag (Cailech)",
+    "displayName": 20,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/coc7-britannia-beyond/assets/tokens/bestiary/hag-cailech.webp"
     },
-    "type": "monster",
-    "characteristics": {
-      "str": {
-        "value": 110
-      },
-      "con": {
-        "value": 105
-      },
-      "siz": {
-        "value": 90
-      },
-      "dex": {
-        "value": 80
-      },
-      "int": {
-        "value": 65
-      },
-      "pow": {
-        "value": 125
-      }
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attribs.hp"
     },
-    "attribs": {
-      "hp": {
-        "value": 19,
-        "max": 19
-      },
-      "mp": {
-        "value": 25,
-        "max": 25
-      },
-      "mov": {
-        "value": 12
-      }
-    },
-    "special": {
-      "sanpiLoss": "1/1D8",
-      "armor": 3,
-      "attacksPerRound": 2,
-      "build": 2,
-      "damageBonus": "+1D6"
+    "bar2": {
+      "attribute": "attribs.mp"
     }
   },
-  "items": [],
   "effects": [],
   "folder": null,
-  "sort": 17000,
-  "flags": {
-    "coc7-britannia-beyond": {
-      "creatureType": "monster",
-      "region": "britannia"
-    }
-  },
+  "sort": 14000,
   "ownership": {
     "default": 0
+  },
+  "flags": {
+    "coc7-britannia-beyond": {
+      "source": "britannia-bestiary",
+      "bookPage": 70
+    }
   },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
     "coreVersion": "13",
     "systemId": "CoC7",
-    "systemVersion": "0.10.0",
+    "systemVersion": "9.2",
     "createdTime": null,
     "modifiedTime": null,
     "lastModifiedBy": null
-  }
+  },
+  "system": {
+    "characteristics": {
+      "str": {
+        "value": 110,
+        "formula": "(4D6+8)*5"
+      },
+      "con": {
+        "value": 105,
+        "formula": "(4D6+7)*5"
+      },
+      "siz": {
+        "value": 90,
+        "formula": "(4D6+4)*5"
+      },
+      "dex": {
+        "value": 80,
+        "formula": "(4D6+2)*5"
+      },
+      "app": {
+        "value": 35,
+        "formula": "2D6*5"
+      },
+      "int": {
+        "value": 65,
+        "formula": "(2D6+6)*5"
+      },
+      "pow": {
+        "value": 125,
+        "formula": "(6D6+4)*5"
+      },
+      "edu": {
+        "value": 75,
+        "formula": "(3D6+5)*5"
+      }
+    },
+    "attribs": {
+      "hp": {
+        "value": 19,
+        "max": 19,
+        "auto": false
+      },
+      "mp": {
+        "value": 25,
+        "max": 25,
+        "auto": false
+      },
+      "mov": {
+        "value": 12,
+        "type": "walk",
+        "auto": false
+      },
+      "db": {
+        "value": "+1D6",
+        "auto": false
+      },
+      "build": {
+        "value": 2,
+        "auto": false
+      },
+      "armor": {
+        "notes": true,
+        "value": "3"
+      }
+    },
+    "special": {
+      "sanLoss": {
+        "checkPassed": "1",
+        "checkFailled": "1D8"
+      },
+      "attacksPerRound": "3",
+      "movement": []
+    },
+    "infos": {
+      "type": "Deadly Witch of the Wilds",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Called Cailech, Caile, Cailagh or Buach, and appeased at harvest festivals as the spirit of want and hunger. A hag was once a woman of the land (farmer, herder, herbalist, midwife) who died wrongly: murdered, or cast out to die of exposure, drowning or accident. A dark power offered her vengeance, and she rose from her grave a year and a day later, no longer human. She looks like a frail, veiled old woman until angered or near prey, when she grows huge, with long arms, claws, jagged teeth, glowing eyes and the marks of her death (seaweed, bog mud, moss). She hungers for human flesh.</p><p><strong>Filthy Wounds:</strong> With the optional infection rules (Invictus guide p. 49), CON checks against wounds she inflicts take a penalty die.</p><p><strong>Tough Hide:</strong> Half damage from mundane weapons.</p><p><strong>Lair Healing:</strong> If she returns to her lair (often near where she died), she regains all lost HP at the next sunset, so she retreats there when badly hurt.</p><p><strong>Dark Gifts:</strong> Each hag knows 2-5 spells chosen by the Keeper, usually tied to how she died.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> Britannia and Beyond, p. 70.</p><p><strong>Found in:</strong> Britannia.</p><p><strong>Attacks per round:</strong> Two claws and a bite.</p><p><strong>Armour:</strong> 3 points of thick leathery skin; half damage from non-enchanted weapons.</p><p><strong>Spells:</strong> 2-5 spells (Keeper's choice), often folkloric and tied to how she died (Breath of the Deep, Raise Night Fog, Freak Weather).</p><p><strong>Sanity loss:</strong> For encountering a hag.</p>"
+    }
+  },
+  "items": [
+    {
+      "_id": "HJgEnKrd50Oy0OxY",
+      "_key": "!actors.items!u8OL1vjB4kEswf4p.HJgEnKrd50Oy0OxY",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "TYTpxcFNuDqrT54q",
+      "_key": "!actors.items!u8OL1vjB4kEswf4p.TYTpxcFNuDqrT54q",
+      "name": "Climb",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/mountain-road.svg",
+      "system": {
+        "skillName": "Climb",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "75",
+        "adjustments": {
+          "base": 75,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.climb",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "PtwdLxvGwEID8JNI",
+      "_key": "!actors.items!u8OL1vjB4kEswf4p.PtwdLxvGwEID8JNI",
+      "name": "Jump",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/jump-across.svg",
+      "system": {
+        "skillName": "Jump",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "55",
+        "adjustments": {
+          "base": 55,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.jump",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "3Bw5vztrogqpmrwW",
+      "_key": "!actors.items!u8OL1vjB4kEswf4p.3Bw5vztrogqpmrwW",
+      "name": "Listen",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/sound-on.svg",
+      "system": {
+        "skillName": "Listen",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "65",
+        "adjustments": {
+          "base": 65,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.listen",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "uc02gQpI2t6V3xk0",
+      "_key": "!actors.items!u8OL1vjB4kEswf4p.uc02gQpI2t6V3xk0",
+      "name": "Spot Hidden",
+      "type": "skill",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "skillName": "Spot Hidden",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.spot-hidden",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "bPZamfRBonbIXcVO",
+      "_key": "!actors.items!u8OL1vjB4kEswf4p.bPZamfRBonbIXcVO",
+      "name": "Stealth",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/hidden.svg",
+      "system": {
+        "skillName": "Stealth",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "65",
+        "adjustments": {
+          "base": 65,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 105000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.stealth",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "iManEnLMOjtTBAjj",
+      "_key": "!actors.items!u8OL1vjB4kEswf4p.iManEnLMOjtTBAjj",
+      "name": "Fighting (Claws)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Claws",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "45",
+        "adjustments": {
+          "base": 45,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 106000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-claws",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "BYaeBqcHtQgbNwpz",
+      "_key": "!actors.items!u8OL1vjB4kEswf4p.BYaeBqcHtQgbNwpz",
+      "name": "Claws",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Claws)",
+            "id": "iManEnLMOjtTBAjj"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D6"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 107000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.hag-cailech-claws",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "xePTDQED1CBx8DdF",
+      "_key": "!actors.items!u8OL1vjB4kEswf4p.xePTDQED1CBx8DdF",
+      "name": "Fighting (Bite)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Bite",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "45",
+        "adjustments": {
+          "base": 45,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 108000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "cg8Ny3pbfL8mUGLx",
+      "_key": "!actors.items!u8OL1vjB4kEswf4p.cg8Ny3pbfL8mUGLx",
+      "name": "Bite",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Bite)",
+            "id": "xePTDQED1CBx8DdF"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D4"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 109000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.hag-cailech-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    }
+  ]
 }

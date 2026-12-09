@@ -3,7 +3,7 @@
   "_key": "!adventures!3tdm2h4AHU1hKl7V",
   "name": "Myrna",
   "type": "npc",
-  "img": "modules/coc7-britannia-beyond/assets/icons/adventures/default-npc.webp",
+  "img": "icons/svg/mystery-man.svg",
   "system": {
     "description": {
       "value": "<p><em>A beautiful, red-haired young Caledonian woman who is the plaything of the sidhe lord Amroth. Part of the Harvest Festival plot.</em></p>\n<p><strong>Role:</strong> ally\n | <strong>Occupation:</strong> Beautiful, red-haired Caledonian woman, plaything of Lord Amroth\n</p><hr/>",

@@ -3,7 +3,7 @@
   "_key": "!adventures!2SbGnpyy2xkjCr0N",
   "name": "Tulius Vitalis",
   "type": "npc",
-  "img": "modules/coc7-britannia-beyond/assets/icons/adventures/default-npc.webp",
+  "img": "icons/svg/mystery-man.svg",
   "system": {
     "description": {
       "value": "<p><em>Capable and intelligent, serves as Prefect Salvian's scribe and aide.</em></p>\n<p><strong>Role:</strong> ally\n | <strong>Occupation:</strong> Scribe and personal slave of the Prefect\n</p><hr/>",

@@ -3,75 +3,551 @@
   "_key": "!actors!hErX7UuDToXc7IVL",
   "name": "Selkie",
   "type": "creature",
-  "img": "modules/coc7-britannia-beyond/assets/icons/bestiary/default-creature.webp",
-  "system": {
-    "description": {
-      "value": "<p><em>Humans granted ability to assume seal form for single day by sídhe. Accepted pact to serve sídhe as agents and shore defenders. Can pass gift to children. Bound by geas preventing harm to sea birds or seals.</em></p>\n<hr/>\n<p><strong>Category:</strong> Folklore Monster</p>\n<p><strong>HP:</strong> — | <strong>DB:</strong> — | <strong>Build:</strong> — | <strong>Move:</strong> —</p>\n<p><strong>Armor:</strong> None</p>\n<h3>Special Abilities</h3><ul>\n<li>Shapeshift between human and seal form</li>\n<li>Cannot be far from sea - sicken and weaken more than day's travel away</li>\n<li>–1D10 CON per day away from sea beyond first day</li>\n<li>Learn few spells compelling animal obedience (Call Fish, Control Weather)</li>\n<li>Natural talent for swimming</li>\n<li>Geas - must not harm sea birds or seals: breaking causes 2 penalty dice to all rolls and 1 POW loss per 10 minutes until 0 (death)</li>\n<li>Can sense Mythos creatures 50% of time within 100 yards</li>\n<li>Compulsion to attack Mythos creatures - resisted by POW check</li>\n<li>Sídhe-touched - spells affecting/blocking sídhe magic work on selkies</li>\n<li>Typically fishermen by trade</li>\n<li>Solitary by nature but bound to community</li>\n<li>Feel out of place among humans, seek solitary lives if no family geas</li>\n<li>+1 bonus die to Sanity checks vs. creatures they're compelled to attack</li>\n</ul>",
-      "keeper": ""
+  "img": "modules/coc7-britannia-beyond/assets/art/bestiary/selkie.webp",
+  "prototypeToken": {
+    "name": "Selkie",
+    "displayName": 20,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/coc7-britannia-beyond/assets/tokens/bestiary/selkie.webp"
     },
-    "type": "monster",
-    "characteristics": {
-      "str": {
-        "value": 0
-      },
-      "con": {
-        "value": 0
-      },
-      "siz": {
-        "value": 0
-      },
-      "dex": {
-        "value": 0
-      },
-      "int": {
-        "value": 0
-      },
-      "pow": {
-        "value": 0
-      }
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attribs.hp"
     },
-    "attribs": {
-      "hp": {
-        "value": 0,
-        "max": 0
-      },
-      "mp": {
-        "value": 0,
-        "max": 0
-      },
-      "mov": {
-        "value": 0
-      }
-    },
-    "special": {
-      "sanpiLoss": "0/0",
-      "armor": 0,
-      "attacksPerRound": 1,
-      "build": 0,
-      "damageBonus": "0"
+    "bar2": {
+      "attribute": "attribs.mp"
     }
   },
-  "items": [],
   "effects": [],
   "folder": null,
-  "sort": 21000,
-  "flags": {
-    "coc7-britannia-beyond": {
-      "creatureType": "monster",
-      "region": "britannia"
-    }
-  },
+  "sort": 28000,
   "ownership": {
     "default": 0
+  },
+  "flags": {
+    "coc7-britannia-beyond": {
+      "source": "britannia-bestiary",
+      "bookPage": 75
+    }
   },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
     "coreVersion": "13",
     "systemId": "CoC7",
-    "systemVersion": "0.10.0",
+    "systemVersion": "9.2",
     "createdTime": null,
     "modifiedTime": null,
     "lastModifiedBy": null
-  }
+  },
+  "system": {
+    "characteristics": {
+      "str": {
+        "value": 75,
+        "formula": "(4D6+1)*5"
+      },
+      "con": {
+        "value": 75,
+        "formula": "(4D6+1)*5"
+      },
+      "siz": {
+        "value": 65,
+        "formula": "(2D6+6)*5"
+      },
+      "dex": {
+        "value": 75,
+        "formula": "(4D6+1)*5"
+      },
+      "app": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "int": {
+        "value": 65,
+        "formula": "(2D6+6)*5"
+      },
+      "pow": {
+        "value": 75,
+        "formula": "(4D6+1)*5"
+      },
+      "edu": {
+        "value": 60,
+        "formula": "(2D6+5)*5"
+      }
+    },
+    "attribs": {
+      "hp": {
+        "value": 14,
+        "max": 14,
+        "auto": false
+      },
+      "mp": {
+        "value": 15,
+        "max": 15,
+        "auto": false
+      },
+      "mov": {
+        "value": 9,
+        "type": "walk",
+        "auto": false
+      },
+      "db": {
+        "value": "+1D4",
+        "auto": false
+      },
+      "build": {
+        "value": 1,
+        "auto": false
+      },
+      "armor": {
+        "notes": true,
+        "value": null
+      }
+    },
+    "special": {
+      "sanLoss": {
+        "checkPassed": "0",
+        "checkFailled": "0"
+      },
+      "attacksPerRound": "1",
+      "movement": [
+        {
+          "value": 6,
+          "type": "swim"
+        }
+      ]
+    },
+    "infos": {
+      "type": "Shape-Shifting Seal Folk",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Human on land, seal at sea. The sídhe noticed human sailors who dreamed of the sea, let a few live a day as seals, and offered a pact: serve the sídhe as agents and messengers, guard Britannia's shores against the Old Ones and their allies, and pass the gift to their children. Selkies may never harm a seabird or seal (breaking this geas: 2 penalty dice to all rolls and 1 POW lost every 10 minutes until they die or atone). They sicken and lose 1D10 CON a day when more than a day from the sea. Most are solitary fishermen. They feel driven to attack Mythos creatures, above all sea creatures, and sense their nature 50% of the time within 100 yards; a POW check resists the urge, and they get a bonus die to Sanity checks against such creatures. Heirs may reject the pact by shedding their seal skin, losing their powers and the geas; harm to the shed skin wounds them alike, and spells needing the victim's presence work through it.</p><p><strong>Higher POW:</strong> Otherwise a normal human, with a higher than average POW.</p><p><strong>Shapechange:</strong> For 6 MP, changes between human and giant seal. Below 6 MP, it is stuck in its current form.</p><p><strong>Sídhe Touched:</strong> Spells that affect or block sídhe magic also affect a selkie.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> Britannia and Beyond, p. 75.</p><p><strong>Found in:</strong> Coasts of Britannia.</p><p><strong>Characteristics:</strong> Human form shown. Seal form: STR 100 (4D6+6)x5, CON 100 (4D6+6)x5, SIZ 80 (4D6+2)x5, DEX 75, INT 65, EDU 60, POW 75, no APP; HP 18, DB +1D6, Build 2, Move 6 / 14 swimming.</p><p><strong>Movement:</strong> Seal form: 6, swimming 14.</p><p><strong>Armour:</strong> None in human form; 3 points of thick hide in seal form.</p><p><strong>Spells:</strong> Those in control of their power often learn spells to command local animals (such as Call Fish) and others such as Control Weather.</p><p><strong>Sanity loss:</strong> None to see either form; 1/1D6 to see the change between them.</p><p><strong>Skills:</strong> Swim 95% in seal form.</p><p><strong>Fighting:</strong> Both forms; or by weapon type in human form.</p>"
+    }
+  },
+  "items": [
+    {
+      "_id": "7Wji5m35dPIelOyB",
+      "_key": "!actors.items!hErX7UuDToXc7IVL.7Wji5m35dPIelOyB",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "37",
+        "adjustments": {
+          "base": 37,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "JKUsQ7fyztCpG5pg",
+      "_key": "!actors.items!hErX7UuDToXc7IVL.JKUsQ7fyztCpG5pg",
+      "name": "Art/Craft (Fishing)",
+      "type": "skill",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "skillName": "Fishing",
+        "specialization": "Art/Craft",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "85",
+        "adjustments": {
+          "base": 85,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.art-craft-fishing",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "xCugDKtXHF0MPzzQ",
+      "_key": "!actors.items!hErX7UuDToXc7IVL.xCugDKtXHF0MPzzQ",
+      "name": "Natural World",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/forest.svg",
+      "system": {
+        "skillName": "Natural World",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "85",
+        "adjustments": {
+          "base": 85,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.natural-world",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "RrhOF5PcReFvdCSj",
+      "_key": "!actors.items!hErX7UuDToXc7IVL.RrhOF5PcReFvdCSj",
+      "name": "Pilot (Boat)",
+      "type": "skill",
+      "img": "modules/coc7-cthulhu-invictus/assets/icons/skills/pilot-boat.webp",
+      "system": {
+        "skillName": "Boat",
+        "specialization": "Pilot",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "85",
+        "adjustments": {
+          "base": 85,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.pilot-boat",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "aIK1W5LkE4Aeh3w7",
+      "_key": "!actors.items!hErX7UuDToXc7IVL.aIK1W5LkE4Aeh3w7",
+      "name": "Swim",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/swimfins.svg",
+      "system": {
+        "skillName": "Swim",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "75",
+        "adjustments": {
+          "base": 75,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.swim",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "Re0vpZDDkQncQ4rm",
+      "_key": "!actors.items!hErX7UuDToXc7IVL.Re0vpZDDkQncQ4rm",
+      "name": "Fighting (Brawl)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Brawl",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 105000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-brawl",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "D86fWyjXJiZqXjOt",
+      "_key": "!actors.items!hErX7UuDToXc7IVL.D86fWyjXJiZqXjOt",
+      "name": "Fighting",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Both forms; or by weapon type in human form.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Brawl)",
+            "id": "Re0vpZDDkQncQ4rm"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D4"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 106000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.selkie-fighting",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    }
+  ]
 }

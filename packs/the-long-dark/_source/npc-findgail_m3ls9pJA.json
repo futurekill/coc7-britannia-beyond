@@ -3,7 +3,7 @@
   "_key": "!adventures!m3ls9pJAaNF68eKv",
   "name": "Findgail",
   "type": "npc",
-  "img": "modules/coc7-britannia-beyond/assets/icons/adventures/default-npc.webp",
+  "img": "icons/svg/mystery-man.svg",
   "system": {
     "description": {
       "value": "<p><em>Owner of one of the eight farms in Neidr Aberfa. Retired auxiliary archer.</em></p>\n<p><strong>Role:</strong> ally\n | <strong>Occupation:</strong> Auxiliary Archer, farm owner\n</p><hr/>",

@@ -3,7 +3,7 @@
   "_key": "!adventures!sNOabHfg57S5Q5ax",
   "name": "Lord Amroth",
   "type": "npc",
-  "img": "modules/coc7-britannia-beyond/assets/icons/adventures/default-npc.webp",
+  "img": "icons/svg/mystery-man.svg",
   "system": {
     "description": {
       "value": "<p><em>A sidhe nobleman and former lover of Queen Maranwe. Part of the Otherworldly realm's politics.</em></p>\n<p><strong>Role:</strong> supernatural_ally\n | <strong>Occupation:</strong> Sidhe nobleman, former lover of Queen Maranwe\n</p><hr/>",

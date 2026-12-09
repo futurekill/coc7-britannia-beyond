@@ -3,7 +3,7 @@
   "_key": "!adventures!MVeahBQ8wA2V4qSY",
   "name": "Masks of cloth and leather",
   "type": "item",
-  "img": "modules/coc7-britannia-beyond/assets/icons/adventures/default-item.webp",
+  "img": "icons/svg/item-bag.svg",
   "system": {
     "description": {
       "value": "<p><em>Decorated with carved glowing faces. Used by the Ghostly Raiders to create an imposing appearance. Provides no special protection or tactical advantage.</em></p>",

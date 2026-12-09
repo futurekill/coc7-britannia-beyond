@@ -3,75 +3,436 @@
   "_key": "!actors!DVUbaf5hyD2iqVfk",
   "name": "Guard Dog (Britannia)",
   "type": "creature",
-  "img": "modules/coc7-britannia-beyond/assets/icons/bestiary/default-creature.webp",
-  "system": {
-    "description": {
-      "value": "<p><em>Bred for property and livestock protection. Larger and more aggressive than hunting dogs.</em></p>\n<hr/>\n<p><strong>Category:</strong> Wildlife of Britannia</p>\n<h3>Characteristics</h3>\n<table><tr>\n<td><strong>STR</strong><br/>50</td>\n<td><strong>CON</strong><br/>50</td>\n<td><strong>SIZ</strong><br/>60</td>\n<td><strong>DEX</strong><br/>60</td>\n<td><strong>INT</strong><br/>—</td>\n<td><strong>POW</strong><br/>60</td>\n</tr></table>\n<p><strong>HP:</strong> 11 | <strong>DB:</strong> 0 | <strong>Build:</strong> 0 | <strong>Move:</strong> 10</p>\n<h3>Attacks</h3><table>\n<tr><th>Attack</th><th>Skill</th><th>Damage</th></tr>\n<tr><td>Bite and nails</td><td>60%</td><td>1D4+DB</td></tr>\n</table>\n<p><strong>Armor:</strong> None</p>\n<p><strong>Skills:</strong> Listen 75%, Track (by scent) 60%</p>\n<p><strong>Habitat:</strong> Throughout Britannia and across the Roman Empire</p>",
-      "keeper": ""
+  "img": "modules/coc7-britannia-beyond/assets/art/bestiary/guard-dog-britannia.webp",
+  "prototypeToken": {
+    "name": "Guard Dog (Britannia)",
+    "displayName": 20,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/coc7-britannia-beyond/assets/tokens/bestiary/guard-dog-britannia.webp"
     },
-    "type": "wildlife",
-    "characteristics": {
-      "str": {
-        "value": 50
-      },
-      "con": {
-        "value": 50
-      },
-      "siz": {
-        "value": 60
-      },
-      "dex": {
-        "value": 60
-      },
-      "int": {
-        "value": 0
-      },
-      "pow": {
-        "value": 60
-      }
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attribs.hp"
     },
-    "attribs": {
-      "hp": {
-        "value": 11,
-        "max": 11
-      },
-      "mp": {
-        "value": 12,
-        "max": 12
-      },
-      "mov": {
-        "value": 10
-      }
-    },
-    "special": {
-      "sanpiLoss": "0/0",
-      "armor": 0,
-      "attacksPerRound": 1,
-      "build": 0,
-      "damageBonus": "0"
+    "bar2": {
+      "attribute": "attribs.mp"
     }
   },
-  "items": [],
   "effects": [],
   "folder": null,
-  "sort": 5000,
-  "flags": {
-    "coc7-britannia-beyond": {
-      "creatureType": "wildlife",
-      "region": "britannia"
-    }
-  },
+  "sort": 13000,
   "ownership": {
     "default": 0
+  },
+  "flags": {
+    "coc7-britannia-beyond": {
+      "source": "britannia-bestiary",
+      "bookPage": 60
+    }
   },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
     "coreVersion": "13",
     "systemId": "CoC7",
-    "systemVersion": "0.10.0",
+    "systemVersion": "9.2",
     "createdTime": null,
     "modifiedTime": null,
     "lastModifiedBy": null
-  }
+  },
+  "system": {
+    "characteristics": {
+      "str": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "con": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "siz": {
+        "value": 60,
+        "formula": "(3D6+2)*5"
+      },
+      "dex": {
+        "value": 60,
+        "formula": "(3D6+2)*5"
+      },
+      "app": {
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": null,
+        "formula": ""
+      },
+      "pow": {
+        "value": 60,
+        "formula": "(3D6+2)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
+      }
+    },
+    "attribs": {
+      "hp": {
+        "value": 11,
+        "max": 11,
+        "auto": false
+      },
+      "mp": {
+        "value": 12,
+        "max": 12,
+        "auto": false
+      },
+      "mov": {
+        "value": 10,
+        "type": "walk",
+        "auto": false
+      },
+      "db": {
+        "value": "0",
+        "auto": false
+      },
+      "build": {
+        "value": 0,
+        "auto": false
+      },
+      "armor": {
+        "notes": false,
+        "value": null
+      }
+    },
+    "special": {
+      "sanLoss": {
+        "checkPassed": "",
+        "checkFailled": ""
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "Wildlife (domestic)",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Britannia's dogs are among the province's most valuable exports and are prized across the Empire as the finest in the world: intelligent, hardy and loyal, bred and trained for hunting, guarding and war.</p><p><strong>Maul:</strong> With a successful bite the jaws lock on: 1D2 + DB damage each round after. The victim escapes only by injuring the animal (2+ damage); a trained dog may let go on its master's command.</p><p><strong>Pack Hunter:</strong> Animals in a pack harry prey together. An investigator attacked by two or more must make a DEX check with a penalty die or be knocked down; a mounted investigator whose horse is attacked by two or more makes a Ride or Drive check with a penalty die to keep the horse on its feet.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> Britannia and Beyond, p. 60. Some material from Malleus Monstrorum Volume I: Monsters of the Mythos, p. 189.</p><p><strong>Found in:</strong> Britannia and across the Empire.</p><p><strong>Habitat:</strong> Throughout Britannia and across the Empire (widely exported).</p><p><strong>Bite:</strong> Mostly bites; may rake with its nails. A successful bite allows a maul.</p>"
+    }
+  },
+  "items": [
+    {
+      "_id": "eLhzxzJkVBN42o84",
+      "_key": "!actors.items!DVUbaf5hyD2iqVfk.eLhzxzJkVBN42o84",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "42",
+        "adjustments": {
+          "base": 42,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "9DuTHWDr4kT4Ot6J",
+      "_key": "!actors.items!DVUbaf5hyD2iqVfk.9DuTHWDr4kT4Ot6J",
+      "name": "Listen",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/sound-on.svg",
+      "system": {
+        "skillName": "Listen",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "75",
+        "adjustments": {
+          "base": 75,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.listen",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "WFYmRl94onmtyqQ7",
+      "_key": "!actors.items!DVUbaf5hyD2iqVfk.WFYmRl94onmtyqQ7",
+      "name": "Track (by scent)",
+      "type": "skill",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "skillName": "by scent",
+        "specialization": "Track",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "60",
+        "adjustments": {
+          "base": 60,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.track-by-scent",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "c1iOoqEVYBA0r4Ju",
+      "_key": "!actors.items!DVUbaf5hyD2iqVfk.c1iOoqEVYBA0r4Ju",
+      "name": "Fighting (Brawl)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Brawl",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "60",
+        "adjustments": {
+          "base": 60,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-brawl",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "nOMzVkJE33QbAF8Q",
+      "_key": "!actors.items!DVUbaf5hyD2iqVfk.nOMzVkJE33QbAF8Q",
+      "name": "Bite",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Mostly bites; may rake with its nails. A successful bite allows a maul.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Brawl)",
+            "id": "c1iOoqEVYBA0r4Ju"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D4"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "9.2",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.guard-dog-britannia-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      }
+    }
+  ]
 }
