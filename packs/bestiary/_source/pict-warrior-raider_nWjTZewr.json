@@ -1296,14 +1296,14 @@
       }
     },
     {
-      "_id": "ykwGc8Yoa9Jsfh8F",
-      "_key": "!actors.items!nWjTZewrjV8yjliN.ykwGc8Yoa9Jsfh8F",
-      "name": "Ranged (Bow)",
+      "_id": "LDhD8auzL1ERPCtw",
+      "_key": "!actors.items!nWjTZewrjV8yjliN.LDhD8auzL1ERPCtw",
+      "name": "Ranged Weapons (Bow)",
       "type": "skill",
       "img": "systems/CoC7/assets/game-icons/lorc/pocket-bow.svg",
       "system": {
         "skillName": "Bow",
-        "specialization": "Ranged",
+        "specialization": "Ranged Weapons",
         "description": {
           "value": "",
           "keeper": ""
@@ -1341,7 +1341,7 @@
       "flags": {
         "CoC7": {
           "cocidFlag": {
-            "id": "i.skill.ranged-bow",
+            "id": "i.skill.ranged-weapons-bow",
             "lang": "en",
             "priority": 1,
             "eras": {
@@ -1364,8 +1364,8 @@
         },
         "skill": {
           "main": {
-            "name": "Ranged (Bow)",
-            "id": "ykwGc8Yoa9Jsfh8F"
+            "name": "Ranged Weapons (Bow)",
+            "id": "LDhD8auzL1ERPCtw"
           },
           "alternativ": {
             "name": "",
