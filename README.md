@@ -95,6 +95,8 @@ coc7-britannia-beyond/
 ├── assets/tokens/bestiary/                  # Round tokens (400 px webp)
 ├── assets/scenes/placeholder-map.webp       # Shared placeholder scene background
 ├── tools/check-assets.py                    # CI: every referenced module file exists
+├── tools/{bestiary,lore,adventures,art}/    # Pack-source builds and art prompts (see tools/README.md)
+├── tools/pack.mjs                           # Compile every pack (Foundry CLI installed outside the repo)
 ├── docs/QA-PLAN.md, docs/ART.md, docs/wiki/ # Test plan; art prompts; wiki pages (copied to the GitHub Wiki)
 ├── lang/en.json                             # English localization
 ├── styles/britannia.css                     # Supplementary styles

@@ -12,6 +12,7 @@ Release notes come from this file.
   with portraits and tokens; the Caledonia and Hibernia journals link to them.
 - Painted portraits and round tokens for every book creature and warrior.
 - Release checks: every referenced asset must exist, and the release notes come from this file.
+- Build tools in `tools/` (bestiary, lore, adventures, art, pack compile) with `tools/README.md`.
 - Wiki pages in `docs/wiki/` (Home, Bestiary, Adventures, Known Issues); the release copies them to the GitHub Wiki.
 - Adventures: a paraphrased Keeper's Guide for each scenario (every part, cast, rewards, with book pages), the
   scenario stat blocks as actors (pp. 124-125 and 140-141), the scenario items with their rules, and placeholder

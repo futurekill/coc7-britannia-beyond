@@ -21,3 +21,4 @@ packs/*/*.ldb
 packs/*/*.log
 packs/*/LOCK
 packs/*/LOG.old
+__pycache__/
