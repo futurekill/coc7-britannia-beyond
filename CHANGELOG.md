@@ -5,6 +5,8 @@ Release notes come from this file.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-11
+
 ### Added
 - Bestiary: Bean Sídhe, Beithir, Torc Triath, the three sea monsters (Thalassomedon, Os Ora, Leviathan), and the
   Pict (Commoner, Noble, Raider) and Hibernian (Commoner, Noble) warriors.
@@ -29,6 +31,8 @@ Release notes come from this file.
   the name and book page only, until their digital licence is confirmed.
 - Requires CoC7 9.0+ and Cthulhu Invictus 0.5.1+.
 - The release zip now includes `assets/`.
+- The manifest declares the CoC7 9.0 data model (`flags.coc7Model`), so CoC7 no longer shows its *Update required*
+  prompt for this module after each new version.
 - Ignore LevelDB `LOCK` files from local pack compiles.
 - Adventure NPCs that the book gives no statistics (for example Carra, Old Regol, the prefect) are now cast
   entries in the guide, not actors with invented statistics. Gla'aki and its servants are placeholders.

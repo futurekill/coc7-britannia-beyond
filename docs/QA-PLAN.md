@@ -3,7 +3,10 @@
 Manual test plan. This module is content only; setup, pack compile and the smoke checks are in
 `coc7-cthulhu-invictus/docs/QA-PLAN.md` (run them with both modules enabled).
 
-Last run: 2026-12-09 — Foundry 13.351, CoC7 9.2, Invictus 0.5.2 (B1, B2a, B2b, B3, B4, B5 by script and Codex page check).
+Last runs, on Foundry 13.351, CoC7 9.2, Invictus 0.5.2:
+
+- 2026-12-11, for 1.1.0: B1, B2, B4 and B5 (counts and `invalid`), B5a, B7.
+- 2026-12-09: B1, B2a, B2b, B3, B4, B5 (script and Codex page check).
 
 | # | Check | Pass when |
 |---|-------|-----------|
@@ -16,8 +19,10 @@ Last run: 2026-12-09 — Foundry 13.351, CoC7 9.2, Invictus 0.5.2 (B1, B2a, B2b,
 | B5 | Import *A Mortal Harvest* | One import creates 8 actors (2 placeholders), 5 items, 1 journal, 6 scenes and 5 folders; same checks as B4. |
 | B5a | Roll Captio Lupis' Gladius from his sheet | The attack uses Fighting (Gladius) 70%. |
 | B6 | Disable Cthulhu Invictus | Foundry warns that this module needs it. |
+| B7 | Load a world that last ran an older version | CoC7's *Update required* prompt does not list Britannia & Beyond. |
 
 ## Known failures
 
 - None open. Fixed on 2026-12-09: B4/B5 (each pack held empty Adventure documents) and the bestiary 404s.
-- B5a was checked by reading the weapon's linked skill, not by clicking a roll.
+- CoC7 9.2 shows an empty weapon-skill list on unlocked NPC sheets (see the wiki page *Known Issues*). Roll B2 and B5a
+  with the sheet locked.

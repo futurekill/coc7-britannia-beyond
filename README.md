@@ -83,7 +83,8 @@ Ludd, Ring of Maranwe, Carden's gifts), 6 scenes.
 ## Installation
 
 1. Install the base **coc7-cthulhu-invictus** module first
-2. Download or clone this repository into `Data/modules/coc7-britannia-beyond`
+2. In Foundry, *Add-on Modules → Install Module*, paste the manifest URL:
+   `https://github.com/futurekill/coc7-britannia-beyond/releases/latest/download/module.json`
 3. Activate both modules in your CoC7 world
 
 ## Project Structure
